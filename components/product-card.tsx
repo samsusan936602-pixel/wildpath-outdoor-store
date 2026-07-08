@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
-import { useCart } from "@/components/cart-provider";
+import Link from "next/link";
+import { AddToCartButton } from "@/components/add-to-cart-button";
 import {
   formatPrice,
   getProductMainImage,
@@ -13,7 +13,6 @@ import {
 import type { Product } from "@/lib/types";
 
 export function ProductCard({ product }: { product: Product }) {
-  const { addItem } = useCart();
   const mainImage = getProductMainImage(product);
   const price = getProductPrice(product);
   const vendor = getProductVendor(product);
@@ -21,17 +20,23 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <article className="product-card">
-      <div className="product-media">
+      <Link
+        className="product-media"
+        href={`/products/${product.handle}/`}
+        aria-label={`View ${product.name}`}
+      >
         <Image
           src={mainImage.src}
           alt={mainImage.alt}
           width={900}
           height={900}
         />
-      </div>
+      </Link>
       <div className="product-body">
         <div className="vendor">{vendor}</div>
-        <h3>{product.name}</h3>
+        <h3>
+          <Link href={`/products/${product.handle}/`}>{product.name}</Link>
+        </h3>
         {product.rating === null || product.reviews === null ? (
           <div className="rating muted">Not rated yet</div>
         ) : (
@@ -54,14 +59,7 @@ export function ProductCard({ product }: { product: Product }) {
             <span className="swatch-empty">No colors</span>
           )}
         </div>
-        <button
-          className="button button-dark"
-          type="button"
-          onClick={() => addItem(product.id)}
-          style={{ width: "100%" }}
-        >
-          Add to kit <ArrowRight size={16} />
-        </button>
+        <AddToCartButton productId={product.id} />
       </div>
     </article>
   );

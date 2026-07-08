@@ -1,13 +1,8 @@
 import Image from "next/image";
 import { SiteHeader } from "@/components/site-header";
 import { CartDrawer } from "@/components/cart-drawer";
-import { ProductCard } from "@/components/product-card";
+import { CollectionBrowser } from "@/components/collection-browser";
 import { categories, products, trips } from "@/lib/catalog";
-
-const productsByCategory = categories.map((category) => ({
-  category,
-  products: products.filter((product) => product.category === category)
-}));
 
 export default function CollectionsPage() {
   return (
@@ -17,8 +12,7 @@ export default function CollectionsPage() {
         <div className="container">
           <h1 className="section-heading">Trail-tested collections</h1>
           <p className="muted">
-            Static collection routing today, ready for live catalog filters
-            tomorrow.
+            Find camp, trail, and travel gear by the way you get outside.
           </p>
           <div className="trip-grid" style={{ margin: "34px 0 56px" }}>
             {trips.map((trip) => (
@@ -36,25 +30,7 @@ export default function CollectionsPage() {
               </article>
             ))}
           </div>
-          <div className="collection-stack">
-            {productsByCategory.map(({ category, products: categoryProducts }) => (
-              <section className="collection-category" key={category}>
-                <div className="collection-top">
-                  <h2>{category}</h2>
-                  <span>{categoryProducts.length} items</span>
-                </div>
-                {categoryProducts.length > 0 ? (
-                  <div className="product-grid">
-                    {categoryProducts.map((product) => (
-                      <ProductCard product={product} key={product.id} />
-                    ))}
-                  </div>
-                ) : (
-                  <p className="muted">Source-approved products pending.</p>
-                )}
-              </section>
-            ))}
-          </div>
+          <CollectionBrowser categories={categories} products={products} />
         </div>
       </section>
       <CartDrawer />

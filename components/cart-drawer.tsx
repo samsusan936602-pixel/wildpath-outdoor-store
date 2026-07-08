@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { X } from "lucide-react";
 import { useCart } from "@/components/cart-provider";
-import { findProduct, formatPrice } from "@/lib/catalog";
+import { findProduct, formatPrice, getProductPrice } from "@/lib/catalog";
 
 export function CartDrawer() {
   const { closeCart, isOpen, lines, removeItem, subtotal } = useCart();
@@ -25,7 +25,7 @@ export function CartDrawer() {
           <div>
             <strong>Trail Cart</strong>
             <p className="muted" style={{ margin: "6px 0 0" }}>
-              Static cart now, Shopify checkout-ready later.
+              Your selected camp essentials in one place.
             </p>
           </div>
           <button className="icon-button" type="button" onClick={closeCart}>
@@ -66,7 +66,9 @@ export function CartDrawer() {
                       Remove one
                     </button>
                   </div>
-                  <strong>{formatPrice(product.price * line.quantity)}</strong>
+                  <strong>
+                    {formatPrice(getProductPrice(product) * line.quantity)}
+                  </strong>
                 </div>
               );
             })
@@ -87,8 +89,7 @@ export function CartDrawer() {
             Continue to Checkout
           </button>
           <p className="muted" style={{ fontSize: 12, lineHeight: 1.5 }}>
-            Checkout button is wired as a future integration point for Shopify
-            Storefront cart checkoutUrl or a custom backend checkout session.
+            Shipping, discounts, and taxes are calculated at checkout.
           </p>
         </div>
       </aside>

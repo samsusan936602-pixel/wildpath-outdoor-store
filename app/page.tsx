@@ -8,8 +8,8 @@ import {
 } from "lucide-react";
 import { CartDrawer } from "@/components/cart-drawer";
 import { CookieBanner } from "@/components/cookie-banner";
+import { HomeProductShowcase } from "@/components/home-product-showcase";
 import { FadeIn } from "@/components/motion";
-import { ProductCard } from "@/components/product-card";
 import { SiteHeader } from "@/components/site-header";
 import { categories, products, trips } from "@/lib/catalog";
 
@@ -17,26 +17,41 @@ const footerColumns = [
   {
     title: "Shop",
     links: [
-      "Camp & Shelter",
-      "Packs & Bags",
-      "Apparel",
-      "Camp Kitchen",
-      "Lighting",
-      "Coolers",
-      "Gift Cards"
+      { label: "New Arrivals", href: "/collections/" },
+      { label: "Tents & Shelters", href: "/collections/" },
+      { label: "Packs & Bags", href: "/collections/" },
+      { label: "Camp Kitchen", href: "/collections/" },
+      { label: "Lighting", href: "/collections/" },
+      { label: "Coolers", href: "/collections/" },
+      { label: "Hike & Explore", href: "/collections/" }
     ]
   },
   {
     title: "Learn",
-    links: ["Journal", "Buying Guides", "Gear Care", "Adventure Stories"]
+    links: [
+      { label: "Journal", href: "/journal/" },
+      { label: "Buying Guides", href: "/journal/" },
+      { label: "Gear Care", href: "/journal/" },
+      { label: "Adventure Stories", href: "/journal/" }
+    ]
   },
   {
     title: "Help",
-    links: ["Contact Us", "FAQs", "Order Tracking", "Returns & Exchanges"]
+    links: [
+      { label: "Contact Us", href: "/#newsletter" },
+      { label: "FAQs", href: "/policies/#terms" },
+      { label: "Order Tracking", href: "/policies/#shipping" },
+      { label: "Returns & Exchanges", href: "/policies/#returns" }
+    ]
   },
   {
     title: "Company",
-    links: ["About Us", "Sustainability", "Careers", "Affiliate Program"]
+    links: [
+      { label: "About Us", href: "/journal/" },
+      { label: "Sustainability", href: "/journal/" },
+      { label: "Careers", href: "/#newsletter" },
+      { label: "Affiliate Program", href: "/#newsletter" }
+    ]
   }
 ];
 
@@ -157,25 +172,11 @@ export default function Home() {
             <h2 className="section-heading" id="gear-heading">
               Gear for every adventure
             </h2>
-            <div className="tabs" aria-label="Product categories">
-              {categories.map((category, index) => (
-                <button
-                  className={`tab ${index === 0 ? "active" : ""}`}
-                  type="button"
-                  key={category}
-                >
-                  {category}
-                </button>
-              ))}
-            </div>
           </FadeIn>
-          <div className="product-grid">
-            {featuredProducts.map((product, index) => (
-              <FadeIn delay={index * 0.06} key={product.id}>
-                <ProductCard product={product} />
-              </FadeIn>
-            ))}
-          </div>
+          <HomeProductShowcase
+            categories={categories}
+            products={featuredProducts}
+          />
         </div>
       </section>
 
@@ -218,7 +219,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="newsletter" aria-label="Newsletter signup">
+      <section className="newsletter" id="newsletter" aria-label="Newsletter signup">
         <div className="container newsletter-inner">
           <h2>Get trail-ready inspiration and early access to new gear.</h2>
           <form className="newsletter-form">
@@ -258,8 +259,8 @@ export default function Home() {
               <div key={column.title}>
                 <h3>{column.title}</h3>
                 {column.links.map((link) => (
-                  <a href="/collections/" key={link}>
-                    {link}
+                  <a href={link.href} key={link.label}>
+                    {link.label}
                   </a>
                 ))}
               </div>

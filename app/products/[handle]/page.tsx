@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AddToCartButton } from "@/components/add-to-cart-button";
 import { SiteHeader } from "@/components/site-header";
 import { CartDrawer } from "@/components/cart-drawer";
 import {
@@ -74,6 +75,7 @@ export default async function ProductPage({
             <h1 className="section-heading">{product.name}</h1>
             <p className="muted">{product.shortDescription}</p>
             <p className="price">{formatPrice(getProductPrice(product))}</p>
+            <AddToCartButton productId={product.id} />
             <div className="variant-list" aria-label="Product variants">
               {product.variants.map((variant) => (
                 <div className="variant-row" key={variant.id}>
@@ -102,15 +104,13 @@ export default async function ProductPage({
                 </section>
               ))}
             </div>
-            <div className="source-trace">
-              {sourceIsExternal ? (
+            {sourceIsExternal ? (
+              <div className="source-trace">
                 <a href={product.sourceUrl} rel="noreferrer" target="_blank">
                   View original product source
                 </a>
-              ) : (
-                <span>Sample catalog source pending replacement</span>
-              )}
-            </div>
+              </div>
+            ) : null}
             <Link className="button button-dark" href="/#gear">
               Back to gear
             </Link>

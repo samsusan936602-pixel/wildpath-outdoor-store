@@ -8,7 +8,7 @@ import {
   useState,
   type ReactNode
 } from "react";
-import { findProduct } from "@/lib/catalog";
+import { findProduct, getProductPrice } from "@/lib/catalog";
 import type { CartLine } from "@/lib/types";
 
 type CartContextValue = {
@@ -58,7 +58,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const value = useMemo(() => {
     const subtotal = lines.reduce((sum, line) => {
       const product = findProduct(line.productId);
-      return sum + (product?.price ?? 0) * line.quantity;
+      return sum + (product ? getProductPrice(product) * line.quantity : 0);
     }, 0);
 
     return {
