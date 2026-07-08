@@ -9,6 +9,7 @@
     "validate:sample-catalog": "node scripts/validate-catalog.mjs data/products/sample-catalog.json",
     "import:sample": "node scripts/scrape/import-sample.mjs",
     "normalize:products": "node scripts/scrape/normalize-products.mjs",
+    "localize:images": "node scripts/scrape/localize-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."
@@ -28,6 +29,7 @@
     "@types/react-dom": "19.0.2",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.10",
+    "sharp": "0.34.5",
     "typescript": "5.7.2"
   },
   "overrides": {

@@ -6,6 +6,10 @@ const sampleMode = catalogPath.includes("sample-catalog") || process.argv.includ
 const enforceMinimums = !sampleMode;
 const root = process.cwd();
 const records = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+const imageReviewPath = path.join(root, "data", "products", "image-review.json");
+const imageReviews = fs.existsSync(imageReviewPath)
+  ? JSON.parse(fs.readFileSync(imageReviewPath, "utf8"))
+  : null;
 const errors = [];
 const ids = new Set();
 const handles = new Set();
@@ -33,6 +37,15 @@ const minimums = {
 
 const counts = Object.fromEntries(requiredCategories.map((category) => [category, 0]));
 
+const getImageReview = (product) => {
+  if (product.imageReview) return product.imageReview;
+  if (!imageReviews) return null;
+  if (Array.isArray(imageReviews)) {
+    return imageReviews.find((review) => review.productId === product.id) ?? null;
+  }
+  return imageReviews[product.id] ?? imageReviews[product.handle] ?? null;
+};
+
 for (const product of records) {
   if (ids.has(product.id)) errors.push(`Duplicate id: ${product.id}`);
   ids.add(product.id);
@@ -48,6 +61,14 @@ for (const product of records) {
   if (!product.imageSrc.startsWith("/images/products/")) errors.push(`Main image must be local: ${product.id}`);
   if (product.images.length === 0) errors.push(`Missing images: ${product.id}`);
   if (product.variants.length === 0) errors.push(`Missing variants: ${product.id}`);
+  if (!sampleMode) {
+    const imageReview = getImageReview(product);
+    if (!imageReview) errors.push(`Missing image review: ${product.id}`);
+    if (imageReview && imageReview.mainImageWatermarkFree !== true) errors.push(`Main image review must confirm watermark-free: ${product.id}`);
+    if (imageReview && imageReview.mainImageSubjectComplete !== true) errors.push(`Main image review must confirm complete subject: ${product.id}`);
+    if (imageReview && !imageReview.reviewedAt) errors.push(`Image review missing reviewedAt: ${product.id}`);
+    if (imageReview && !imageReview.reviewer) errors.push(`Image review missing reviewer: ${product.id}`);
+  }
   for (const image of product.images) {
     if (!image.src.startsWith("/images/products/")) errors.push(`Hotlinked image: ${product.id} ${image.src}`);
     if (!image.alt) errors.push(`Missing image alt: ${product.id} ${image.src}`);
