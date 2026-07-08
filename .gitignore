@@ -8,3 +8,4 @@ npm-debug.log*
 public/design-reference/*.tmp
 output/
 .superpowers/
+.playwright-cli/
