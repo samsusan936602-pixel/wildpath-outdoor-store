@@ -2,7 +2,12 @@ import Image from "next/image";
 import { SiteHeader } from "@/components/site-header";
 import { CartDrawer } from "@/components/cart-drawer";
 import { ProductCard } from "@/components/product-card";
-import { products, trips } from "@/lib/catalog";
+import { categories, products, trips } from "@/lib/catalog";
+
+const productsByCategory = categories.map((category) => ({
+  category,
+  products: products.filter((product) => product.category === category)
+}));
 
 export default function CollectionsPage() {
   return (
@@ -31,9 +36,23 @@ export default function CollectionsPage() {
               </article>
             ))}
           </div>
-          <div className="product-grid">
-            {products.map((product) => (
-              <ProductCard product={product} key={product.id} />
+          <div className="collection-stack">
+            {productsByCategory.map(({ category, products: categoryProducts }) => (
+              <section className="collection-category" key={category}>
+                <div className="collection-top">
+                  <h2>{category}</h2>
+                  <span>{categoryProducts.length} items</span>
+                </div>
+                {categoryProducts.length > 0 ? (
+                  <div className="product-grid">
+                    {categoryProducts.map((product) => (
+                      <ProductCard product={product} key={product.id} />
+                    ))}
+                  </div>
+                ) : (
+                  <p className="muted">Source-approved products pending.</p>
+                )}
+              </section>
             ))}
           </div>
         </div>

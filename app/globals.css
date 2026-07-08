@@ -386,7 +386,7 @@ img {
   border-radius: 6px;
   overflow: hidden;
   display: grid;
-  grid-template-rows: 238px 1fr;
+  grid-template-rows: 238px minmax(262px, 1fr);
   min-height: 500px;
   transition:
     transform 180ms ease,
@@ -420,9 +420,12 @@ img {
 }
 
 .product-body h3 {
+  display: -webkit-box;
   align-self: start;
   min-height: 58px;
   overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
 }
 
 .vendor {
@@ -458,6 +461,43 @@ img {
   height: 14px;
   border-radius: 999px;
   border: 1px solid rgba(23, 26, 23, 0.2);
+}
+
+.swatch-empty {
+  color: rgba(23, 26, 23, 0.48);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.collection-stack {
+  display: grid;
+  gap: 54px;
+}
+
+.collection-category {
+  display: grid;
+  gap: 18px;
+}
+
+.collection-top {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+
+.collection-top h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.collection-top span {
+  color: rgba(23, 26, 23, 0.56);
+  font-size: 13px;
+  font-weight: 900;
 }
 
 .trust-strip {

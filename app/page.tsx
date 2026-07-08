@@ -63,6 +63,8 @@ const trust = [
   }
 ];
 
+const featuredProducts = products.slice(0, 10);
+
 export default function Home() {
   return (
     <main className="page-shell" id="top">
@@ -168,7 +170,7 @@ export default function Home() {
             </div>
           </FadeIn>
           <div className="product-grid">
-            {products.map((product, index) => (
+            {featuredProducts.map((product, index) => (
               <FadeIn delay={index * 0.06} key={product.id}>
                 <ProductCard product={product} />
               </FadeIn>
