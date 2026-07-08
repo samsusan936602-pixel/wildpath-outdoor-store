@@ -1,0 +1,295 @@
+[
+  {
+    "id": "tent-osmo-2p",
+    "handle": "dragonfly-osmo-2p-tent",
+    "brand": "NEMO",
+    "vendor": "NEMO",
+    "name": "Dragonfly OSMO 2P Tent",
+    "category": "Tents & Shelters",
+    "currency": "USD",
+    "price": 499.95,
+    "compareAtPrice": null,
+    "rating": 4.9,
+    "reviews": 124,
+    "ratingSourceUrl": null,
+    "imageSrc": "/images/products/tent.png",
+    "colors": ["#314433", "#8f9b8b", "#d9c36b"],
+    "shortDescription": "A freestanding shelter with fast setup, generous vestibules, and a quieter fabric feel in wind.",
+    "description": "Sample product retained from the mock catalog until source-approved real catalog data replaces it.",
+    "specs": ["3 lb 2 oz trail weight", "Two vestibules", "Recycled ripstop"],
+    "specifications": [
+      { "group": "Sample", "name": "Trail weight", "value": "3 lb 2 oz" },
+      { "group": "Sample", "name": "Vestibules", "value": "Two" },
+      { "group": "Sample", "name": "Fabric", "value": "Recycled ripstop" }
+    ],
+    "images": [
+      {
+        "src": "/images/products/tent.png",
+        "alt": "Dragonfly OSMO 2P Tent",
+        "width": 900,
+        "height": 900,
+        "role": "main",
+        "sourceUrl": "mock://wildpath/sample/tent-osmo-2p"
+      }
+    ],
+    "variants": [
+      {
+        "id": "tent-osmo-2p-default",
+        "sku": "",
+        "missingSku": true,
+        "title": "Default",
+        "optionValues": {},
+        "price": 499.95,
+        "compareAtPrice": null,
+        "available": null,
+        "imageSrc": "/images/products/tent.png"
+      }
+    ],
+    "sourceUrl": "mock://wildpath/sample/tent-osmo-2p",
+    "scrapedAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "stove-windburner",
+    "handle": "windburner-stove-system",
+    "brand": "MSR",
+    "vendor": "MSR",
+    "name": "WindBurner Stove System",
+    "category": "Camp Kitchen",
+    "currency": "USD",
+    "price": 159.95,
+    "compareAtPrice": null,
+    "rating": 4.8,
+    "reviews": 86,
+    "ratingSourceUrl": null,
+    "imageSrc": "/images/products/stove.png",
+    "colors": ["#a1291d", "#252c2a"],
+    "shortDescription": "Windproof radiant burner and integrated pot for coffee, oats, and fast summit meals.",
+    "description": "Sample product retained from the mock catalog until source-approved real catalog data replaces it.",
+    "specs": ["Boils 1L in 4.5 min", "Integrated pot", "Packable burner"],
+    "specifications": [
+      {
+        "group": "Sample",
+        "name": "Boil time",
+        "value": "1L in 4.5 min"
+      },
+      {
+        "group": "Sample",
+        "name": "Pot",
+        "value": "Integrated"
+      },
+      {
+        "group": "Sample",
+        "name": "Form factor",
+        "value": "Packable burner"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/products/stove.png",
+        "alt": "WindBurner Stove System",
+        "width": 900,
+        "height": 900,
+        "role": "main",
+        "sourceUrl": "mock://wildpath/sample/stove-windburner"
+      }
+    ],
+    "variants": [
+      {
+        "id": "stove-windburner-default",
+        "sku": "",
+        "missingSku": true,
+        "title": "Default",
+        "optionValues": {},
+        "price": 159.95,
+        "compareAtPrice": null,
+        "available": null,
+        "imageSrc": "/images/products/stove.png"
+      }
+    ],
+    "sourceUrl": "mock://wildpath/sample/stove-windburner",
+    "scrapedAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "chair-sunset",
+    "handle": "sunset-chair",
+    "brand": "Helinox",
+    "vendor": "Helinox",
+    "name": "Sunset Chair",
+    "category": "Camp & Shelter",
+    "currency": "USD",
+    "price": 179.95,
+    "compareAtPrice": null,
+    "rating": 4.7,
+    "reviews": 212,
+    "ratingSourceUrl": null,
+    "imageSrc": "/images/products/chair.png",
+    "colors": ["#2b4052", "#9ca4a4"],
+    "shortDescription": "A compact camp chair with higher back support for long evenings by the stove.",
+    "description": "Sample product retained from the mock catalog until source-approved real catalog data replaces it.",
+    "specs": ["3 lb 4 oz packed", "320 lb capacity", "DAC aluminum frame"],
+    "specifications": [
+      {
+        "group": "Sample",
+        "name": "Packed weight",
+        "value": "3 lb 4 oz"
+      },
+      {
+        "group": "Sample",
+        "name": "Weight capacity",
+        "value": "320 lb"
+      },
+      {
+        "group": "Sample",
+        "name": "Frame",
+        "value": "DAC aluminum"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/products/chair.png",
+        "alt": "Sunset Chair",
+        "width": 900,
+        "height": 900,
+        "role": "main",
+        "sourceUrl": "mock://wildpath/sample/chair-sunset"
+      }
+    ],
+    "variants": [
+      {
+        "id": "chair-sunset-default",
+        "sku": "",
+        "missingSku": true,
+        "title": "Default",
+        "optionValues": {},
+        "price": 179.95,
+        "compareAtPrice": null,
+        "available": null,
+        "imageSrc": "/images/products/chair.png"
+      }
+    ],
+    "sourceUrl": "mock://wildpath/sample/chair-sunset",
+    "scrapedAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "pack-atmos-65",
+    "handle": "atmos-ag-65-pack",
+    "brand": "Osprey",
+    "vendor": "Osprey",
+    "name": "Atmos AG 65",
+    "category": "Packs & Bags",
+    "currency": "USD",
+    "price": 299.95,
+    "compareAtPrice": null,
+    "rating": 4.8,
+    "reviews": 158,
+    "ratingSourceUrl": null,
+    "imageSrc": "/images/products/pack.png",
+    "colors": ["#274c68", "#263a33"],
+    "shortDescription": "A ventilated long-haul pack tuned for multi-day trips and changing weather.",
+    "description": "Sample product retained from the mock catalog until source-approved real catalog data replaces it.",
+    "specs": ["65L capacity", "Anti-gravity suspension", "Raincover ready"],
+    "specifications": [
+      {
+        "group": "Sample",
+        "name": "Capacity",
+        "value": "65L"
+      },
+      {
+        "group": "Sample",
+        "name": "Suspension",
+        "value": "Anti-gravity"
+      },
+      {
+        "group": "Sample",
+        "name": "Raincover",
+        "value": "Ready"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/products/pack.png",
+        "alt": "Atmos AG 65",
+        "width": 900,
+        "height": 900,
+        "role": "main",
+        "sourceUrl": "mock://wildpath/sample/pack-atmos-65"
+      }
+    ],
+    "variants": [
+      {
+        "id": "pack-atmos-65-default",
+        "sku": "",
+        "missingSku": true,
+        "title": "Default",
+        "optionValues": {},
+        "price": 299.95,
+        "compareAtPrice": null,
+        "available": null,
+        "imageSrc": "/images/products/pack.png"
+      }
+    ],
+    "sourceUrl": "mock://wildpath/sample/pack-atmos-65",
+    "scrapedAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "lantern-lighthouse-600",
+    "handle": "lighthouse-600-lantern",
+    "brand": "Goal Zero",
+    "vendor": "Goal Zero",
+    "name": "Lighthouse 600 Lantern",
+    "category": "Lighting",
+    "currency": "USD",
+    "price": 89.95,
+    "compareAtPrice": null,
+    "rating": 4.6,
+    "reviews": 97,
+    "ratingSourceUrl": null,
+    "imageSrc": "/images/products/lantern.png",
+    "colors": ["#253322", "#d7c85f"],
+    "shortDescription": "Rechargeable camp lighting with warm ambience, USB backup, and all-night runtime.",
+    "description": "Sample product retained from the mock catalog until source-approved real catalog data replaces it.",
+    "specs": ["600 lumens", "USB rechargeable", "Backup power output"],
+    "specifications": [
+      {
+        "group": "Sample",
+        "name": "Brightness",
+        "value": "600 lumens"
+      },
+      {
+        "group": "Sample",
+        "name": "Power",
+        "value": "USB rechargeable"
+      },
+      {
+        "group": "Sample",
+        "name": "Battery",
+        "value": "Backup power output"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/products/lantern.png",
+        "alt": "Lighthouse 600 Lantern",
+        "width": 900,
+        "height": 900,
+        "role": "main",
+        "sourceUrl": "mock://wildpath/sample/lantern-lighthouse-600"
+      }
+    ],
+    "variants": [
+      {
+        "id": "lantern-lighthouse-600-default",
+        "sku": "",
+        "missingSku": true,
+        "title": "Default",
+        "optionValues": {},
+        "price": 89.95,
+        "compareAtPrice": null,
+        "available": null,
+        "imageSrc": "/images/products/lantern.png"
+      }
+    ],
+    "sourceUrl": "mock://wildpath/sample/lantern-lighthouse-600",
+    "scrapedAt": "2026-07-08T00:00:00.000Z"
+  }
+]

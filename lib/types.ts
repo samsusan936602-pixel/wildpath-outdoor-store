@@ -1,16 +1,61 @@
+export type ProductImageRole = "main" | "gallery" | "variant" | "detail";
+
+export type ProductImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  role: ProductImageRole;
+  sourceUrl: string;
+};
+
+export type ProductVariant = {
+  id: string;
+  sku: string;
+  missingSku: boolean;
+  title: string;
+  optionValues: Record<string, string>;
+  price: number;
+  compareAtPrice: number | null;
+  available: boolean | null;
+  imageSrc: string | null;
+};
+
+export type ProductSpecification = {
+  group: string;
+  name: string;
+  value: string;
+};
+
+export type ProductRating = {
+  value: number | null;
+  reviews: number | null;
+  sourceUrl: string | null;
+};
+
 export type Product = {
   id: string;
   handle: string;
+  brand: string;
   vendor: string;
   name: string;
   category: string;
+  currency: "USD";
   price: number;
-  rating: number;
-  reviews: number;
+  compareAtPrice: number | null;
+  rating: number | null;
+  reviews: number | null;
+  ratingSourceUrl: string | null;
   imageSrc: string;
   colors: string[];
   shortDescription: string;
+  description: string;
   specs: string[];
+  specifications: ProductSpecification[];
+  images: ProductImage[];
+  variants: ProductVariant[];
+  sourceUrl: string;
+  scrapedAt: string;
 };
 
 export type Trip = {
