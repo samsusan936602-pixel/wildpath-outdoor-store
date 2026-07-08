@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+.env*
+!.env.example
+npm-debug.log*
+public/design-reference/*.tmp
+output/
+.superpowers/
