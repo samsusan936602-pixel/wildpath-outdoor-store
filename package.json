@@ -4,6 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "validate:catalog": "node scripts/validate-catalog.mjs data/products/catalog.json",
+    "validate:catalog-sample-mode": "node scripts/validate-catalog.mjs data/products/catalog.json --sample",
+    "validate:sample-catalog": "node scripts/validate-catalog.mjs data/products/sample-catalog.json",
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."
