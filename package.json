@@ -7,6 +7,8 @@
     "validate:catalog": "node scripts/validate-catalog.mjs data/products/catalog.json",
     "validate:catalog-sample-mode": "node scripts/validate-catalog.mjs data/products/catalog.json --sample",
     "validate:sample-catalog": "node scripts/validate-catalog.mjs data/products/sample-catalog.json",
+    "import:sample": "node scripts/scrape/import-sample.mjs",
+    "normalize:products": "node scripts/scrape/normalize-products.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."
