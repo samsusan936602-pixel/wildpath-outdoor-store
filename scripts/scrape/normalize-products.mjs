@@ -39,6 +39,19 @@ const normalizeTextArray = (value) => {
     .filter(Boolean);
 };
 
+const getApprovedSources = (audit) =>
+  (audit.sources ?? []).filter(
+    (source) => source.approvedForScrape && source.approvedForImageLocalization,
+  );
+
+const validateImagePath = (src, rawFile, productId) => {
+  if (!src.startsWith("/images/products/")) {
+    throw new Error(
+      `Cannot normalize ${rawFile}: product "${productId}" has a non-local image path "${src}". Localized images under /images/products/ are required.`,
+    );
+  }
+};
+
 const normalizeSpecifications = (record) => {
   const rawSpecifications = Array.isArray(record.rawSpecifications)
     ? record.rawSpecifications
@@ -62,60 +75,111 @@ const normalizeSpecifications = (record) => {
     .filter(Boolean);
 };
 
-const normalizeImages = (record, productName) => {
+const normalizeImages = (record, rawFile, productId, productName) => {
   const rawImages = Array.isArray(record.rawImages) ? record.rawImages : [];
 
-  return rawImages
-    .map((image, index) => {
-      if (!image || typeof image !== "object") return null;
+  if (rawImages.length === 0) {
+    throw new Error(
+      `Cannot normalize ${rawFile}: product "${productId}" is missing rawImages. Localized images are required before normalization.`,
+    );
+  }
 
-      const src = firstString(image.src, image.url, image.imageUrl);
-      if (!src) return null;
+  return rawImages.map((image, index) => {
+    if (!image || typeof image !== "object") {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" contains an invalid rawImages entry.`,
+      );
+    }
 
-      const alt = firstString(image.alt, image.title, productName);
-      const width = firstFiniteNumber(image.width);
-      const height = firstFiniteNumber(image.height);
+    const src = firstString(image.src, image.url, image.imageUrl);
+    if (!src) {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" has an image without src.`,
+      );
+    }
 
-      return {
-        src,
-        alt,
-        width: width ?? 0,
-        height: height ?? 0,
-        role: index === 0 ? "main" : "gallery",
-        sourceUrl: firstString(image.sourceUrl, src, record.sourceUrl),
-      };
-    })
-    .filter(Boolean);
+    validateImagePath(src, rawFile, productId);
+
+    const width = firstFiniteNumber(image.width);
+    const height = firstFiniteNumber(image.height);
+
+    if (width === null || width < 700 || height === null || height < 700) {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" image "${src}" must include localized dimensions at least 700x700.`,
+      );
+    }
+
+    const alt = firstString(image.alt, image.title, productName);
+    if (!alt) {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" image "${src}" is missing alt text.`,
+      );
+    }
+
+    return {
+      src,
+      alt,
+      width,
+      height,
+      role: index === 0 ? "main" : "gallery",
+      sourceUrl: firstString(image.sourceUrl, record.sourceUrl),
+    };
+  });
 };
 
-const normalizeVariants = (record, fallbackPrice, imageSrc) => {
+const buildDefaultVariant = (productId, fallbackPrice, imageSrc, rawFile) => {
+  if (fallbackPrice === null || fallbackPrice <= 0) {
+    throw new Error(
+      `Cannot normalize ${rawFile}: product "${productId}" is missing a positive price required for default variant fallback.`,
+    );
+  }
+
+  return {
+    id: `${productId}-default`,
+    sku: "",
+    missingSku: true,
+    title: `Default (${fallbackPrice.toFixed(2)} USD)`,
+    optionValues: {},
+    price: fallbackPrice,
+    compareAtPrice: null,
+    available: null,
+    imageSrc,
+  };
+};
+
+const normalizeVariants = (record, rawFile, productId, fallbackPrice, imageSrc) => {
   const rawVariants = Array.isArray(record.rawVariants) ? record.rawVariants : [];
 
   if (rawVariants.length === 0) {
-    return [
-      {
-        id: "",
-        sku: "",
-        missingSku: true,
-        title: "",
-        optionValues: {},
-        price: fallbackPrice ?? 0,
-        compareAtPrice: null,
-        available: null,
-        imageSrc,
-      },
-    ];
+    return [buildDefaultVariant(productId, fallbackPrice, imageSrc, rawFile)];
   }
 
   return rawVariants.map((variant, index) => {
-    const sku = firstString(variant?.sku);
-    const price = firstFiniteNumber(variant?.price, fallbackPrice) ?? 0;
-    const compareAtPrice = firstFiniteNumber(variant?.compareAtPrice);
-    const imageSource = firstString(variant?.imageSrc, variant?.imageUrl) || imageSrc;
-    const id = firstString(variant?.id, variant?.sku, variant?.title) || `${index}`;
-    const title = firstString(variant?.title, variant?.name) || "Default";
+    if (!variant || typeof variant !== "object") {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" contains an invalid rawVariants entry.`,
+      );
+    }
+
+    const sku = firstString(variant.sku);
+    const price = firstFiniteNumber(variant.price, fallbackPrice);
+    if (price === null || price <= 0) {
+      throw new Error(
+        `Cannot normalize ${rawFile}: product "${productId}" variant ${index} is missing a positive price.`,
+      );
+    }
+
+    const compareAtPrice = firstFiniteNumber(variant.compareAtPrice);
+    const imageSource = firstString(variant.imageSrc, variant.imageUrl) || imageSrc;
+    if (imageSource) {
+      validateImagePath(imageSource, rawFile, productId);
+    }
+
+    const id =
+      firstString(variant.id, variant.sku, variant.title) || `${productId}-variant-${index + 1}`;
+    const title = firstString(variant.title, variant.name) || `Variant ${index + 1}`;
     const optionValues =
-      variant?.optionValues && typeof variant.optionValues === "object"
+      variant.optionValues && typeof variant.optionValues === "object"
         ? Object.fromEntries(
             Object.entries(variant.optionValues).filter(
               ([key, value]) =>
@@ -132,7 +196,7 @@ const normalizeVariants = (record, fallbackPrice, imageSrc) => {
       optionValues,
       price,
       compareAtPrice,
-      available: typeof variant?.available === "boolean" ? variant.available : null,
+      available: typeof variant.available === "boolean" ? variant.available : null,
       imageSrc: imageSource || null,
     };
   });
@@ -170,9 +234,6 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
   const colors = uniqueStrings(
     Array.isArray(rawProduct.colors) ? rawProduct.colors : [],
   );
-  const images = normalizeImages(record, name);
-  const imageSrc = images[0]?.src ?? "";
-  const variants = normalizeVariants(record, price, imageSrc);
   const sourceUrl = firstString(record.sourceUrl, rawProduct.sourceUrl);
   const scrapedAt = firstString(record.fetchedAt);
 
@@ -191,6 +252,10 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     const fields = missingFields.map(([field]) => field).join(", ");
     throw new Error(`Cannot normalize ${rawFile}: missing required fields ${fields}.`);
   }
+
+  const images = normalizeImages(record, rawFile, productId, name);
+  const imageSrc = images[0]?.src ?? "";
+  const variants = normalizeVariants(record, rawFile, productId, price, imageSrc);
 
   return {
     id: productId,
@@ -222,9 +287,7 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
 };
 
 const audit = await readJson(auditPath);
-const approvedSources = (audit.sources ?? []).filter(
-  (source) => source.approvedForScrape && source.approvedForImageLocalization,
-);
+const approvedSources = getApprovedSources(audit);
 
 if (approvedSources.length === 0) {
   console.error(
@@ -236,7 +299,14 @@ if (approvedSources.length === 0) {
 const rawFiles = [];
 
 for (const source of approvedSources) {
-  const sourceDir = path.join(rawRoot, source.id);
+  const sourceId =
+    typeof source.id === "string" && source.id.trim() ? source.id.trim() : "";
+  if (!sourceId) {
+    console.error("Approved source is missing a non-empty id.");
+    process.exit(1);
+  }
+
+  const sourceDir = path.join(rawRoot, sourceId);
   try {
     const entries = await fs.readdir(sourceDir, { withFileTypes: true });
     for (const entry of entries) {
@@ -252,7 +322,7 @@ for (const source of approvedSources) {
 
 if (rawFiles.length === 0) {
   console.error(
-    "No raw product files found for approved sources. Run npm run import:sample after source-specific import support is available.",
+    "No raw product files found for approved sources. Run npm run import:sample after approved local raw inputs are configured.",
   );
   process.exit(1);
 }
@@ -263,18 +333,20 @@ for (const rawFile of rawFiles.sort()) {
   const payload = await readJson(rawFile);
   const records = Array.isArray(payload.records) ? payload.records : payload;
   if (!Array.isArray(records) || records.length === 0) {
-    continue;
+    throw new Error(
+      `Cannot normalize ${path.relative(root, rawFile)}: expected a non-empty records array.`,
+    );
   }
 
   for (const record of records) {
-    catalog.push(normalizeRecord(path.relative(root, rawFile), record, payload.category ?? ""));
+    catalog.push(
+      normalizeRecord(path.relative(root, rawFile), record, payload.category ?? ""),
+    );
   }
 }
 
 if (catalog.length === 0) {
-  console.error(
-    "No raw product records found to normalize. The importer scaffold does not fabricate catalog entries.",
-  );
+  console.error("No raw product records found to normalize.");
   process.exit(1);
 }
 
