@@ -15,6 +15,16 @@ const requiredCategories = [
   "Hike & Explore",
 ];
 
+const categoryPricePolicy = {
+  "New Arrivals": { min: 59.95, max: 349.95 },
+  "Tents & Shelters": { min: 149.95, max: 599.95 },
+  "Packs & Bags": { min: 69.95, max: 329.95 },
+  "Camp Kitchen": { min: 24.95, max: 219.95 },
+  Lighting: { min: 19.95, max: 149.95 },
+  Coolers: { min: 39.95, max: 349.95 },
+  "Hike & Explore": { min: 14.95, max: 249.95 },
+};
+
 const readJson = async (filePath) =>
   JSON.parse(await fs.readFile(filePath, "utf8"));
 
@@ -64,6 +74,49 @@ const slugify = (value) =>
     .replace(/^-+|-+$/g, "");
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+const hashString = (value) => {
+  let hash = 0;
+  for (const character of `${value}`) {
+    hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+  }
+  return hash;
+};
+
+const priceEnding = (value) => {
+  const rounded = Math.max(1, Math.round(value));
+  return rounded - 0.05;
+};
+
+const getMerchantPrice = ({ item, category, productKey }) => {
+  const explicitPrice = toNumber(item.price);
+  if (explicitPrice !== null && explicitPrice > 0) {
+    return {
+      price: explicitPrice,
+      priceSource: "merchant-feed",
+    };
+  }
+
+  if (process.env.ICECAT_ALLOW_CATEGORY_PRICING !== "1") {
+    throw new Error(
+      `Assortment item "${productKey}" is missing price. Set ICECAT_ALLOW_CATEGORY_PRICING=1 to use WILDPATH category prices.`,
+    );
+  }
+
+  const range = categoryPricePolicy[category];
+  if (!range) {
+    throw new Error(`No WILDPATH category price policy for ${category}.`);
+  }
+
+  const bucket = hashString(`${category}:${productKey}`) % 1000;
+  const ratio = bucket / 999;
+  const price = priceEnding(range.min + (range.max - range.min) * ratio);
+
+  return {
+    price,
+    priceSource: "wildpath-category-price-policy",
+  };
+};
 
 const getApprovedIcecatSource = async () => {
   const audit = await readJson(auditPath);
@@ -204,18 +257,14 @@ const normalizeIcecatSpecifications = (data) => {
 const mapAssortmentToRawRecord = ({ item, payload, requestUrl, contentToken }) => {
   const data = payload.data ?? {};
   const info = data.GeneralInfo ?? {};
-  const price = toNumber(item.price);
   const category = firstString(item.category);
+  const productKey = firstString(item.gtin, item.productCode, item.icecatId, info.IcecatId);
 
   if (!requiredCategories.includes(category)) {
     throw new Error(`Invalid WILDPATH category for Icecat item: ${category}`);
   }
 
-  if (price === null || price <= 0) {
-    throw new Error(
-      `Assortment item "${firstString(item.gtin, item.productCode, item.icecatId)}" is missing a positive merchant price.`,
-    );
-  }
+  const { price, priceSource } = getMerchantPrice({ item, category, productKey });
 
   const brand = firstString(info.Brand, item.brand, item.vendor);
   const productCode = firstString(info.BrandPartCode, item.productCode, item.sku, item.mpn);
@@ -242,6 +291,7 @@ const mapAssortmentToRawRecord = ({ item, payload, requestUrl, contentToken }) =
       vendor: brand,
       category,
       price,
+      priceSource,
       compareAtPrice: toNumber(item.compareAtPrice),
       rating: toNumber(item.rating),
       reviews: toNumber(item.reviews),
@@ -259,6 +309,7 @@ const mapAssortmentToRawRecord = ({ item, payload, requestUrl, contentToken }) =
         title: firstString(item.variantTitle, "Default"),
         optionValues: item.optionValues && typeof item.optionValues === "object" ? item.optionValues : {},
         price,
+        priceSource,
         compareAtPrice: toNumber(item.compareAtPrice),
         available: typeof item.available === "boolean" ? item.available : null,
       },

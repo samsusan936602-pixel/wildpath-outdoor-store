@@ -19,7 +19,8 @@ Current blocker:
 
 - Open Icecat requires a free account and access credentials.
 - Icecat provides product content, not WILDPATH's selling prices or availability.
-- A merchant feed with `category`, `price`, and either `gtin` or `brand + productCode` is still required before records can become sellable catalog products.
+- A merchant feed with `category` and either `gtin` or `brand + productCode` is required before records can be matched.
+- If `price` is absent, the importer can use `ICECAT_ALLOW_CATEGORY_PRICING=1` to assign WILDPATH merchant prices from category ranges. These prices are recorded as `wildpath-category-price-policy` and must not be treated as Icecat, manufacturer, or supplier prices.
 
 Required local input shape for `npm run import:icecat-open`:
 
