@@ -8,6 +8,7 @@
     "validate:catalog-sample-mode": "node scripts/validate-catalog.mjs data/products/catalog.json --sample",
     "validate:sample-catalog": "node scripts/validate-catalog.mjs data/products/sample-catalog.json",
     "import:sample": "node scripts/scrape/import-sample.mjs",
+    "import:icecat-open": "node scripts/scrape/import-icecat-open.mjs",
     "normalize:products": "node scripts/scrape/normalize-products.mjs",
     "localize:images": "node scripts/scrape/localize-images.mjs",
     "build": "next build",

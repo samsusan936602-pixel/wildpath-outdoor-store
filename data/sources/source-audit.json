@@ -1,4 +1,53 @@
 {
-  "checkedAt": "2026-07-08T00:00:00.000Z",
-  "sources": []
+  "checkedAt": "2026-07-09T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "open-icecat",
+      "baseUrl": "https://images.icecat.biz",
+      "apiBaseUrl": "https://live.icecat.biz",
+      "indexBaseUrl": "https://data.icecat.biz",
+      "robotsUrl": "https://icecat.biz/robots.txt",
+      "termsUrl": "https://iceclog.com/open-icecat-fair-use-policy/",
+      "documentationUrl": "https://iceclog.com/manual-how-to-import-product-content-into-your-webshop-via-icecat/",
+      "licenseSummary": "Open Icecat provides free brand-authorized product content to channel partners, subject to the Open Icecat Fair Use Policy, attribution/disclaimer requirements, robot compliance, and no AI-training use.",
+      "approvedForScrape": false,
+      "approvedForImageLocalization": false,
+      "rateLimitMs": 1500,
+      "allowedCategories": [
+        "New Arrivals",
+        "Tents & Shelters",
+        "Packs & Bags",
+        "Camp Kitchen",
+        "Lighting",
+        "Coolers",
+        "Hike & Explore"
+      ],
+      "requiresCredentials": true,
+      "requiredEnvironment": [
+        "ICECAT_SHOPNAME",
+        "ICECAT_API_TOKEN",
+        "ICECAT_CONTENT_TOKEN",
+        "ICECAT_ASSORTMENT_PATH"
+      ],
+      "priceCoverage": false,
+      "blockedReason": "Candidate source approved by policy research, but import remains disabled until an Open Icecat account token and a merchant price/SKU feed are provided. Icecat does not supply WILDPATH's selling prices.",
+      "checkedAt": "2026-07-09T00:00:00.000Z"
+    },
+    {
+      "id": "amazon-berkeley-objects",
+      "baseUrl": "https://amazon-berkeley-objects.s3.amazonaws.com",
+      "robotsUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/robots.txt",
+      "termsUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html#download",
+      "documentationUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html",
+      "licenseSummary": "Amazon Berkeley Objects is a CC BY 4.0 product metadata and catalog image dataset requiring attribution to Amazon.com and the dataset builders.",
+      "approvedForScrape": false,
+      "approvedForImageLocalization": false,
+      "rateLimitMs": 3000,
+      "allowedCategories": [],
+      "requiresCredentials": false,
+      "priceCoverage": false,
+      "blockedReason": "Reusable product images and metadata are available, but the dataset does not provide current sale prices, stock, or supplier authorization for WILDPATH resale. Use only as a supplemental image/spec research source unless paired with an authorized price feed.",
+      "checkedAt": "2026-07-09T00:00:00.000Z"
+    }
+  ]
 }
