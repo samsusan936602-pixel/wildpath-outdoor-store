@@ -27,3 +27,15 @@ test("customer provider owns every customer action and guarded persistence", () 
     assert.ok(source.includes(contract), `missing provider behavior: ${contract}`);
   }
 });
+
+test("customer provider rejects an invalid recovery email before account lookup", () => {
+  const source = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+
+  assert.ok(
+    source.includes("Enter a valid email address."),
+    "recovery must return the shared invalid-email message"
+  );
+});

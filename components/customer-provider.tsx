@@ -193,6 +193,10 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     password: string,
     confirmation: string
   ): Promise<ActionResult> => {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizeEmail(email))) {
+      return { ok: false, message: "Enter a valid email address." };
+    }
+
     const errors = validateNewPassword(password, confirmation);
     if (Object.keys(errors).length) return { ok: false, message: firstError(errors) };
 
