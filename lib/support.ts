@@ -9,7 +9,7 @@ export type SupportStatus = "Received";
 export type SupportFields = {
   name: string;
   email: string;
-  category: SupportCategory;
+  category: string;
   subject: string;
   message: string;
 };
@@ -21,10 +21,11 @@ export type AttachmentDescriptor = {
   size: number;
 };
 
-export type StoredSupportRequest = SupportFields & {
+export type StoredSupportRequest = Omit<SupportFields, "category"> & {
   id: string;
   accountId?: string;
   attachmentIds: string[];
+  category: SupportCategory;
   createdAt: string;
   requestNumber: string;
   status: SupportStatus;
