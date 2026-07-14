@@ -20,6 +20,59 @@ export function serializeCustomerData(data: CustomerData): string {
   return JSON.stringify(data);
 }
 
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+const hasStringFields = (value: Record<string, unknown>, fields: string[]) =>
+  fields.every((field) => typeof value[field] === "string");
+
+const isFiniteNumber = (value: unknown): value is number =>
+  typeof value === "number" && Number.isFinite(value);
+
+const isStoredAccount = (value: unknown): value is StoredAccount =>
+  isRecord(value) && hasStringFields(value, [
+    "id", "name", "email", "createdAt", "passwordHash", "passwordSalt"
+  ]);
+
+const isAccountSession = (value: unknown): value is AccountSession =>
+  isRecord(value) && hasStringFields(value, ["accountId", "createdAt"]);
+
+const isOrderLine = (value: unknown) =>
+  isRecord(value) &&
+  hasStringFields(value, ["id", "handle", "title", "imageSrc"]) &&
+  isFiniteNumber(value.unitPrice) &&
+  isFiniteNumber(value.quantity);
+
+const isOrderProgress = (value: unknown) =>
+  isRecord(value) && typeof value.label === "string" && typeof value.complete === "boolean";
+
+const isStoredOrder = (value: unknown): value is StoredOrder => {
+  if (!isRecord(value) || !hasStringFields(value, [
+    "id", "number", "accountId", "placedAt", "customerName", "paymentSummary"
+  ])) return false;
+
+  if (![
+    "Processing", "In transit", "Delivered"
+  ].includes(value.status as string)) return false;
+
+  return (
+    Array.isArray(value.lines) && value.lines.every(isOrderLine) &&
+    isFiniteNumber(value.subtotal) && isFiniteNumber(value.shipping) &&
+    isFiniteNumber(value.tax) && isFiniteNumber(value.total) &&
+    Array.isArray(value.deliveryAddress) && value.deliveryAddress.every((entry) => typeof entry === "string") &&
+    Array.isArray(value.progress) && value.progress.every(isOrderProgress) &&
+    (!("trackingReference" in value) || typeof value.trackingReference === "string")
+  );
+};
+
+const isStoredSupportRequest = (value: unknown): value is StoredSupportRequest =>
+  isRecord(value) &&
+  hasStringFields(value, ["id", "name", "email", "subject", "message", "createdAt", "requestNumber"]) &&
+  ["Product", "Order", "Delivery", "Return", "Account", "Other"].includes(value.category as string) &&
+  value.status === "Received" &&
+  Array.isArray(value.attachmentIds) && value.attachmentIds.every((id) => typeof id === "string") &&
+  (!("accountId" in value) || typeof value.accountId === "string");
+
 export function parseCustomerData(value: string | null | undefined): CustomerData {
   if (!value) return emptyCustomerData();
 
@@ -30,15 +83,13 @@ export function parseCustomerData(value: string | null | undefined): CustomerDat
     }
 
     const data = parsed as Record<string, unknown>;
-    const validSession =
-      data.session === null ||
-      (typeof data.session === "object" && data.session !== null && !Array.isArray(data.session));
+    const validSession = data.session === null || isAccountSession(data.session);
 
     if (
       data.version !== 1 ||
-      !Array.isArray(data.accounts) ||
-      !Array.isArray(data.orders) ||
-      !Array.isArray(data.requests) ||
+      !Array.isArray(data.accounts) || !data.accounts.every(isStoredAccount) ||
+      !Array.isArray(data.orders) || !data.orders.every(isStoredOrder) ||
+      !Array.isArray(data.requests) || !data.requests.every(isStoredSupportRequest) ||
       !validSession
     ) {
       return emptyCustomerData();

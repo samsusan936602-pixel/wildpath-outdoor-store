@@ -23,6 +23,43 @@ const validData = (): CustomerData => ({
   requests: []
 });
 
+const validOrder = () => ({
+  id: "order-1",
+  number: "OR-2607-01",
+  accountId: "account-1",
+  placedAt: "2026-07-14",
+  status: "Processing",
+  lines: [{
+    id: "product-1",
+    handle: "trail-tent",
+    title: "Trail Tent",
+    imageSrc: "/tent.webp",
+    unitPrice: 129.5,
+    quantity: 1
+  }],
+  subtotal: 129.5,
+  shipping: 0,
+  tax: 10,
+  total: 139.5,
+  customerName: "Ada Lovelace",
+  deliveryAddress: ["Ada Lovelace", "San Francisco, CA"],
+  paymentSummary: "Visa ending in 4242",
+  progress: [{ label: "Order placed", complete: true }]
+});
+
+const validRequest = () => ({
+  id: "request-1",
+  name: "Ada Lovelace",
+  email: "ada@example.com",
+  category: "Product",
+  subject: "Question",
+  message: "Please help with this product question.",
+  attachmentIds: [],
+  createdAt: "2026-07-14T00:00:00.000Z",
+  requestNumber: "ORS-20260714-QUEST1",
+  status: "Received"
+});
+
 test("serializes and restores valid version-one customer data", () => {
   const data = validData();
   const serialized = serializeCustomerData(data);
@@ -47,5 +84,23 @@ test("returns fresh empty customer data for missing or malformed payloads", () =
     const parsed = parseCustomerData(payload);
     assert.deepEqual(parsed, emptyCustomerData());
     assert.notEqual(parsed.accounts, emptyCustomerData().accounts);
+  }
+});
+
+test("rejects malformed nested customer records instead of returning partial data", () => {
+  const cases = [
+    { accounts: [{ ...validData().accounts[0], email: 42 }] },
+    { session: { accountId: "account-1" } },
+    { orders: [{ ...validOrder(), lines: [{ ...validOrder().lines[0], quantity: "1" }] }] },
+    { orders: [{ ...validOrder(), progress: [{ label: "Placed", complete: "yes" }] }] },
+    { requests: [{ ...validRequest(), attachmentIds: [42] }] },
+    { requests: [{ ...validRequest(), category: "Unknown" }] }
+  ];
+
+  for (const changes of cases) {
+    const payload = { ...validData(), ...changes };
+    const parsed = parseCustomerData(JSON.stringify(payload));
+    assert.deepEqual(parsed, emptyCustomerData());
+    assert.notEqual(parsed, payload);
   }
 });
