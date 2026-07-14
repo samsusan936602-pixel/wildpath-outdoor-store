@@ -100,6 +100,9 @@ export function CustomerServiceForm() {
     if (!mounted.current) return;
     setSubmitting(false);
     if (!result.ok) {
+      if (fields.orderId.trim() && result.message === "Choose an order from your account.") {
+        setErrors((current) => ({ ...current, orderId: result.message }));
+      }
       setStatus(result.message);
       return;
     }
@@ -133,11 +136,12 @@ export function CustomerServiceForm() {
           </label>
           {errors.category ? <p className="field-error" id="support-category-error">{errors.category}</p> : null}
           <label htmlFor="support-order">Related order <span className="muted">(optional)</span>
-            <select ref={(node) => { fieldRefs.current.orderId = node; }} id="support-order" disabled={submitting} value={fields.orderId} onChange={(event) => updateField("orderId", event.target.value)}>
+            <select ref={(node) => { fieldRefs.current.orderId = node; }} id="support-order" disabled={submitting} aria-invalid={Boolean(errors.orderId)} aria-describedby={errors.orderId ? "support-order-error" : undefined} value={fields.orderId} onChange={(event) => updateField("orderId", event.target.value)}>
               <option value="">No related order</option>
               {ready && account ? orders.map((order) => <option key={order.id} value={order.id}>{order.number}</option>) : null}
             </select>
           </label>
+          {errors.orderId ? <p className="field-error" id="support-order-error">{errors.orderId}</p> : null}
           <label className="form-grid-full" htmlFor="support-subject">Subject
             <input ref={(node) => { fieldRefs.current.subject = node; }} id="support-subject" disabled={submitting} aria-invalid={Boolean(errors.subject)} aria-describedby={errors.subject ? "support-subject-error" : undefined} value={fields.subject} onChange={(event) => updateField("subject", event.target.value)} />
           </label>

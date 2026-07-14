@@ -59,3 +59,26 @@ test("customer state mutations guard against stale async data and storage clears
 
   assert.ok(!support.includes("localStorage"), "support metadata must not use legacy browser storage");
 });
+
+test("provider is the related-order ownership boundary before attachment persistence", () => {
+  const provider = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+
+  for (const contract of [
+    "const submittedAccountId = dataRef.current.session?.accountId",
+    "fields.orderId.trim()",
+    "Choose an order from your account.",
+    "order.id === relatedOrderId && order.accountId === submittedAccountId",
+    "const requestId = crypto.randomUUID()",
+    "await saveRequestAttachments"
+  ]) {
+    assert.ok(provider.includes(contract), `missing related-order ownership guard: ${contract}`);
+  }
+
+  assert.ok(
+    provider.indexOf("Choose an order from your account.") < provider.indexOf("await saveRequestAttachments"),
+    "related-order ownership must be checked before attachments are persisted"
+  );
+});

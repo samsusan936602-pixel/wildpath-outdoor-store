@@ -96,7 +96,16 @@ export function parseCustomerData(value: string | null | undefined): CustomerDat
       return emptyCustomerData();
     }
 
-    return data as CustomerData;
+    const customerData = data as CustomerData;
+    const validRelatedOrders = customerData.requests.every((request) =>
+      !request.orderId || Boolean(
+        request.accountId && customerData.orders.some(
+          (order) => order.id === request.orderId && order.accountId === request.accountId
+        )
+      )
+    );
+
+    return validRelatedOrders ? customerData : emptyCustomerData();
   } catch {
     return emptyCustomerData();
   }

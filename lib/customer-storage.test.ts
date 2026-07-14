@@ -28,7 +28,7 @@ const validOrder = () => ({
   number: "OR-2607-01",
   accountId: "account-1",
   placedAt: "2026-07-14",
-  status: "Processing",
+  status: "Processing" as const,
   lines: [{
     id: "product-1",
     handle: "trail-tent",
@@ -106,8 +106,34 @@ test("rejects malformed nested customer records instead of returning partial dat
   }
 });
 
-test("accepts a request with an optional related order id", () => {
+test("accepts an owned related order id", () => {
   const data = validData();
-  data.requests = [{ ...validRequest(), orderId: "order-1" }];
+  data.orders = [validOrder()];
+  data.requests = [{ ...validRequest(), accountId: "account-1", orderId: "order-1" }];
   assert.deepEqual(parseCustomerData(serializeCustomerData(data)), data);
+});
+
+test("rejects guest nonexistent and foreign related order references", () => {
+  const cases: CustomerData[] = [
+    {
+      ...validData(),
+      orders: [validOrder()],
+      requests: [{ ...validRequest(), orderId: "order-1" }]
+    },
+    {
+      ...validData(),
+      orders: [validOrder()],
+      requests: [{ ...validRequest(), accountId: "account-1", orderId: "missing-order" }]
+    },
+    {
+      ...validData(),
+      accounts: [...validData().accounts, { ...validData().accounts[0], id: "account-2", email: "other@example.com" }],
+      orders: [{ ...validOrder(), accountId: "account-2" }],
+      requests: [{ ...validRequest(), accountId: "account-1", orderId: "order-1" }]
+    }
+  ];
+
+  for (const data of cases) {
+    assert.deepEqual(parseCustomerData(serializeCustomerData(data)), emptyCustomerData());
+  }
 });

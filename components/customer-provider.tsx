@@ -268,12 +268,19 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     files: readonly File[]
   ): Promise<SubmitResult> => {
     const fieldErrors = validateSupportFields(fields);
-    const attachmentErrors = validateAttachments(files.map(({ name, type, size }) => ({ name, type, size, id: "" })));
     if (Object.keys(fieldErrors).length) return { ok: false, message: firstError(fieldErrors) };
+    const submittedAccountId = dataRef.current.session?.accountId;
+    const current = dataRef.current;
+    const relatedOrderId = fields.orderId.trim();
+    if (relatedOrderId && (!submittedAccountId || !current.orders.some(
+      (order) => order.id === relatedOrderId && order.accountId === submittedAccountId
+    ))) {
+      return { ok: false, message: "Choose an order from your account." };
+    }
+    const attachmentErrors = validateAttachments(files.map(({ name, type, size }) => ({ name, type, size, id: "" })));
     if (attachmentErrors.attachments) return { ok: false, message: attachmentErrors.attachments };
 
     const requestId = crypto.randomUUID();
-    const submittedAccountId = dataRef.current.session?.accountId;
     try {
       const attachmentIds = await saveRequestAttachments(requestId, Array.from(files));
       try {
