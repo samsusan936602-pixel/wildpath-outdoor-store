@@ -10,7 +10,7 @@ const getInitials = (name: string) =>
     .split(/\s+/)
     .filter(Boolean)
     .slice(0, 2)
-    .map((part) => part[0]?.toUpperCase())
+    .map((part) => Array.from(part)[0]?.toUpperCase())
     .join("");
 
 export function AccountEntry() {
@@ -34,7 +34,11 @@ export function AccountEntry() {
 
   return (
     <Link className="icon-button" href="/account/" aria-label={`Open account for ${account.name}`}>
-      <span className="account-entry-initials" aria-hidden="true">{getInitials(account.name)}</span>
+      {getInitials(account.name) ? (
+        <span className="account-entry-initials" aria-hidden="true">{getInitials(account.name)}</span>
+      ) : (
+        <UserRound size={20} strokeWidth={2} aria-hidden="true" />
+      )}
     </Link>
   );
 }

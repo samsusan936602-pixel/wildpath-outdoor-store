@@ -15,10 +15,16 @@ test("customer service supports guests members orders images and history", () =>
     "files.length >= 3",
     "Related order",
     "Request received",
-    "aria-live"
+    "aria-live",
+    "Customer service request",
+    "Provide the details below and keep the request number for your records.",
+    'submitting ? "Submitting…" : "Submit request"'
   ]) {
     assert.ok(form.includes(contract), `form missing ${contract}`);
   }
+
+  assert.ok(!form.includes("we will review"), "form must not promise human review");
+  assert.ok(!form.includes("Sending your request."), "form must use neutral submission status");
 
   for (const contract of ["getRequestAttachments", "Request history", "Received", "attachment"]) {
     assert.ok(history.includes(contract), `history missing ${contract}`);

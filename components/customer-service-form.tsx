@@ -98,7 +98,7 @@ export function CustomerServiceForm() {
     }
 
     setSubmitting(true);
-    setStatus("Sending your request.");
+    setStatus("Submitting request.");
     const result = await submitSupportRequest(fields, files.map(({ file }) => file));
     if (!mounted.current) return;
     setSubmitting(false);
@@ -118,8 +118,8 @@ export function CustomerServiceForm() {
 
   return (
     <section className="support-form" aria-labelledby="support-form-title">
-      <h2 id="support-form-title">Send a request</h2>
-      <p className="muted">Tell us what you need and we will review your request.</p>
+      <h2 id="support-form-title">Customer service request</h2>
+      <p className="muted">Provide the details below and keep the request number for your records.</p>
       <form noValidate onSubmit={submit}>
         <div className="sr-only" aria-live="polite" aria-atomic="true">{status}</div>
         <div className="form-grid">
@@ -165,7 +165,10 @@ export function CustomerServiceForm() {
             <button type="button" disabled={submitting} onClick={() => removeFile(index)}>Remove {file.name}</button>
           </li>)}
         </ul> : null}
+        {/*
         <button className="button button-dark" disabled={submitting} type="submit">{submitting ? "Sending…" : "Send request"}</button>
+        */}
+        <button className="button button-dark" disabled={submitting} type="submit">{submitting ? "Submitting…" : "Submit request"}</button>
       </form>
     </section>
   );
