@@ -48,7 +48,7 @@ test("validates at most three supported image attachments under 3 MB", () => {
   assert.equal(validateAttachments([image("1", "image/png", 3 * 1024 * 1024 + 1)]).attachments, "Each image must be 3 MB or smaller.");
 });
 
-test("creates deterministic requests and returns account history newest first", () => {
+test("creates deterministic requests without browser storage and filters supplied history newest first", () => {
   const storage = new MemoryStorage();
   Object.defineProperty(globalThis, "localStorage", { configurable: true, value: storage });
   const older = createSupportRequest("account-7", validFields, ["photo-1"], new Date("2026-07-10T12:00:00Z"), "req-old-ABC123");
@@ -63,7 +63,7 @@ test("creates deterministic requests and returns account history newest first", 
   assert.equal(older.category, "Order");
   assert.equal(older.requestNumber, "ORS-20260710-ABC123");
   assert.deepEqual(older.attachmentIds, ["photo-1"]);
-  assert.deepEqual(getAccountRequests("account-7"), [newer, older]);
-  assert.deepEqual(getAccountRequests("missing"), []);
-  assert.equal(JSON.parse(storage.getItem(CUSTOMER_REQUESTS_KEY)!).length, 3);
+  assert.deepEqual(getAccountRequests([older, newer], "account-7"), [newer, older]);
+  assert.deepEqual(getAccountRequests([older, newer], "missing"), []);
+  assert.equal(storage.getItem(CUSTOMER_REQUESTS_KEY), null);
 });

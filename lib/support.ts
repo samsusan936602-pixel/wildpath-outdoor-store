@@ -67,15 +67,6 @@ export function validateAttachments(attachments: AttachmentDescriptor[]): Attach
   return {};
 }
 
-const readRequests = (): StoredSupportRequest[] => {
-  const value = globalThis.localStorage?.getItem(CUSTOMER_REQUESTS_KEY);
-  return value ? JSON.parse(value) as StoredSupportRequest[] : [];
-};
-
-const writeRequests = (requests: StoredSupportRequest[]) => {
-  globalThis.localStorage?.setItem(CUSTOMER_REQUESTS_KEY, JSON.stringify(requests));
-};
-
 const requestNumberFor = (id: string, date: Date) => {
   const datePart = date.toISOString().slice(0, 10).replaceAll("-", "");
   const idPart = id.replace(/[^a-z0-9]/gi, "").slice(-6).toUpperCase();
@@ -106,12 +97,14 @@ export function createSupportRequest(
     status: "Received"
   };
 
-  writeRequests([...readRequests(), request]);
   return request;
 }
 
-export function getAccountRequests(accountId: string): StoredSupportRequest[] {
-  return readRequests()
+export function getAccountRequests(
+  requests: readonly StoredSupportRequest[],
+  accountId: string
+): StoredSupportRequest[] {
+  return requests
     .filter((request) => request.accountId === accountId)
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }

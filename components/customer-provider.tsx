@@ -119,8 +119,8 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
 
   useEffect(() => {
     const handleStorage = (event: StorageEvent) => {
-      if (event.key !== CUSTOMER_DATA_KEY) return;
-      replaceData(parseCustomerData(event.newValue));
+      if (event.key !== CUSTOMER_DATA_KEY && event.key !== null) return;
+      replaceData(parseCustomerData(event.key === null ? null : event.newValue));
     };
 
     window.addEventListener("storage", handleStorage);
@@ -143,13 +143,12 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     const errors = validateRegistration(fields);
     if (Object.keys(errors).length) return { ok: false, message: firstError(errors) };
 
-    const current = dataRef.current;
     const email = normalizeEmail(fields.email);
+    const password = await createPasswordRecord(fields.password);
+    const current = dataRef.current;
     if (current.accounts.some((candidate) => normalizeEmail(candidate.email) === email)) {
       return { ok: false, message: "An account already uses this email. Sign in instead." };
     }
-
-    const password = await createPasswordRecord(fields.password);
     const now = new Date().toISOString();
     const account: StoredAccount = {
       id: crypto.randomUUID(),
@@ -171,11 +170,22 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
   }, [commit]);
 
   const signIn = useCallback(async (email: string, password: string): Promise<ActionResult> => {
-    const current = dataRef.current;
-    const account = current.accounts.find(
+    const account = dataRef.current.accounts.find(
       (candidate) => normalizeEmail(candidate.email) === normalizeEmail(email)
     );
     if (!account || !(await verifyPassword(password, account))) {
+      return { ok: false, message: "We couldn't sign you in with those details." };
+    }
+
+    const verifiedRecord = {
+      passwordHash: account.passwordHash,
+      passwordSalt: account.passwordSalt
+    };
+    const current = dataRef.current;
+    const latestAccount = current.accounts.find((candidate) => candidate.id === account.id);
+    if (!latestAccount ||
+      latestAccount.passwordHash !== verifiedRecord.passwordHash ||
+      latestAccount.passwordSalt !== verifiedRecord.passwordSalt) {
       return { ok: false, message: "We couldn't sign you in with those details." };
     }
 
@@ -200,13 +210,16 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     const errors = validateNewPassword(password, confirmation);
     if (Object.keys(errors).length) return { ok: false, message: firstError(errors) };
 
-    const current = dataRef.current;
-    const account = current.accounts.find(
+    const account = dataRef.current.accounts.find(
       (candidate) => normalizeEmail(candidate.email) === normalizeEmail(email)
     );
     if (!account) return { ok: false, message: "No account matches that email address." };
 
     const record = await createPasswordRecord(password);
+    const current = dataRef.current;
+    if (!current.accounts.some((candidate) => candidate.id === account.id)) {
+      return { ok: false, message: "No account matches that email address." };
+    }
     const next = {
       ...current,
       accounts: current.accounts.map((candidate) =>
@@ -260,12 +273,13 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     if (attachmentErrors.attachments) return { ok: false, message: attachmentErrors.attachments };
 
     const requestId = crypto.randomUUID();
+    const submittedAccountId = dataRef.current.session?.accountId;
     try {
       const attachmentIds = await saveRequestAttachments(requestId, Array.from(files));
       try {
         const current = dataRef.current;
         const request = createSupportRequest(
-          current.session?.accountId,
+          submittedAccountId,
           fields,
           attachmentIds,
           new Date(),

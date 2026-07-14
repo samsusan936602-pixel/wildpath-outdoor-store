@@ -39,3 +39,23 @@ test("customer provider rejects an invalid recovery email before account lookup"
     "recovery must return the shared invalid-email message"
   );
 });
+
+test("customer state mutations guard against stale async data and storage clears", () => {
+  const provider = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+  const support = readFileSync(new URL("./support.ts", import.meta.url), "utf8");
+
+  for (const contract of [
+    "const submittedAccountId = dataRef.current.session?.accountId",
+    "event.key !== CUSTOMER_DATA_KEY && event.key !== null",
+    "const verifiedRecord = {",
+    "await createPasswordRecord(fields.password)",
+    "await createPasswordRecord(password)"
+  ]) {
+    assert.ok(provider.includes(contract), `missing stale-state guard: ${contract}`);
+  }
+
+  assert.ok(!support.includes("localStorage"), "support metadata must not use legacy browser storage");
+});
