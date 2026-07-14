@@ -71,7 +71,8 @@ const isStoredSupportRequest = (value: unknown): value is StoredSupportRequest =
   ["Product", "Order", "Delivery", "Return", "Account", "Other"].includes(value.category as string) &&
   value.status === "Received" &&
   Array.isArray(value.attachmentIds) && value.attachmentIds.every((id) => typeof id === "string") &&
-  (!("accountId" in value) || typeof value.accountId === "string");
+  (!("accountId" in value) || typeof value.accountId === "string") &&
+  (!("orderId" in value) || typeof value.orderId === "string");
 
 export function parseCustomerData(value: string | null | undefined): CustomerData {
   if (!value) return emptyCustomerData();

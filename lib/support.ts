@@ -10,6 +10,7 @@ export type SupportFields = {
   name: string;
   email: string;
   category: string;
+  orderId: string;
   subject: string;
   message: string;
 };
@@ -21,9 +22,10 @@ export type AttachmentDescriptor = {
   size: number;
 };
 
-export type StoredSupportRequest = Omit<SupportFields, "category"> & {
+export type StoredSupportRequest = Omit<SupportFields, "category" | "orderId"> & {
   id: string;
   accountId?: string;
+  orderId?: string;
   attachmentIds: string[];
   category: SupportCategory;
   createdAt: string;
@@ -89,6 +91,7 @@ export function createSupportRequest(
     name: fields.name.trim(),
     email: normalizeEmail(fields.email),
     category,
+    ...(fields.orderId.trim() ? { orderId: fields.orderId.trim() } : {}),
     subject: fields.subject.trim(),
     message: fields.message.trim(),
     attachmentIds: [...attachmentIds],

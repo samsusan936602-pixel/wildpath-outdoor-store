@@ -24,12 +24,13 @@ const validFields: SupportFields = {
   name: "  Alex Morgan ",
   email: "  ALEX@Example.COM ",
   category: "  Order  ",
+  orderId: "  order-7  ",
   subject: "Missing camp stove",
   message: "The stove was missing from my delivered order."
 };
 
 test("validates required support fields with exact customer messages", () => {
-  assert.deepEqual(validateSupportFields({ name: "", email: "bad", category: "", subject: "", message: "too short" }), {
+  assert.deepEqual(validateSupportFields({ name: "", email: "bad", category: "", orderId: "", subject: "", message: "too short" }), {
     name: "Enter your full name.",
     email: "Enter a valid email address.",
     category: "Choose a category.",
@@ -61,9 +62,23 @@ test("creates deterministic requests without browser storage and filters supplie
   assert.equal(older.name, "Alex Morgan");
   assert.equal(older.email, "alex@example.com");
   assert.equal(older.category, "Order");
+  assert.equal(older.orderId, "order-7");
   assert.equal(older.requestNumber, "ORS-20260710-ABC123");
   assert.deepEqual(older.attachmentIds, ["photo-1"]);
   assert.deepEqual(getAccountRequests([older, newer], "account-7"), [newer, older]);
   assert.deepEqual(getAccountRequests([older, newer], "missing"), []);
   assert.equal(storage.getItem(CUSTOMER_REQUESTS_KEY), null);
+});
+
+test("allows an empty related order and omits it from a stored request", () => {
+  const request = createSupportRequest(
+    "account-7",
+    { ...validFields, orderId: "   " },
+    [],
+    new Date("2026-07-14T00:00:00Z"),
+    "request-empty-order"
+  );
+
+  assert.equal(validateSupportFields({ ...validFields, orderId: "" }).orderId, undefined);
+  assert.equal("orderId" in request, false);
 });

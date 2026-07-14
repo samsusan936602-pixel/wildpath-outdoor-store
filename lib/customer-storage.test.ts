@@ -51,13 +51,13 @@ const validRequest = () => ({
   id: "request-1",
   name: "Ada Lovelace",
   email: "ada@example.com",
-  category: "Product",
+  category: "Product" as const,
   subject: "Question",
   message: "Please help with this product question.",
   attachmentIds: [],
   createdAt: "2026-07-14T00:00:00.000Z",
   requestNumber: "ORS-20260714-QUEST1",
-  status: "Received"
+  status: "Received" as const
 });
 
 test("serializes and restores valid version-one customer data", () => {
@@ -95,6 +95,7 @@ test("rejects malformed nested customer records instead of returning partial dat
     { orders: [{ ...validOrder(), progress: [{ label: "Placed", complete: "yes" }] }] },
     { requests: [{ ...validRequest(), attachmentIds: [42] }] },
     { requests: [{ ...validRequest(), category: "Unknown" }] }
+    ,{ requests: [{ ...validRequest(), orderId: 42 }] }
   ];
 
   for (const changes of cases) {
@@ -103,4 +104,10 @@ test("rejects malformed nested customer records instead of returning partial dat
     assert.deepEqual(parsed, emptyCustomerData());
     assert.notEqual(parsed, payload);
   }
+});
+
+test("accepts a request with an optional related order id", () => {
+  const data = validData();
+  data.requests = [{ ...validRequest(), orderId: "order-1" }];
+  assert.deepEqual(parseCustomerData(serializeCustomerData(data)), data);
 });
