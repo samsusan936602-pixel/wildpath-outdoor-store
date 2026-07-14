@@ -24,3 +24,12 @@ test("customer service supports guests members orders images and history", () =>
     assert.ok(history.includes(contract), `history missing ${contract}`);
   }
 });
+
+test("customer service form restores its mounted guard for Strict Mode remounts", () => {
+  const form = read("../components/customer-service-form.tsx");
+  const setup = form.indexOf("mounted.current = true;");
+  const cleanup = form.indexOf("mounted.current = false;");
+
+  assert.ok(setup >= 0, "form must restore its mounted guard in effect setup");
+  assert.ok(cleanup > setup, "form cleanup must run after mounted guard setup");
+});

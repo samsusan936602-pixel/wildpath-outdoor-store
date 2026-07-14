@@ -82,3 +82,29 @@ test("provider is the related-order ownership boundary before attachment persist
     "related-order ownership must be checked before attachments are persisted"
   );
 });
+
+test("provider revalidates related-order ownership after attachment persistence", () => {
+  const provider = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+
+  for (const contract of [
+    "const latest = dataRef.current",
+    "latest.session?.accountId !== submittedAccountId",
+    "latest.orders.some(",
+    "await deleteRequestAttachments(requestId)",
+    "Choose an order from your account."
+  ]) {
+    assert.ok(provider.includes(contract), `missing post-save ownership guard: ${contract}`);
+  }
+
+  assert.ok(
+    provider.indexOf("const latest = dataRef.current") > provider.indexOf("await saveRequestAttachments"),
+    "ownership must be rechecked after attachment persistence"
+  );
+  assert.ok(
+    provider.indexOf("const latest = dataRef.current") < provider.indexOf("createSupportRequest("),
+    "ownership must be rechecked before request metadata is created"
+  );
+});

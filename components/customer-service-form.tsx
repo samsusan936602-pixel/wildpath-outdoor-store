@@ -42,9 +42,12 @@ export function CustomerServiceForm() {
     filesRef.current = files;
   }, [files]);
 
-  useEffect(() => () => {
-    mounted.current = false;
-    filesRef.current.forEach(({ url }) => URL.revokeObjectURL(url));
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+      filesRef.current.forEach(({ url }) => URL.revokeObjectURL(url));
+    };
   }, []);
 
   const updateField = (field: keyof SupportFields, value: string) => {

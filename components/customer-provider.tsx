@@ -284,7 +284,16 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     try {
       const attachmentIds = await saveRequestAttachments(requestId, Array.from(files));
       try {
-        const current = dataRef.current;
+        const latest = dataRef.current;
+        if (relatedOrderId && (
+          latest.session?.accountId !== submittedAccountId ||
+          !latest.orders.some(
+            (order) => order.id === relatedOrderId && order.accountId === submittedAccountId
+          )
+        )) {
+          await deleteRequestAttachments(requestId);
+          return { ok: false, message: "Choose an order from your account." };
+        }
         const request = createSupportRequest(
           submittedAccountId,
           fields,
@@ -292,7 +301,7 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
           new Date(),
           requestId
         );
-        const next = { ...current, requests: [...current.requests, request] };
+        const next = { ...latest, requests: [...latest.requests, request] };
         if (!commit(next)) throw new Error("Customer data storage is unavailable.");
         return { ok: true, request };
       } catch (error) {
