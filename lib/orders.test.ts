@@ -60,7 +60,11 @@ test("creates three preset orders from six products and rejects undersized input
   assert.equal(orders[0].trackingReference, undefined);
   assert.match(orders[1].trackingReference ?? "", /^TRK-/);
   assert.match(orders[2].trackingReference ?? "", /^TRK-/);
-  assert.deepEqual(orders.map((order) => order.total), orders.map((order) => getOrderTotal(order)));
+  assert.deepEqual(orders.map((order) => order.subtotal), [75.5, 18.25, 81.75]);
+  assert.deepEqual(orders.map((order) => order.shipping), [0, 9.95, 0]);
+  assert.deepEqual(orders.map((order) => order.tax), [6.23, 1.51, 6.74]);
+  assert.deepEqual(orders.map((order) => order.total), [81.73, 29.71, 88.49]);
+  assert.deepEqual(orders.map((order) => getOrderTotal(order)), [81.73, 29.71, 88.49]);
 });
 
 test("findAccountOrder only returns the matching order for the owning account", () => {
@@ -69,4 +73,15 @@ test("findAccountOrder only returns the matching order for the owning account", 
   assert.equal(findAccountOrder(orders, "acct-1", "acct-1-02")?.id, "acct-1-02");
   assert.equal(findAccountOrder(orders, "acct-2", "acct-1-02"), undefined);
   assert.equal(findAccountOrder(orders, "acct-1", "missing"), undefined);
+});
+
+test("preset order progress is independent per order", () => {
+  const [firstOrder] = createPresetOrders("acct-1", "Alex Morgan", products);
+  const [secondOrder] = createPresetOrders("acct-2", "Alex Morgan", products);
+
+  firstOrder.progress[0].complete = false;
+
+  assert.equal(secondOrder.progress[0].complete, true);
+  assert.notStrictEqual(firstOrder.progress, secondOrder.progress);
+  assert.notStrictEqual(firstOrder.progress[0], secondOrder.progress[0]);
 });

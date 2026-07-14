@@ -91,7 +91,8 @@ const buildOrderId = (accountId: string, suffix: string) => `${accountId}-${suff
 
 const buildOrderNumber = (suffix: string) => `OR-2607-${suffix}`;
 
-const buildProgress = (statusIndex: number) => ORDER_PROGRESS[statusIndex];
+const buildProgress = (statusIndex: number) =>
+  ORDER_PROGRESS[statusIndex].map((entry) => ({ ...entry }));
 
 export function getOrderTotal(order: StoredOrder): number {
   return roundCents(order.subtotal + order.shipping + order.tax);
