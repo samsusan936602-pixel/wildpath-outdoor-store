@@ -122,42 +122,56 @@ export function CustomerServiceForm() {
       <h2 id="support-form-title">Customer service request</h2>
       <p className="muted">Provide the details below and keep the request number for your records.</p>
       <form noValidate onSubmit={submit}>
-        <div className="sr-only" aria-live="polite" aria-atomic="true">{status}</div>
+        {status ? <div className="support-status" role="status" aria-live="polite" aria-atomic="true">{status}</div> : null}
         <div className="form-grid">
-          <label htmlFor="support-name">Full name
-            <input ref={(node) => { fieldRefs.current.name = node; }} id="support-name" autoComplete="name" disabled={submitting} aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "support-name-error" : undefined} value={fields.name} onChange={(event) => updateField("name", event.target.value)} />
-          </label>
-          {errors.name ? <p className="field-error" id="support-name-error">{errors.name}</p> : null}
-          <label htmlFor="support-email">Email address
-            <input ref={(node) => { fieldRefs.current.email = node; }} id="support-email" type="email" autoComplete="email" disabled={submitting} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "support-email-error" : undefined} value={fields.email} onChange={(event) => updateField("email", event.target.value)} />
-          </label>
-          {errors.email ? <p className="field-error" id="support-email-error">{errors.email}</p> : null}
-          <label htmlFor="support-category">Category
-            <select ref={(node) => { fieldRefs.current.category = node; }} id="support-category" disabled={submitting} aria-invalid={Boolean(errors.category)} aria-describedby={errors.category ? "support-category-error" : undefined} value={fields.category} onChange={(event) => updateField("category", event.target.value)}>
-              <option value="">Choose a category</option>
-              {SUPPORT_CATEGORIES.map((category) => <option key={category} value={category}>{category}</option>)}
-            </select>
-          </label>
-          {errors.category ? <p className="field-error" id="support-category-error">{errors.category}</p> : null}
-          <label htmlFor="support-order">Related order <span className="muted">(optional)</span>
-            <select ref={(node) => { fieldRefs.current.orderId = node; }} id="support-order" disabled={submitting} aria-invalid={Boolean(errors.orderId)} aria-describedby={errors.orderId ? "support-order-error" : undefined} value={fields.orderId} onChange={(event) => updateField("orderId", event.target.value)}>
-              <option value="">No related order</option>
-              {ready && account ? orders.map((order) => <option key={order.id} value={order.id}>{order.number}</option>) : null}
-            </select>
-          </label>
-          {errors.orderId ? <p className="field-error" id="support-order-error">{errors.orderId}</p> : null}
-          <label className="form-grid-full" htmlFor="support-subject">Subject
-            <input ref={(node) => { fieldRefs.current.subject = node; }} id="support-subject" disabled={submitting} aria-invalid={Boolean(errors.subject)} aria-describedby={errors.subject ? "support-subject-error" : undefined} value={fields.subject} onChange={(event) => updateField("subject", event.target.value)} />
-          </label>
-          {errors.subject ? <p className="field-error" id="support-subject-error">{errors.subject}</p> : null}
-          <label className="form-grid-full" htmlFor="support-message">Message
-            <textarea ref={(node) => { fieldRefs.current.message = node; }} id="support-message" rows={6} disabled={submitting} aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "support-message-error" : undefined} value={fields.message} onChange={(event) => updateField("message", event.target.value)} />
-          </label>
-          {errors.message ? <p className="field-error" id="support-message-error">{errors.message}</p> : null}
-          <label className="form-grid-full" htmlFor="support-images">Images <span className="muted">(up to 3, 3 MB each)</span>
-            <input ref={(node) => { fieldRefs.current.attachments = node; }} id="support-images" type="file" accept="image/jpeg,image/png,image/webp" multiple disabled={submitting || files.length >= 3} aria-invalid={Boolean(errors.attachments)} aria-describedby={errors.attachments ? "support-images-error" : undefined} onChange={(event) => { addFiles(event.currentTarget.files); event.currentTarget.value = ""; }} />
-          </label>
-          {errors.attachments ? <p className="field-error" id="support-images-error">{errors.attachments}</p> : null}
+          <div className="support-field">
+            <label htmlFor="support-name">Full name
+              <input ref={(node) => { fieldRefs.current.name = node; }} id="support-name" autoComplete="name" disabled={submitting} aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "support-name-error" : undefined} value={fields.name} onChange={(event) => updateField("name", event.target.value)} />
+            </label>
+            {errors.name ? <p className="field-error" id="support-name-error">{errors.name}</p> : null}
+          </div>
+          <div className="support-field">
+            <label htmlFor="support-email">Email address
+              <input ref={(node) => { fieldRefs.current.email = node; }} id="support-email" type="email" autoComplete="email" disabled={submitting} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "support-email-error" : undefined} value={fields.email} onChange={(event) => updateField("email", event.target.value)} />
+            </label>
+            {errors.email ? <p className="field-error" id="support-email-error">{errors.email}</p> : null}
+          </div>
+          <div className="support-field">
+            <label htmlFor="support-category">Category
+              <select ref={(node) => { fieldRefs.current.category = node; }} id="support-category" disabled={submitting} aria-invalid={Boolean(errors.category)} aria-describedby={errors.category ? "support-category-error" : undefined} value={fields.category} onChange={(event) => updateField("category", event.target.value)}>
+                <option value="">Choose a category</option>
+                {SUPPORT_CATEGORIES.map((category) => <option key={category} value={category}>{category}</option>)}
+              </select>
+            </label>
+            {errors.category ? <p className="field-error" id="support-category-error">{errors.category}</p> : null}
+          </div>
+          <div className="support-field">
+            <label htmlFor="support-order">Related order <span className="muted">(optional)</span>
+              <select ref={(node) => { fieldRefs.current.orderId = node; }} id="support-order" disabled={submitting} aria-invalid={Boolean(errors.orderId)} aria-describedby={errors.orderId ? "support-order-error" : undefined} value={fields.orderId} onChange={(event) => updateField("orderId", event.target.value)}>
+                <option value="">No related order</option>
+                {ready && account ? orders.map((order) => <option key={order.id} value={order.id}>{order.number}</option>) : null}
+              </select>
+            </label>
+            {errors.orderId ? <p className="field-error" id="support-order-error">{errors.orderId}</p> : null}
+          </div>
+          <div className="support-field form-grid-full">
+            <label htmlFor="support-subject">Subject
+              <input ref={(node) => { fieldRefs.current.subject = node; }} id="support-subject" disabled={submitting} aria-invalid={Boolean(errors.subject)} aria-describedby={errors.subject ? "support-subject-error" : undefined} value={fields.subject} onChange={(event) => updateField("subject", event.target.value)} />
+            </label>
+            {errors.subject ? <p className="field-error" id="support-subject-error">{errors.subject}</p> : null}
+          </div>
+          <div className="support-field form-grid-full">
+            <label htmlFor="support-message">Message
+              <textarea ref={(node) => { fieldRefs.current.message = node; }} id="support-message" rows={6} disabled={submitting} aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "support-message-error" : undefined} value={fields.message} onChange={(event) => updateField("message", event.target.value)} />
+            </label>
+            {errors.message ? <p className="field-error" id="support-message-error">{errors.message}</p> : null}
+          </div>
+          <div className="support-field form-grid-full">
+            <label htmlFor="support-images">Images <span className="muted">(up to 3, 3 MB each)</span>
+              <input ref={(node) => { fieldRefs.current.attachments = node; }} id="support-images" type="file" accept="image/jpeg,image/png,image/webp" multiple disabled={submitting || files.length >= 3} aria-invalid={Boolean(errors.attachments)} aria-describedby={errors.attachments ? "support-images-error" : undefined} onChange={(event) => { addFiles(event.currentTarget.files); event.currentTarget.value = ""; }} />
+            </label>
+            {errors.attachments ? <p className="field-error" id="support-images-error">{errors.attachments}</p> : null}
+          </div>
         </div>
         {files.length ? <ul className="attachment-list" aria-label="Selected images">
           {files.map(({ file, url }, index) => <li key={url}>

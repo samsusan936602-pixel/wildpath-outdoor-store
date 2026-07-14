@@ -16,6 +16,8 @@ test("customer service supports guests members orders images and history", () =>
     "Related order",
     "Request received",
     "aria-live",
+    'className="support-status"',
+    'className="support-field',
     "Customer service request",
     "Provide the details below and keep the request number for your records.",
     'submitting ? "Submitting…" : "Submit request"'
@@ -25,6 +27,10 @@ test("customer service supports guests members orders images and history", () =>
 
   assert.ok(!form.includes("we will review"), "form must not promise human review");
   assert.ok(!form.includes("Sending your request."), "form must use neutral submission status");
+  assert.ok(!form.includes('className="sr-only" aria-live'), "status must have one visible live region");
+  assert.match(form, /className="support-field form-grid-full"[\s\S]*?htmlFor="support-subject"/);
+  assert.match(form, /className="support-field form-grid-full"[\s\S]*?htmlFor="support-message"/);
+  assert.match(form, /className="support-field form-grid-full"[\s\S]*?htmlFor="support-images"/);
 
   for (const contract of ["getRequestAttachments", "Request history", "Received", "attachment"]) {
     assert.ok(history.includes(contract), `history missing ${contract}`);

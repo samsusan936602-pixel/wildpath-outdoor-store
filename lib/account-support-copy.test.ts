@@ -29,14 +29,6 @@ const customerSources = [
 const readSource = (path: string) =>
   readFileSync(path, "utf8");
 
-const visibleStringAttribute = new Set([
-  "alt",
-  "aria-label",
-  "description",
-  "placeholder",
-  "title"
-]);
-
 const extractCustomerText = (path: string) => {
   const source = readSource(path);
   const sourceFile = ts.createSourceFile(
@@ -59,10 +51,7 @@ const extractCustomerText = (path: string) => {
       const isPropertyName =
         (ts.isPropertyAssignment(parent) || ts.isPropertySignature(parent)) &&
         parent.name === node;
-      const isHiddenJsxAttribute = ts.isJsxAttribute(parent) &&
-        (!ts.isIdentifier(parent.name) || !visibleStringAttribute.has(parent.name.text));
-
-      if (!isModulePath && !isPropertyName && !isHiddenJsxAttribute) values.push(node.text);
+      if (!isModulePath && !isPropertyName) values.push(node.text);
     } else if (ts.isTemplateHead(node) || ts.isTemplateMiddle(node) || ts.isTemplateTail(node)) {
       values.push(node.text);
     }
@@ -71,7 +60,9 @@ const extractCustomerText = (path: string) => {
   };
 
   visit(sourceFile);
-  return values.join("\n").toLowerCase();
+  return values
+    .map((value) => value.replace(/\s+/g, " ").trim().toLowerCase())
+    .filter(Boolean);
 };
 
 const phrasePattern = (phrase: string) => {
@@ -101,13 +92,14 @@ test("account and support customer copy excludes internal-state language", () =>
   assert.doesNotMatch("demonstrate", phrasePattern("demo"));
   assert.match("demo storefront", phrasePattern("demo"));
   for (const path of customerSources) {
-    const customerText = extractCustomerText(path);
-    for (const phrase of forbiddenPhrases) {
-      assert.doesNotMatch(
-        customerText,
-        phrasePattern(phrase),
-        `${path} contains forbidden customer phrase: ${phrase}`
-      );
+    for (const value of extractCustomerText(path)) {
+      for (const phrase of forbiddenPhrases) {
+        assert.doesNotMatch(
+          value,
+          phrasePattern(phrase),
+          `${path} contains forbidden customer phrase: ${phrase}`
+        );
+      }
     }
   }
 });
@@ -137,4 +129,8 @@ test("account and support styling exposes the responsive accessibility contract"
   assert.match(css, /\.account-checkbox\s*\{[\s\S]*?min-height:\s*44px/);
   assert.match(css, /@media\s*\(max-width:\s*1000px\)/);
   assert.match(css, /@media\s*\(max-width:\s*640px\)/);
+  assert.match(
+    css,
+    /@media\s*\(prefers-reduced-motion:\s*reduce\)\s*\{[\s\S]*?html\s*\{\s*scroll-behavior:\s*auto;/
+  );
 });
