@@ -27,6 +27,17 @@ test("order details retain safe query and ownership contracts", () => {
     "Payment summary",
     "Order not found"
   ]) assert.ok(order.includes(contract), `missing order contract: ${contract}`);
+
+  assert.ok(!order.toLowerCase().includes("not available"), "order copy must remain calm and direct");
+});
+
+test("account dashboard restores its mounted guard during effect setup", () => {
+  const account = source("../components/account-dashboard.tsx");
+
+  assert.match(
+    account,
+    /useEffect\(\(\) => \{\s*mountedRef\.current = true;\s*return \(\) => \{ mountedRef\.current = false; \};\s*\}, \[\]\);/
+  );
 });
 
 test("account routes retain the storefront wrapper and metadata contracts", () => {

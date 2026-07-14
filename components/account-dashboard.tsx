@@ -21,7 +21,10 @@ export function AccountDashboard() {
   const nameRef = useRef<HTMLInputElement>(null);
   const mountedRef = useRef(true);
 
-  useEffect(() => () => { mountedRef.current = false; }, []);
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => { mountedRef.current = false; };
+  }, []);
 
   useEffect(() => {
     if (!ready || account) return;

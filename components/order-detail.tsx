@@ -42,7 +42,7 @@ export function OrderDetail() {
     return (
       <div className="container collection-page">
         <h1 className="section-heading">Order not found</h1>
-        <p className="muted">This order is not available from your account.</p>
+        <p className="muted">We couldn&apos;t find that order.</p>
         <Link href="/account/">Back to your account</Link>
       </div>
     );
