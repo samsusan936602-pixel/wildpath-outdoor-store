@@ -33,3 +33,18 @@ test("account authentication forms retain their required source contracts", () =
     assert.match(recover, new RegExp(contract.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
 });
+
+test("account authentication forms guard async transitions and restore recovery focus", () => {
+  const login = source("../components/login-form.tsx");
+  const register = source("../components/register-form.tsx");
+  const recover = source("../components/recover-form.tsx");
+
+  for (const form of [login, register, recover]) {
+    for (const contract of ["mountedRef", "submissionRef", "useEffect", "disabled={submitting"])
+      assert.match(form, new RegExp(contract.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+  }
+
+  assert.match(recover, /step === "password"/);
+  assert.match(recover, /passwordRef\.current\?\.focus\(\)/);
+  assert.match(recover, /completeHeadingRef\.current\?\.focus\(\)/);
+});
