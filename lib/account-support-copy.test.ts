@@ -20,7 +20,10 @@ const customerSources = [
   ...walkTsx(join(projectRoot, "app", "account")),
   ...walkTsx(join(projectRoot, "app", "customer-service")),
   ...walkTsx(join(projectRoot, "components")),
-  join(projectRoot, "app", "policies", "policy-content.ts")
+  join(projectRoot, "app", "policies", "policy-content.ts"),
+  join(projectRoot, "lib", "account.ts"),
+  join(projectRoot, "lib", "support.ts"),
+  join(projectRoot, "lib", "orders.ts")
 ];
 
 const readSource = (path: string) =>
@@ -57,7 +60,7 @@ const extractCustomerText = (path: string) => {
         (ts.isPropertyAssignment(parent) || ts.isPropertySignature(parent)) &&
         parent.name === node;
       const isHiddenJsxAttribute = ts.isJsxAttribute(parent) &&
-        !visibleStringAttribute.has(parent.name.text);
+        (!ts.isIdentifier(parent.name) || !visibleStringAttribute.has(parent.name.text));
 
       if (!isModulePath && !isPropertyName && !isHiddenJsxAttribute) values.push(node.text);
     } else if (ts.isTemplateHead(node) || ts.isTemplateMiddle(node) || ts.isTemplateTail(node)) {
