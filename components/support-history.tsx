@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { getRequestAttachments, type StoredAttachment } from "@/lib/attachment-store";
 import { useCustomer } from "@/components/customer-provider";
@@ -15,8 +16,6 @@ export function SupportHistory() {
   useEffect(() => {
     let active = true;
     const urls: string[] = [];
-    setAttachments([]);
-    setAttachmentError("");
     if (!expandedId) return () => undefined;
     getRequestAttachments(expandedId).then((items) => {
       if (!active) return;
@@ -35,6 +34,12 @@ export function SupportHistory() {
     };
   }, [expandedId]);
 
+  const toggleExpanded = (requestId: string) => {
+    setAttachments([]);
+    setAttachmentError("");
+    setExpandedId((current) => current === requestId ? null : requestId);
+  };
+
   if (!account) return null;
 
   return <section className="support-history" aria-labelledby="request-history-title">
@@ -48,7 +53,7 @@ export function SupportHistory() {
             <div><strong>{request.requestNumber}</strong><span>{new Date(request.createdAt).toLocaleDateString()}</span></div>
             <div><span>{request.category}</span><strong>{request.subject}</strong></div>
             <span className="status-badge">Received</span>
-            <button type="button" aria-expanded={expanded} aria-controls={`request-${request.id}`} onClick={() => setExpandedId(expanded ? null : request.id)}>{expanded ? "Hide details" : "View details"}</button>
+            <button type="button" aria-expanded={expanded} aria-controls={`request-${request.id}`} onClick={() => toggleExpanded(request.id)}>{expanded ? "Hide details" : "View details"}</button>
           </div>
           {expanded ? <div id={`request-${request.id}`}>
             {relatedOrder ? <p>Related order: {relatedOrder}</p> : null}
@@ -56,7 +61,7 @@ export function SupportHistory() {
             <p>Status: {request.status}</p>
             {attachmentError ? <p className="muted">{attachmentError}</p> : null}
             {attachments.length ? <ul className="attachment-list" aria-label="Request attachments">
-              {attachments.map((attachment) => <li key={attachment.id}><img src={attachment.url} alt="" /><span>{attachment.name}</span></li>)}
+              {attachments.map((attachment) => <li key={attachment.id}><Image src={attachment.url} alt="" width={80} height={80} unoptimized /><span>{attachment.name}</span></li>)}
             </ul> : request.attachmentIds.length ? <p className="muted">Loading attachments…</p> : null}
           </div> : null}
         </li>;

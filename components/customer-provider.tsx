@@ -130,14 +130,15 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
   const account = ready
     ? data.accounts.find((candidate) => candidate.id === data.session?.accountId) ?? null
     : null;
-  const orders = account
-    ? data.orders.filter((order) => order.accountId === account.id)
-    : [];
-  const requests = account
+  const accountId = account?.id;
+  const orders = useMemo(() => accountId
+    ? data.orders.filter((order) => order.accountId === accountId)
+    : [], [accountId, data.orders]);
+  const requests = useMemo(() => accountId
     ? data.requests
-      .filter((request) => request.accountId === account.id)
+      .filter((request) => request.accountId === accountId)
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-    : [];
+    : [], [accountId, data.requests]);
 
   const register = useCallback(async (fields: RegistrationFields): Promise<ActionResult> => {
     const errors = validateRegistration(fields);

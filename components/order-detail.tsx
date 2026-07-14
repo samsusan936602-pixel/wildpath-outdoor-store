@@ -20,7 +20,11 @@ export function OrderDetail() {
   const [id, setId] = useState<string | null>(null);
 
   useEffect(() => {
-    setId(new URLSearchParams(window.location.search).get("id") ?? "");
+    let active = true;
+    queueMicrotask(() => {
+      if (active) setId(new URLSearchParams(window.location.search).get("id") ?? "");
+    });
+    return () => { active = false; };
   }, []);
 
   useEffect(() => {

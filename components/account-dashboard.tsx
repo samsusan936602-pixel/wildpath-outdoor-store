@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { FormEvent, useEffect, useRef, useState } from "react";
-import { useCustomer } from "@/components/customer-provider";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useCustomer, type ActionResult } from "@/components/customer-provider";
+import type { StoredAccount } from "@/lib/account";
 import { formatPrice } from "@/lib/catalog";
 
 const formatDate = (value: string) => new Intl.DateTimeFormat("en-US", {
@@ -15,25 +16,11 @@ const formatDate = (value: string) => new Intl.DateTimeFormat("en-US", {
 export function AccountDashboard() {
   const router = useRouter();
   const { account, orders, ready, requests, signOut, updateProfile } = useCustomer();
-  const [name, setName] = useState("");
-  const [status, setStatus] = useState("");
-  const [saving, setSaving] = useState(false);
-  const nameRef = useRef<HTMLInputElement>(null);
-  const mountedRef = useRef(true);
-
-  useEffect(() => {
-    mountedRef.current = true;
-    return () => { mountedRef.current = false; };
-  }, []);
 
   useEffect(() => {
     if (!ready || account) return;
     router.replace("/account/login/?returnTo=%2Faccount%2F");
   }, [account, ready, router]);
-
-  useEffect(() => {
-    if (account) setName(account.name);
-  }, [account]);
 
   if (!ready) {
     return <p role="status" aria-live="polite">Loading your account.</p>;
@@ -45,24 +32,6 @@ export function AccountDashboard() {
 
   const accountOrders = orders.filter((order) => order.accountId === account.id);
   const accountRequests = requests.filter((request) => request.accountId === account.id);
-
-  const submitProfile = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    const nextName = name.trim();
-    if (!nextName) {
-      setStatus("Enter your full name.");
-      nameRef.current?.focus();
-      return;
-    }
-
-    setSaving(true);
-    setStatus("");
-    const result = await Promise.resolve(updateProfile(nextName));
-    if (!mountedRef.current) return;
-    setSaving(false);
-    setStatus(result.ok ? "Your profile has been updated." : result.message);
-    if (!result.ok) nameRef.current?.focus();
-  };
 
   const handleSignOut = () => {
     signOut();
@@ -80,22 +49,7 @@ export function AccountDashboard() {
       <section aria-labelledby="profile-heading">
         <h2 id="profile-heading">Profile</h2>
         <p className="muted">Keep your contact name current for orders and support.</p>
-        <form onSubmit={submitProfile} noValidate>
-          <label htmlFor="account-full-name">Full name</label>
-          <input
-            ref={nameRef}
-            id="account-full-name"
-            className="input"
-            autoComplete="name"
-            value={name}
-            onChange={(event) => setName(event.currentTarget.value)}
-            aria-describedby="profile-status"
-          />
-          <button className="button button-dark" type="submit" disabled={saving}>
-            {saving ? "Saving" : "Save profile"}
-          </button>
-          <p id="profile-status" role="status" aria-live="polite">{status}</p>
-        </form>
+        <ProfileForm key={account.id} account={account} updateProfile={updateProfile} />
       </section>
 
       <section aria-labelledby="orders-heading">
@@ -132,4 +86,58 @@ export function AccountDashboard() {
       <button className="button button-dark" type="button" onClick={handleSignOut}>Sign out</button>
     </div>
   );
+}
+
+function ProfileForm({
+  account,
+  updateProfile
+}: {
+  account: StoredAccount;
+  updateProfile(name: string): ActionResult;
+}) {
+  const [name, setName] = useState(account.name);
+  const [status, setStatus] = useState("");
+  const [saving, setSaving] = useState(false);
+  const nameRef = useRef<HTMLInputElement>(null);
+  const mountedRef = useRef(true);
+
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => { mountedRef.current = false; };
+  }, []);
+
+  const submitProfile = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const nextName = name.trim();
+    if (!nextName) {
+      setStatus("Enter your full name.");
+      nameRef.current?.focus();
+      return;
+    }
+
+    setSaving(true);
+    setStatus("");
+    const result = await Promise.resolve(updateProfile(nextName));
+    if (!mountedRef.current) return;
+    setSaving(false);
+    setStatus(result.ok ? "Your profile has been updated." : result.message);
+    if (!result.ok) nameRef.current?.focus();
+  };
+
+  return <form onSubmit={submitProfile} noValidate>
+    <label htmlFor="account-full-name">Full name</label>
+    <input
+      ref={nameRef}
+      id="account-full-name"
+      className="input"
+      autoComplete="name"
+      value={name}
+      onChange={(event) => setName(event.currentTarget.value)}
+      aria-describedby="profile-status"
+    />
+    <button className="button button-dark" type="submit" disabled={saving}>
+      {saving ? "Saving" : "Save profile"}
+    </button>
+    <p id="profile-status" role="status" aria-live="polite">{status}</p>
+  </form>;
 }

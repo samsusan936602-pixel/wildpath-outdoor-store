@@ -108,3 +108,15 @@ test("provider revalidates related-order ownership after attachment persistence"
     "ownership must be rechecked before request metadata is created"
   );
 });
+
+test("provider memoizes active orders and requests independently", () => {
+  const provider = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+
+  assert.ok(provider.includes("const orders = useMemo("), "active orders must be memoized");
+  assert.ok(provider.includes("const requests = useMemo("), "active requests must be memoized");
+  assert.ok(provider.includes("[accountId, data.orders]"), "orders memo must use stable inputs");
+  assert.ok(provider.includes("[accountId, data.requests]"), "requests memo must use stable inputs");
+});

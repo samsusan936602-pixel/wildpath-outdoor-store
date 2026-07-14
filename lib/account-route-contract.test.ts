@@ -40,6 +40,21 @@ test("account dashboard restores its mounted guard during effect setup", () => {
   );
 });
 
+test("account profile drafts are initialized per account without a synchronization effect", () => {
+  const account = source("../components/account-dashboard.tsx");
+
+  assert.ok(account.includes("key={account.id}"), "profile content must reset when the signed-in account changes");
+  assert.ok(account.includes("useState(account.name)"), "profile draft must initialize from its account");
+  assert.ok(!account.includes("if (account) setName(account.name)"), "profile draft must not synchronize state in an effect");
+});
+
+test("order details defer reading browser location until after hydration", () => {
+  const order = source("../components/order-detail.tsx");
+
+  assert.ok(order.includes("queueMicrotask(() =>"), "location query read must be scheduled after hydration");
+  assert.ok(order.includes("if (active) setId("), "scheduled location query read must respect effect cleanup");
+});
+
 test("account routes retain the storefront wrapper and metadata contracts", () => {
   const accountRoute = source("../app/account/page.tsx");
   const orderRoute = source("../app/account/order/page.tsx");

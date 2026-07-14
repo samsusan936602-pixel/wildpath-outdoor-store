@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useCustomer } from "@/components/customer-provider";
 import { SUPPORT_CATEGORIES, validateAttachments, validateSupportFields, type SupportFields } from "@/lib/support";
@@ -160,7 +161,7 @@ export function CustomerServiceForm() {
         </div>
         {files.length ? <ul className="attachment-list" aria-label="Selected images">
           {files.map(({ file, url }, index) => <li key={url}>
-            <img src={url} alt="" />
+            <Image src={url} alt="" width={80} height={80} unoptimized />
             <span>{file.name} ({fileSize(file.size)})</span>
             <button type="button" disabled={submitting} onClick={() => removeFile(index)}>Remove {file.name}</button>
           </li>)}
