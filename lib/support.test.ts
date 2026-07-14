@@ -37,6 +37,7 @@ test("validates required support fields with exact customer messages", () => {
     message: "Provide at least 20 characters so we can understand your request."
   });
   assert.deepEqual(validateSupportFields(validFields), {});
+  assert.equal(validateSupportFields({ ...validFields, category: "Warranty" as SupportFields["category"] }).category, "Choose a valid category.");
 });
 
 test("validates at most three supported image attachments under 3 MB", () => {
@@ -53,6 +54,7 @@ test("creates deterministic requests and returns account history newest first", 
   const older = createSupportRequest("account-7", validFields, ["photo-1"], new Date("2026-07-10T12:00:00Z"), "req-old-ABC123");
   const newer = createSupportRequest("account-7", { ...validFields, subject: "A newer subject" }, [], new Date("2026-07-14T01:02:03Z"), "req-new-z9Y8x7");
   createSupportRequest(undefined, validFields, [], new Date("2026-07-15T00:00:00Z"), "guest-000001");
+  assert.throws(() => createSupportRequest("account-7", { ...validFields, category: "Warranty" as SupportFields["category"] }, [], new Date("2026-07-16T00:00:00Z"), "invalid-1"), /Invalid support category/);
 
   assert.equal(CUSTOMER_REQUESTS_KEY, "orsenva-customer-requests-v1");
   assert.equal(older.status, "Received");

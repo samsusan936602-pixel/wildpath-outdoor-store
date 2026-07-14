@@ -3,6 +3,7 @@ import { normalizeEmail } from "./account.ts";
 export const CUSTOMER_REQUESTS_KEY = "orsenva-customer-requests-v1";
 
 export type SupportCategory = "Product" | "Order" | "Delivery" | "Return" | "Account" | "Other";
+export const SUPPORT_CATEGORIES = ["Product", "Order", "Delivery", "Return", "Account", "Other"] as const;
 export type SupportStatus = "Received";
 
 export type SupportFields = {
@@ -32,6 +33,10 @@ export type StoredSupportRequest = SupportFields & {
 export type SupportFieldErrors = Partial<Record<keyof SupportFields, string>>;
 export type AttachmentErrors = { attachments?: string };
 
+export function isSupportCategory(value: string): value is SupportCategory {
+  return SUPPORT_CATEGORIES.includes(value as SupportCategory);
+}
+
 export function validateSupportFields(fields: SupportFields): SupportFieldErrors {
   const errors: SupportFieldErrors = {};
 
@@ -39,7 +44,9 @@ export function validateSupportFields(fields: SupportFields): SupportFieldErrors
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizeEmail(fields.email))) {
     errors.email = "Enter a valid email address.";
   }
-  if (!fields.category.trim()) errors.category = "Choose a category.";
+  const category = fields.category.trim();
+  if (!category) errors.category = "Choose a category.";
+  else if (!isSupportCategory(category)) errors.category = "Choose a valid category.";
   if (!fields.subject.trim()) errors.subject = "Enter a subject.";
   if (fields.message.trim().length < 20) {
     errors.message = "Provide at least 20 characters so we can understand your request.";
@@ -81,12 +88,15 @@ export function createSupportRequest(
   now: Date = new Date(),
   id: string = crypto.randomUUID()
 ): StoredSupportRequest {
+  const category = fields.category.trim();
+  if (!isSupportCategory(category)) throw new Error("Invalid support category.");
+
   const request: StoredSupportRequest = {
     id,
     ...(accountId ? { accountId } : {}),
     name: fields.name.trim(),
     email: normalizeEmail(fields.email),
-    category: fields.category.trim() as SupportCategory,
+    category,
     subject: fields.subject.trim(),
     message: fields.message.trim(),
     attachmentIds: [...attachmentIds],
