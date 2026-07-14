@@ -1,0 +1,72 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import {
+  createPresetOrders,
+  findAccountOrder,
+  getOrderTotal
+} from "./orders.ts";
+
+const products = [
+  { id: "p-1", handle: "trail-tee", title: "Trail Tee", imageSrc: "/p-1.webp", unitPrice: 34.5 },
+  { id: "p-2", handle: "ridge-hat", title: "Ridge Hat", imageSrc: "/p-2.webp", unitPrice: 41 },
+  { id: "p-3", handle: "camp-mug", title: "Camp Mug", imageSrc: "/p-3.webp", unitPrice: 18.25 },
+  { id: "p-4", handle: "daypack", title: "Daypack", imageSrc: "/p-4.webp", unitPrice: 29.5 },
+  { id: "p-5", handle: "headlamp", title: "Headlamp", imageSrc: "/p-5.webp", unitPrice: 52.25 },
+  { id: "p-6", handle: "water-bottle", title: "Water Bottle", imageSrc: "/p-6.webp", unitPrice: 11 }
+] as const;
+
+test("creates three preset orders from six products and rejects undersized input", () => {
+  assert.throws(
+    () => createPresetOrders("acct-1", "Alex Morgan", products.slice(0, 4)),
+    /at least five products/i
+  );
+
+  const orders = createPresetOrders("acct-1", "Alex Morgan", products);
+
+  assert.equal(orders.length, 3);
+  assert.deepEqual(orders.map((order) => order.status), [
+    "Processing",
+    "In transit",
+    "Delivered"
+  ]);
+  assert.ok(orders.every((order) => order.accountId === "acct-1"));
+  assert.deepEqual(orders.map((order) => order.id), ["acct-1-01", "acct-1-02", "acct-1-03"]);
+  assert.deepEqual(orders.map((order) => order.number), ["OR-2607-01", "OR-2607-02", "OR-2607-03"]);
+  assert.deepEqual(orders.map((order) => order.placedAt), [
+    "2026-07-08",
+    "2026-06-24",
+    "2026-05-17"
+  ]);
+  assert.deepEqual(orders.map((order) => order.lines.map((line) => line.id)), [
+    ["p-1", "p-2"],
+    ["p-3"],
+    ["p-4", "p-5"]
+  ]);
+  assert.deepEqual(orders.map((order) => order.lines.map((line) => line.quantity)), [
+    [1, 1],
+    [1],
+    [1, 1]
+  ]);
+  assert.deepEqual(orders.map((order) => order.deliveryAddress), [
+    ["Alex Morgan", "San Francisco, CA"],
+    ["Alex Morgan", "San Francisco, CA"],
+    ["Alex Morgan", "San Francisco, CA"]
+  ]);
+  assert.deepEqual(orders.map((order) => order.paymentSummary), [
+    "Visa ending in 4242",
+    "Visa ending in 4242",
+    "Visa ending in 4242"
+  ]);
+  assert.equal(orders[0].trackingReference, undefined);
+  assert.match(orders[1].trackingReference ?? "", /^TRK-/);
+  assert.match(orders[2].trackingReference ?? "", /^TRK-/);
+  assert.deepEqual(orders.map((order) => order.total), orders.map((order) => getOrderTotal(order)));
+});
+
+test("findAccountOrder only returns the matching order for the owning account", () => {
+  const orders = createPresetOrders("acct-1", "Alex Morgan", products);
+
+  assert.equal(findAccountOrder(orders, "acct-1", "acct-1-02")?.id, "acct-1-02");
+  assert.equal(findAccountOrder(orders, "acct-2", "acct-1-02"), undefined);
+  assert.equal(findAccountOrder(orders, "acct-1", "missing"), undefined);
+});
