@@ -1,0 +1,44 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+
+const source = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
+
+test("account hub retains its required customer and navigation contracts", () => {
+  const account = source("../components/account-dashboard.tsx");
+
+  for (const contract of [
+    "ready",
+    "router.replace",
+    "Order history",
+    "Customer service",
+    "updateProfile",
+    "signOut"
+  ]) assert.ok(account.includes(contract), `missing account contract: ${contract}`);
+});
+
+test("order details retain safe query and ownership contracts", () => {
+  const order = source("../components/order-detail.tsx");
+
+  for (const contract of [
+    "URLSearchParams",
+    "findAccountOrder",
+    "Delivery address",
+    "Payment summary",
+    "Order not found"
+  ]) assert.ok(order.includes(contract), `missing order contract: ${contract}`);
+});
+
+test("account routes retain the storefront wrapper and metadata contracts", () => {
+  const accountRoute = source("../app/account/page.tsx");
+  const orderRoute = source("../app/account/order/page.tsx");
+
+  assert.ok(accountRoute.includes("Your account | ORSC MAKEYON"));
+  assert.ok(orderRoute.includes("Order details | ORSC MAKEYON"));
+
+  for (const route of [accountRoute, orderRoute]) {
+    for (const contract of ["SiteHeader solid", "CartDrawer", "SiteFooter", "metadata"]) {
+      assert.ok(route.includes(contract), `missing route contract: ${contract}`);
+    }
+  }
+});
