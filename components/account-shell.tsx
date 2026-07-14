@@ -18,7 +18,7 @@ export function AccountShell({ title, description, children }: AccountShellProps
           <h1 className="section-heading">{title}</h1>
           <p className="muted">{description}</p>
         </div>
-        <div className="account-form-card">{children}</div>
+        <div className="account-form-card account-card">{children}</div>
         <Link className="button button-dark account-back-link" href="/" prefetch={false}>
           Back to shop
         </Link>

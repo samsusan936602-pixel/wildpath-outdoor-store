@@ -1,32 +1,85 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
+import ts from "typescript";
+
+const projectRoot = fileURLToPath(new URL("../", import.meta.url));
+
+const walkTsx = (directory: string): string[] =>
+  readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const path = join(directory, entry.name);
+    if (entry.isDirectory()) return walkTsx(path);
+    return entry.isFile() && entry.name.endsWith(".tsx") && !entry.name.includes(".test.")
+      ? [path]
+      : [];
+  });
 
 const customerSources = [
-  "../app/account/page.tsx",
-  "../app/account/login/page.tsx",
-  "../app/account/register/page.tsx",
-  "../app/account/recover/page.tsx",
-  "../app/account/order/page.tsx",
-  "../app/customer-service/page.tsx",
-  "../components/account-dashboard.tsx",
-  "../components/account-entry.tsx",
-  "../components/account-shell.tsx",
-  "../components/customer-provider.tsx",
-  "../components/customer-service-form.tsx",
-  "../components/login-form.tsx",
-  "../components/order-detail.tsx",
-  "../components/recover-form.tsx",
-  "../components/register-form.tsx",
-  "../components/support-history.tsx",
-  "../app/policies/policy-content.ts"
-] as const;
+  ...walkTsx(join(projectRoot, "app", "account")),
+  ...walkTsx(join(projectRoot, "app", "customer-service")),
+  ...walkTsx(join(projectRoot, "components")),
+  join(projectRoot, "app", "policies", "policy-content.ts")
+];
 
 const readSource = (path: string) =>
-  readFileSync(new URL(path, import.meta.url), "utf8");
+  readFileSync(path, "utf8");
+
+const visibleStringAttribute = new Set([
+  "alt",
+  "aria-label",
+  "description",
+  "placeholder",
+  "title"
+]);
+
+const extractCustomerText = (path: string) => {
+  const source = readSource(path);
+  const sourceFile = ts.createSourceFile(
+    path,
+    source,
+    ts.ScriptTarget.Latest,
+    true,
+    path.endsWith(".tsx") ? ts.ScriptKind.TSX : ts.ScriptKind.TS
+  );
+  const values: string[] = [];
+
+  const visit = (node: ts.Node) => {
+    if (ts.isJsxText(node)) {
+      values.push(node.text);
+    } else if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) {
+      const parent = node.parent;
+      const isModulePath =
+        (ts.isImportDeclaration(parent) || ts.isExportDeclaration(parent)) &&
+        parent.moduleSpecifier === node;
+      const isPropertyName =
+        (ts.isPropertyAssignment(parent) || ts.isPropertySignature(parent)) &&
+        parent.name === node;
+      const isHiddenJsxAttribute = ts.isJsxAttribute(parent) &&
+        !visibleStringAttribute.has(parent.name.text);
+
+      if (!isModulePath && !isPropertyName && !isHiddenJsxAttribute) values.push(node.text);
+    } else if (ts.isTemplateHead(node) || ts.isTemplateMiddle(node) || ts.isTemplateTail(node)) {
+      values.push(node.text);
+    }
+
+    ts.forEachChild(node, visit);
+  };
+
+  visit(sourceFile);
+  return values.join("\n").toLowerCase();
+};
+
+const phrasePattern = (phrase: string) => {
+  const escaped = phrase
+    .split(/\s+/)
+    .map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+    .join("\\s+");
+  return new RegExp(`(?<![\\p{L}\\p{N}_])${escaped}(?![\\p{L}\\p{N}_])`, "u");
+};
 
 test("account and support customer copy excludes internal-state language", () => {
-  const source = customerSources.map(readSource).join("\n").toLowerCase();
   const forbiddenPhrases = [
     "demo",
     "simulation",
@@ -41,13 +94,23 @@ test("account and support customer copy excludes internal-state language", () =>
     "not available"
   ];
 
-  for (const phrase of forbiddenPhrases) {
-    assert.ok(!source.includes(phrase), `customer source contains forbidden phrase: ${phrase}`);
+  assert.ok(customerSources.every((path) => !path.includes(".test.")), "test files must not be scanned");
+  assert.doesNotMatch("demonstrate", phrasePattern("demo"));
+  assert.match("demo storefront", phrasePattern("demo"));
+  for (const path of customerSources) {
+    const customerText = extractCustomerText(path);
+    for (const phrase of forbiddenPhrases) {
+      assert.doesNotMatch(
+        customerText,
+        phrasePattern(phrase),
+        `${path} contains forbidden customer phrase: ${phrase}`
+      );
+    }
   }
 });
 
 test("account and support styling exposes the responsive accessibility contract", () => {
-  const css = readSource("../app/globals.css");
+  const css = readSource(join(projectRoot, "app", "globals.css"));
   const requiredSelectors = [
     ".account-shell",
     ".account-card",
@@ -60,13 +123,15 @@ test("account and support styling exposes the responsive accessibility contract"
     ".attachment-list",
     ".status-badge",
     ".field-error",
-    ".account-entry-initials"
+    ".account-entry-initials",
+    ".account-checkbox"
   ];
 
   for (const selector of requiredSelectors) {
     assert.ok(css.includes(selector), `missing required selector: ${selector}`);
   }
   assert.match(css, /:focus-visible/);
+  assert.match(css, /\.account-checkbox\s*\{[\s\S]*?min-height:\s*44px/);
   assert.match(css, /@media\s*\(max-width:\s*1000px\)/);
   assert.match(css, /@media\s*\(max-width:\s*640px\)/);
 });

@@ -63,7 +63,7 @@ export function OrderDetail() {
 
       <section aria-labelledby="progress-heading">
         <h2 id="progress-heading">Order progress</h2>
-        <ol>
+        <ol className="order-progress">
           {order.progress.map((step) => <li key={step.label}>{step.label}: {step.complete ? "Complete" : "Pending"}</li>)}
         </ol>
       </section>

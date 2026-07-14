@@ -68,3 +68,14 @@ test("account routes retain the storefront wrapper and metadata contracts", () =
     }
   }
 });
+
+test("account and order components emit their styling contract classes", () => {
+  const shell = source("../components/account-shell.tsx");
+  const account = source("../components/account-dashboard.tsx");
+  const order = source("../components/order-detail.tsx");
+
+  assert.match(shell, /className="account-form-card account-card"/);
+  assert.match(account, /className="container collection-page account-dashboard"/);
+  assert.match(account, /className="account-order-row"/);
+  assert.match(order, /className="order-progress"/);
+});

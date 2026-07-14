@@ -39,7 +39,7 @@ export function AccountDashboard() {
   };
 
   return (
-    <div className="container collection-page">
+    <div className="container collection-page account-dashboard">
       <header className="collection-intro">
         <span>Your account</span>
         <h1 className="section-heading">Welcome back, {account.name}</h1>
@@ -56,7 +56,7 @@ export function AccountDashboard() {
         <h2 id="orders-heading">Order history</h2>
         <ul>
           {accountOrders.map((order) => (
-            <li key={order.id}>
+            <li className="account-order-row" key={order.id}>
               <Link href={`/account/order/?id=${encodeURIComponent(order.id)}`}>
                 <strong>{order.number}</strong>
               </Link>

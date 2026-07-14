@@ -24,6 +24,7 @@ test("account authentication forms retain their required source contracts", () =
     'autoComplete="email"',
     'autoComplete="new-password"',
     "acceptedTerms",
+    'className="account-checkbox"',
     "Create account",
     "/policies/terms/",
     "/policies/privacy/"
