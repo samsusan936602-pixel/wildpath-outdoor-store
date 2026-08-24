@@ -1,19 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { Menu, Search, ShoppingCart, User, X } from "lucide-react";
+import { Search, ShoppingCart, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { AccountEntry } from "@/components/account-entry";
 import { useCart } from "@/components/cart-provider";
 import { products } from "@/lib/catalog";
+import { getShopperTitle } from "@/lib/product-detail";
 
 const nav = [
-  { label: "New Arrivals", href: "/collections/" },
-  { label: "Tents & Shelters", href: "/collections/" },
-  { label: "Packs & Bags", href: "/collections/" },
-  { label: "Camp Kitchen", href: "/collections/" },
-  { label: "Lighting", href: "/collections/" },
-  { label: "Coolers", href: "/collections/" },
-  { label: "Hike & Explore", href: "/collections/" },
+  { label: "New Arrivals", href: "/collections/?category=New%20Arrivals" },
+  { label: "Tents & Shelters", href: "/collections/?category=Tents%20%26%20Shelters" },
+  { label: "Packs & Bags", href: "/collections/?category=Packs%20%26%20Bags" },
+  { label: "Camp Kitchen", href: "/collections/?category=Camp%20Kitchen" },
+  { label: "Lighting", href: "/collections/?category=Lighting" },
+  { label: "Coolers", href: "/collections/?category=Coolers" },
+  { label: "Hike & Explore", href: "/collections/?category=Hike%20%26%20Explore" },
   { label: "Journal", href: "/journal/" }
 ];
 
@@ -21,7 +23,6 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
   const { openCart, totalQuantity } = useCart();
   const [scrolled, setScrolled] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
 
   const searchResults = useMemo(() => {
@@ -54,12 +55,12 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
   return (
     <header className={`site-header ${solid || scrolled ? "scrolled" : ""}`}>
       <div className="container header-inner">
-        <Link className="brand" href="/" aria-label="WILDPATH home">
-          WILDPATH
+        <Link className="brand" href="/" prefetch={false} aria-label="ORSC MAKEYON home">
+          ORSC MAKEYON
         </Link>
         <nav className="nav-links" aria-label="Main navigation">
           {nav.map((item) => (
-            <Link href={item.href} key={item.label}>
+            <Link href={item.href} prefetch={false} key={item.label}>
               {item.label}
             </Link>
           ))}
@@ -77,36 +78,18 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
               <Search size={20} strokeWidth={2} />
             )}
           </button>
-          <Link
-            className="icon-button"
-            href="/#newsletter"
-            aria-label="Join WILDPATH email list"
-          >
-            <User size={20} strokeWidth={2} />
-          </Link>
           <button
             className="icon-button"
             type="button"
-            aria-label="Open cart"
-            onClick={openCart}
+            aria-label={`Open cart, ${totalQuantity} items`}
+            onClick={(event) => openCart(event.currentTarget)}
           >
             <ShoppingCart size={21} strokeWidth={2} />
             {totalQuantity > 0 ? (
               <span className="cart-count">{totalQuantity}</span>
             ) : null}
           </button>
-          <button
-            className="icon-button"
-            type="button"
-            aria-label={menuOpen ? "Close menu" : "Menu"}
-            onClick={() => setMenuOpen((isOpen) => !isOpen)}
-          >
-            {menuOpen ? (
-              <X size={21} strokeWidth={2} />
-            ) : (
-              <Menu size={21} strokeWidth={2} />
-            )}
-          </button>
+          <AccountEntry />
         </div>
       </div>
       {searchOpen ? (
@@ -127,11 +110,12 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
               {searchResults.map((product) => (
                 <Link
                   href={`/products/${product.handle}/`}
+                  prefetch={false}
                   key={product.id}
                   onClick={() => setSearchOpen(false)}
                 >
-                  <span>{product.brand}</span>
-                  <strong>{product.name}</strong>
+                  <span>{product.category}</span>
+                  <strong>{getShopperTitle(product)}</strong>
                 </Link>
               ))}
               {searchResults.length === 0 ? (
@@ -140,21 +124,6 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
             </div>
           </div>
         </div>
-      ) : null}
-      {menuOpen ? (
-        <nav className="header-panel mobile-menu" aria-label="Mobile navigation">
-          <div className="container">
-            {nav.map((item) => (
-              <Link
-                href={item.href}
-                key={item.label}
-                onClick={() => setMenuOpen(false)}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-        </nav>
       ) : null}
     </header>
   );

@@ -1,0 +1,2647 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "New Arrivals",
+  "categorySlug": "new-arrivals",
+  "importedAt": "2026-07-10T13:33:46.733Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07XYNVF6L",
+      "fetchedAt": "2026-07-10T13:33:37.616Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07xynvf6l",
+        "handle": "umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-navy-blue-b07xynvf6l",
+        "name": "Umi Lightweight Down Throw Blanket, 127 x 178 cm, Navy",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "New Arrivals",
+        "price": 138.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a"
+        ],
+        "shortDescription": "Size:172×178cm.Presented in a brand new PE bag.",
+        "description": "Our company specializes in down/feather or other material bedding. We currently offer down/feather pillows, quilts or blankets, weighted blankets, etc.",
+        "specs": [
+          "Size:172×178cm.Presented in a brand new PE bag.",
+          "Lightweight Filled with 30% down and 70% down and feather fiber.",
+          "Sewn through baffle box construction prevents down filling from shifting",
+          "For easy cleaning, machine-wash in a large-capacity washer and tumble dry on low (do not bleach)",
+          "We are Amazon Licensed Brand.Tested for harmful substances according to Oeko-Tex Standard 100, down is certified to RDS (Responsible Down Standard)-a leading standard for animal welfare in down and feathers,no live-plucking and really ecological product"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07XYNVF6L",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07XYNVF6L"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07xynvf6l-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 138.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07XYNVF6L"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HOME"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Blankets"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.984160358 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7312d0e.jpg",
+          "alt": "UMI Essentials Light Weight Down Feather Throw Sport Blanket,127 * 178cm,Navy Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7312d0e.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-navy-blue-b07xynvf6l/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7312d0e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0de8585.jpg",
+          "alt": "UMI Essentials Light Weight Down Feather Throw Sport Blanket,127 * 178cm,Navy Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0de8585.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-navy-blue-b07xynvf6l/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0de8585.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07XYNVF6L"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07HNJFGH4",
+      "fetchedAt": "2026-07-10T13:33:37.747Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07hnjfgh4",
+        "handle": "umi-umi-essentials-portable-camping-chair-compact-ultralight-folding-chair-with-carry-bag-for-hiking-beach-fishing-outdoor-heavy-duty-265-lb-capacity-red-b07hnjfgh4",
+        "name": "UMI. Essentials Portable Camping Chair Compact Ultralight Folding Chair with Carry Bag for Hiking, Beach,Fishing,Outdoor Heavy Duty 265 lb Capacity Red",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "New Arrivals",
+        "price": 158.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3D3737"
+        ],
+        "shortDescription": "COMFORT: This is a ergonomic chair. High off the Ground. Deeper Seat makes you feel surrounded and very relaxed. Mesh Panels on the back and sides allow for increased airflow to keep you cool even in wet, hot environments.",
+        "description": "Key Features: * Ultra-Portable design ... so you can bring it to anywhere you need a chair * Easy setup ... so you can enjoy your outdoor times immediately. * Solid and durable construction ... so you can use it for a long time without wasting extra money for replacements Specifications: * Total Height 26 inch (65cm) * Storage Pouch: 14 x 5 x 5 inches = 35 x 13 x 13 cm * Fabric: 900D Fabric PU Coating * Frame: Aluminum alloy * Weight: 2.2 lb (1000g) * Max Load (approximate): 265 lbs/120kg sitting weight * Color: Red Package Includes: 1)1*Main Frame (all one piece shockcorded together) 2)1*Seat fabric 3)1*Storage Pouch",
+        "specs": [
+          "COMFORT: This is a ergonomic chair. High off the Ground. Deeper Seat makes you feel surrounded and very relaxed. Mesh Panels on the back and sides allow for increased airflow to keep you cool even in wet, hot environments.",
+          "DURABLE AND STURDY: Seat fabric is windproof and waterproof, thick and durable. You will feel sturdy and safe sitting on it for the frame is made of high strength aluminum alloy.Includes TerraGrip Feet- the chair WON'T SINK IN SAND OR MUD.",
+          "MULTI-FUNCTION POCKET DESIGN:There are total three pockets on the front side and on both sides, which can be equipped with water cup, mobile phone, iPad, etc. No need to worry about where things are placed.",
+          "SET UP IN SECONDS: The frame system is divergent on one main rack.With elastic ropes inside,frames can be connected naturally and quickly. The seat fabric with a thoughtful pull-tab design will fit easily with just four corners.",
+          "ULTRA PORTABLE DESIGN:The chair is housed in a tiny storage bag and can be lifted up with only one finger.Take a load off no matter where you decide to go. Perfect for hiking, camping, fishing, BBQ, picnics, concerts, sporting events, the beach or anywhere you may need a chair!"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07HNJFGH4",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07HNJFGH4"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07hnjfgh4-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 158.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07HNJFGH4"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Camping Furniture/Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Mesh"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2140dd12.jpg",
+          "alt": "UMI. Essentials Portable Camping Chair Compact Ultralight Folding Chair with Carry Bag for Hiking, Beach,Fishing,Outdoor Heavy Duty 265 lb Capacity Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2140dd12.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-essentials-portable-camping-chair-compact-ultralight-folding-chair-with-carry-bag-for-hiking-beach-fishing-outdo/main.webp",
+          "width": 1000,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2140dd12.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16da14cd.jpg",
+          "alt": "UMI. Essentials Portable Camping Chair Compact Ultralight Folding Chair with Carry Bag for Hiking, Beach,Fishing,Outdoor Heavy Duty 265 lb Capacity Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16da14cd.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-essentials-portable-camping-chair-compact-ultralight-folding-chair-with-carry-bag-for-hiking-beach-fishing-outdo/gallery-1.webp",
+          "width": 1000,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16da14cd.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07HNJFGH4"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B002KMIOC2",
+      "fetchedAt": "2026-07-10T13:33:38.203Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b002kmioc2",
+        "handle": "strathwood-by-amazon-com-strathwood-steel-hammock-stand-dark-green-large-b002kmioc2",
+        "name": "Strathwood Large Steel Hammock Stand, Dark Green",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 182.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "Durable and attractive double person hammock stand",
+        "description": "",
+        "specs": [
+          "Durable and attractive double person hammock stand",
+          "Made from heavy duty MS steel tubes with rust-resistant powder coating",
+          "Weight capacity of 500 pounds",
+          "Fits all of Strathwood's 13-foot-long hammocks; hanging hardware included",
+          "Measures 180 inches long by 47 inches wide by 42 inches high; weighs 41.87 pounds"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B002KMIOC2",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B002KMIOC2"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b002kmioc2-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 182.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B002KMIOC2"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammock Stands"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Steel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "46 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07a825f2.jpg",
+          "alt": "Strathwood Steel Hammock Stand, Dark Green, Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07a825f2.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-steel-hammock-stand-dark-green-large-b002kmioc2/main.webp",
+          "width": 1600,
+          "height": 1178,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07a825f2.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B002KMIOC2"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B0865R5F7N",
+      "fetchedAt": "2026-07-10T13:33:38.216Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b0865r5f7n",
+        "handle": "eono-eono-by-amazon-ultralight-picnic-blanket-for-beach-garden-camping-hiking-packable-sand-proof-water-resistant-green-135-150-b0865r5f7n",
+        "name": "Eono Ultralight Waterproof Picnic Blanket, 135 x 150 cm, Green",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "New Arrivals",
+        "price": 98.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "✔ Price: £15.98. 100% Polyester. (Green(135cm * 150cm))",
+        "description": "",
+        "specs": [
+          "✔ Price: £15.98. 100% Polyester. (Green(135cm * 150cm))",
+          "✔ Water Resistant Finish. Sand-proof.",
+          "✔ Packable. When folded, only the size of the palm. Can be easily put it in pocket.",
+          "✔ Ultra-light yet durable.",
+          "✔ Good for beach, garden."
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B0865R5F7N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B0865R5F7N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0865r5f7n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 98.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0865R5F7N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Blankets"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22599aae.jpg",
+          "alt": "Eono by Amazon - Ultralight Picnic Blanket for Beach, Garden, Camping, Hiking, Packable, Sand-proof, Water Resistant (Green(135 * 150))",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22599aae.jpg",
+          "src": "/images/products/new-arrivals/eono-eono-by-amazon-ultralight-picnic-blanket-for-beach-garden-camping-hiking-packable-sand-proof-water-resistant-green/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22599aae.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e206848c.jpg",
+          "alt": "Eono by Amazon - Ultralight Picnic Blanket for Beach, Garden, Camping, Hiking, Packable, Sand-proof, Water Resistant (Green(135 * 150))",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e206848c.jpg",
+          "src": "/images/products/new-arrivals/eono-eono-by-amazon-ultralight-picnic-blanket-for-beach-garden-camping-hiking-packable-sand-proof-water-resistant-green/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e206848c.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B0865R5F7N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B079LD81KC",
+      "fetchedAt": "2026-07-10T13:33:38.558Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b079ld81kc",
+        "handle": "amazonbasics-amazonbasics-medium-weather-camping-envelope-sleeping-bag-with-tote-75-x-33-x-2-inches-blue-b079ld81kc",
+        "name": "AmazonBasics Medium Weather Camping Envelope Sleeping Bag With Tote - 75 x 33 x 2 Inches, Blue",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 25.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Adult-size sleeping bag fits most people up to 5 feet 11 inches tall",
+        "description": "",
+        "specs": [
+          "Adult-size sleeping bag fits most people up to 5 feet 11 inches tall",
+          "envelope style (rectangular)",
+          "For camping in medium temperatures (between 30 and 50 degrees F)",
+          "Made of 100% polyester with a 100% polyester fill",
+          "durable and fast drying",
+          "Brushed polyester cover and liner provide enhanced softness and warmth",
+          "equipped with a #5 2-way zipper",
+          "Backed by an AmazonBasics 1-year limited warranty"
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B079LD81KC",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B079LD81KC"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b079ld81kc-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 25.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B079LD81KC"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SLEEPING_BAG"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Gear/Camping & Hiking/Camp Bedding/Sleeping Bags/Rectangular Sleeping Bags"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "150D Poly &Velvet"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Medium Weather"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "33 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "75 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "5.29 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg",
+          "alt": "AmazonBasics Medium Weather Camping Envelope Sleeping Bag With Tote - 75 x 33 x 2 Inches, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-medium-weather-camping-envelope-sleeping-bag-with-tote-75-x-33-x-2-inches-blue-b079ld81kc/main.webp",
+          "width": 1200,
+          "height": 959,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg",
+          "alt": "AmazonBasics Medium Weather Camping Envelope Sleeping Bag With Tote - 75 x 33 x 2 Inches, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-medium-weather-camping-envelope-sleeping-bag-with-tote-75-x-33-x-2-inches-blue-b079ld81kc/gallery-1.webp",
+          "width": 924,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B079LD81KC"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000XUM4WO",
+      "fetchedAt": "2026-07-10T13:33:39.509Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b000xum4wo",
+        "handle": "strathwood-by-amazon-com-strathwood-basics-cotton-fabric-hammock-red-orange-and-blue-b000xum4wo",
+        "name": "Strathwood Basics Cotton Fabric Hammock, Red, Orange, and Blue",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 76.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a",
+          "#c96f2d",
+          "#a7342f"
+        ],
+        "shortDescription": "Single occupancy hammock in a fun, variegated stripe pattern",
+        "description": "",
+        "specs": [
+          "Single occupancy hammock in a fun, variegated stripe pattern",
+          "Made from 100 percent cotton; no metal hardware, just fabric and rope",
+          "Features red, orange, blue, and navy stripes; other colors available separately",
+          "Maximum weight capacity of 180 pounds; no assembly required",
+          "Bed measures 36 inches wide by 83 inches long; overall hammock is 13 feet long"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000XUM4WO",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B000XUM4WO"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000xum4wo-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 76.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "AmazonFresh"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000XUM4WO"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammocks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Fabric"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/345280f8.jpg",
+          "alt": "Strathwood Basics Cotton Fabric Hammock, Red, Orange, and Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/345280f8.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-basics-cotton-fabric-hammock-red-orange-and-blue-b000xum4wo/main.webp",
+          "width": 1253,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/345280f8.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B000XUM4WO"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.mx/dp/B07HKHKK8B",
+      "fetchedAt": "2026-07-10T13:33:39.995Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07hkhkk8b",
+        "handle": "poecent-poecent-hamaca-correas-para-hamaca-ligero-port-til-para-jard-n-hamaca-accesorios-para-hamacas-2-unidades-b07hkhkk8b",
+        "name": "Poecent Lightweight Hammock Straps, 2-Pack",
+        "brand": "Poecent",
+        "vendor": "Poecent",
+        "category": "New Arrivals",
+        "price": 200.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Las correas de hamaca son tan fáciles de usar, incluso los niños pueden hacerlo. La instalación de su hamaca solo tarda un minuto y no hay nudos difíciles que atar.",
+        "description": "",
+        "specs": [
+          "Las correas de hamaca son tan fáciles de usar, incluso los niños pueden hacerlo. La instalación de su hamaca solo tarda un minuto y no hay nudos difíciles que atar.",
+          "Simplemente envuélvalos alrededor de cualquier cosa que sea lo suficientemente fuerte como para sostener tu hamaca, como árboles, postes, rocas grandes, vigas, coches o cualquier objeto resistente.",
+          "Sin costuras triples de alta resistencia, juego de 2 correas con 2 de bloqueo gratis para proporcionar seguridad para el individuo usando el columpio, las correas están diseñadas para colgar un columpio sin dañar el árbol o tu propiedad.",
+          "Suspensión perfecta para árboles, rocas grandes, barras de techo, muelle y mucho más; ideal para senderismo, camping o casa de campo.",
+          "Puedes instalar fácilmente ambas correas sin usar herramientas en ningún momento. Simplemente coloca la correa sobre una rama de árbol (envuelve más de una vez, si es necesario), luego tira de un anillo en D a través del anillo en el otro extremo."
+        ],
+        "sourceUrl": "https://www.amazon.com.mx/dp/B07HKHKK8B",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07HKHKK8B"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07hkhkk8b-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 200.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "MX"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07HKHKK8B"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CARGO_STRAP"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Nailon"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "4.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "2.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "6 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.52 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b63b913f.jpg",
+          "alt": "Poecent Hamaca Correas para Hamaca, Ligero, portátil, para jardín, Hamaca, Accesorios para hamacas, 2 Unidades",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b63b913f.jpg",
+          "src": "/images/products/new-arrivals/poecent-poecent-hamaca-correas-para-hamaca-ligero-port-til-para-jard-n-hamaca-accesorios-para-hamacas-2-unidades-b07hkhk/main.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b63b913f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d1/d1b5ee5f.jpg",
+          "alt": "Poecent Hamaca Correas para Hamaca, Ligero, portátil, para jardín, Hamaca, Accesorios para hamacas, 2 Unidades",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d1/d1b5ee5f.jpg",
+          "src": "/images/products/new-arrivals/poecent-poecent-hamaca-correas-para-hamaca-ligero-port-til-para-jard-n-hamaca-accesorios-para-hamacas-2-unidades-b07hkhk/gallery-1.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d1/d1b5ee5f.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07HKHKK8B"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07D5KHSXL",
+      "fetchedAt": "2026-07-10T13:33:40.232Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07d5khsxl",
+        "handle": "amazonbasics-amazonbasics-pillow-top-hammock-grey-and-white-b07d5khsxl",
+        "name": "AmazonBasics Pillow Top Hammock, Grey and White",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 152.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B07D5KHSXL",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07D5KHSXL"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d5khsxl-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 152.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D5KHSXL"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Swing Chairs & Accessories/Hammocks"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff32d5bb.jpg",
+          "alt": "AmazonBasics Pillow Top Hammock, Grey and White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff32d5bb.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-pillow-top-hammock-grey-and-white-b07d5khsxl/main.webp",
+          "width": 1200,
+          "height": 804,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff32d5bb.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f30d5d7e.jpg",
+          "alt": "AmazonBasics Pillow Top Hammock, Grey and White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f30d5d7e.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-pillow-top-hammock-grey-and-white-b07d5khsxl/gallery-1.webp",
+          "width": 1200,
+          "height": 1189,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f30d5d7e.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07D5KHSXL"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000XUO60W",
+      "fetchedAt": "2026-07-10T13:33:40.875Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b000xuo60w",
+        "handle": "strathwood-by-amazon-com-strathwood-basics-colored-polyester-rope-hammock-green-b000xuo60w",
+        "name": "Strathwood Basics Colored Polyester Rope Hammock, Green",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 164.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "经典设计的绳索吊床一个英俊潇洒的深绿色",
+        "description": "",
+        "specs": [
+          "经典设计的绳索吊床一个英俊潇洒的深绿色",
+          "由高品质、加捻 softspun 涤纶绳子硬木 spreader 酒吧",
+          "全金属悬挂用五金件护理、附带说明手册",
+          "最大承重能力为115无需组装",
+          "床尺寸为22.86 cm 宽 x 43.18 cm 长整体吊床是13英尺长亚马逊认证简约包装",
+          "Diseño clásico y hamaca para 2 en un color verde oscuro",
+          "Hecho de alta calidad, cuerda trenzada, softspun poliéster; barras separadoras de madera dura",
+          "Todo el hardware de metal para colgar incluido; ATENCIÓN y manual de instrucciones incluidos"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000XUO60W",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B000XUO60W"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000xuo60w-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 164.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000XUO60W"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammocks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/971d0919.jpg",
+          "alt": "Strathwood Basics Colored Polyester Rope Hammock, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/971d0919.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-basics-colored-polyester-rope-hammock-green-b000xuo60w/main.webp",
+          "width": 1276,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/971d0919.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B000XUO60W"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B0749M8MDH",
+      "fetchedAt": "2026-07-10T13:33:40.998Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b0749m8mdh",
+        "handle": "amazonbasics-amazonbasics-air-mattress-with-built-in-pillow-and-electric-pump-queen-b0749m8mdh",
+        "name": "AmazonBasics Air Mattress with Built in Pillow and Electric Pump, Queen",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 119.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.it/dp/B0749M8MDH",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0749M8MDH"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0749m8mdh-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 119.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0749M8MDH"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_RECREATION_PRODUCT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "11.81 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "59.84 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "79.92 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "10.375 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c0642cd.jpg",
+          "alt": "AmazonBasics Air Mattress with Built in Pillow and Electric Pump, Queen",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c0642cd.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-air-mattress-with-built-in-pillow-and-electric-pump-queen-b0749m8mdh/main.webp",
+          "width": 1547,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c0642cd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d5f11b92.jpg",
+          "alt": "AmazonBasics Air Mattress with Built in Pillow and Electric Pump, Queen",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d5f11b92.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-air-mattress-with-built-in-pillow-and-electric-pump-queen-b0749m8mdh/gallery-1.webp",
+          "width": 1423,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d5f11b92.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0749M8MDH"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07G3JK26B",
+      "fetchedAt": "2026-07-10T13:33:41.582Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07g3jk26b",
+        "handle": "amazonbasics-amazonbasics-scratching-post-and-hammock-b07g3jk26b",
+        "name": "AmazonBasics Scratching Post and Hammock",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 98.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Erhöhte Katzen-Hängematte mit zwei Kratzstämmen",
+        "description": "",
+        "specs": [
+          "Erhöhte Katzen-Hängematte mit zwei Kratzstämmen",
+          "Plüsch-Hängematte bietet einen bequemen Ort für Ihre Katze zum Entspannen",
+          "Hält Ihre Katze davon ab, Teppiche, Möbel, Vorhänge und mehr zu beschädigen",
+          "Kratzbaum mit natürlicher Jute-Faser hält die Krallen gesund",
+          "Natürliche Farbtöne passen gut zu Ihrer bestehenden Heimdekoration",
+          "Robuste, langlebige Konstruktion"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07G3JK26B",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07G3JK26B"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07g3jk26b-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 98.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07G3JK26B"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "PET_SUPPLIES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Katzen/Katzenbetten, Decken & Möbel/Kratzbäume | /Kategorien/Katzen/Katzenbetten, Decken & Möbel/Kratzsäulen"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Katzen-Hängematte"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "15.7480315 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "19.68503937 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.7480315 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "8.818342152 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff6ddeec.jpg",
+          "alt": "AmazonBasics Scratching Post and Hammock",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff6ddeec.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-scratching-post-and-hammock-b07g3jk26b/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff6ddeec.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e0c8131.jpg",
+          "alt": "AmazonBasics Scratching Post and Hammock",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e0c8131.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-scratching-post-and-hammock-b07g3jk26b/gallery-1.webp",
+          "width": 700,
+          "height": 1400,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e0c8131.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07G3JK26B"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B0896G6LPJ",
+      "fetchedAt": "2026-07-10T13:33:41.808Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b0896g6lpj",
+        "handle": "amazon-brand-solimo-camping-chair-b0896g6lpj",
+        "name": "Camping Chair",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "New Arrivals",
+        "price": 235.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a"
+        ],
+        "shortDescription": "Product Dimensions: Length (32.3 cm), Width (54.7 cm), Height (46.8 cm)",
+        "description": "",
+        "specs": [
+          "Product Dimensions: Length (32.3 cm), Width (54.7 cm), Height (46.8 cm)",
+          "Primary Material: Steel",
+          "Color: Blue, Style: Contemporary",
+          "No Assembly Required: The product is delivered in a pre-assembled state",
+          "Warranty: 3 years manufacturing defect",
+          "Over 20 tests conducted to ensure quality and safety"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B0896G6LPJ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B0896G6LPJ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0896g6lpj-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 235.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0896G6LPJ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FURNITURE"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Furniture/Living Room Furniture/Footstools"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Metal"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Contemporary"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "18.42516 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "21.53539 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.71651 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "14.991433816 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe3a359e.jpg",
+          "alt": "Camping Chair",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe3a359e.jpg",
+          "src": "/images/products/new-arrivals/amazon-brand-solimo-camping-chair-b0896g6lpj/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe3a359e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a3fca9d.jpg",
+          "alt": "Camping Chair",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a3fca9d.jpg",
+          "src": "/images/products/new-arrivals/amazon-brand-solimo-camping-chair-b0896g6lpj/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a3fca9d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B0896G6LPJ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000XUO60C",
+      "fetchedAt": "2026-07-10T13:33:42.158Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b000xuo60c",
+        "handle": "strathwood-by-amazon-com-strathwood-basics-polyester-rope-hammock-b000xuo60c",
+        "name": "Strathwood Basics Polyester Rope Hammock",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 158.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "防紫外线耐用涤纶绳子",
+        "description": "",
+        "specs": [
+          "防紫外线耐用涤纶绳子",
+          "可容纳两个成人",
+          "承重能力为204.1 kilogram",
+          "室外涂层光面的成品硬木 spreader 酒吧",
+          "包括带有链接的2 x O 形环链条上的末端大小调节",
+          "Resistente a UV y cuerda de poliéster duradero",
+          "Capacidad para dos adultos",
+          "Capacidad de peso de 450 libras"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000XUO60C",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B000XUO60C"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000xuo60c-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 158.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000XUO60C"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammocks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "55 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "156 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "12.1 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/78b9c374.jpg",
+          "alt": "Strathwood Basics Polyester Rope Hammock",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/78b9c374.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-basics-polyester-rope-hammock-b000xuo60c/main.webp",
+          "width": 1231,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/78b9c374.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B000XUO60C"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000W8VDDS",
+      "fetchedAt": "2026-07-10T13:33:42.541Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b000w8vdds",
+        "handle": "strathwood-by-amazon-com-strathwood-portable-hammock-with-pillow-and-storage-bag-b000w8vdds",
+        "name": "Strathwood Portable Hammock with Pillow and Storage Bag",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 264.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Full-sized, lightweight yet sturdy, portable hammock with pillow and mesh carry bag",
+        "description": "",
+        "specs": [
+          "Full-sized, lightweight yet sturdy, portable hammock with pillow and mesh carry bag",
+          "Easy to set up, easy to store in bag; set up in 30 seconds, take down in 30 seconds",
+          "600D polyester bed; steel-coated frame; stainless-steel support chains; plastic protectors",
+          "Dimensions, including frame: 92.8 inches long by 39.9 inches wide by 26 inches high",
+          "Hammock laying surface measures 73.5 by 36 inches; 250-pound capacity"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000W8VDDS",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B000W8VDDS"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000w8vdds-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 264.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000W8VDDS"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Camping Furniture/Cots & Hammocks/Hammocks | /Categories"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "plastic"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f73cd8f.jpg",
+          "alt": "Strathwood Portable Hammock with Pillow and Storage Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f73cd8f.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-portable-hammock-with-pillow-and-storage-bag-b000w8vdds/main.webp",
+          "width": 1375,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f73cd8f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/89ffacc1.jpg",
+          "alt": "Strathwood Portable Hammock with Pillow and Storage Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/89ffacc1.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-portable-hammock-with-pillow-and-storage-bag-b000w8vdds/gallery-1.webp",
+          "width": 1200,
+          "height": 936,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/89ffacc1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B000W8VDDS"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07QPR69Y1",
+      "fetchedAt": "2026-07-10T13:33:42.793Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07qpr69y1",
+        "handle": "amazonbasics-amazonbasics-hammock-stand-with-carrying-case-9-foot-renewed-b07qpr69y1",
+        "name": "AmazonBasics Hammock Stand With Carrying Case, 9-Foot (Renewed)",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 84.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Space-saving, portable 9-foot hammock stand for hanging any size hammock (not included); 400-pound weight capacity",
+        "description": "",
+        "specs": [
+          "Space-saving, portable 9-foot hammock stand for hanging any size hammock (not included); 400-pound weight capacity",
+          "Enjoy ultimate comfort and relaxation at home or on the go; included carrying case ensures easy take-along convenience",
+          "Durable steel-tube construction with a sleek black finish for strength and style",
+          "Easy assembly (all parts included); disassembles for compact storage and simple transport",
+          "Measures 122 by 47 by 40.5 inches; backed by an AmazonBasics 1-year limited warranty"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07QPR69Y1",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07QPR69Y1"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07qpr69y1-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 84.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07QPR69Y1"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammock Stands"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Steel"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Nylon"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "9-Foot"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "43 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "48 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "115 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7004c997.jpg",
+          "alt": "AmazonBasics Hammock Stand With Carrying Case, 9-Foot (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7004c997.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-hammock-stand-with-carrying-case-9-foot-renewed-b07qpr69y1/main.webp",
+          "width": 1600,
+          "height": 1348,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7004c997.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg",
+          "alt": "AmazonBasics Hammock Stand With Carrying Case, 9-Foot (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-hammock-stand-with-carrying-case-9-foot-renewed-b07qpr69y1/gallery-1.webp",
+          "width": 1871,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07QPR69Y1"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07PMLC2Y8",
+      "fetchedAt": "2026-07-10T13:33:42.961Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07pmlc2y8",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-foldable-camping-chair-with-carrying-bag-b07pmlc2y8",
+        "name": "Amazon Brand - Solimo Foldable Camping Chair with Carrying Bag",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "New Arrivals",
+        "price": 172.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#E43454"
+        ],
+        "shortDescription": "हेवी ड्यूटी स्टील फ्रेम विश्वसनीय ताकत प्रदान करता है; कोलैप्सिबल, फ़ोल्ड करने योग्य डिज़ाइन; कॉम्पैक्ट; अधिकांश कार ट्रंक के अंदर फिट होने के लिए फोल्ड हो जाता है",
+        "description": "",
+        "specs": [
+          "हेवी ड्यूटी स्टील फ्रेम विश्वसनीय ताकत प्रदान करता है; कोलैप्सिबल, फ़ोल्ड करने योग्य डिज़ाइन; कॉम्पैक्ट; अधिकांश कार ट्रंक के अंदर फिट होने के लिए फोल्ड हो जाता है",
+          "आसानी से ले जाने और स्टोरेज के लिए कैरी बैग शामिल है",
+          "एक खुले पेय रखने के लिए इंटीग्रेटेड कप होल्डर; मैगज़ीन और पर्सनल आइटम के लिए स्टोरेज पॉकेट",
+          "इन-बॉक्स कंटेंट: 1 कैम्पिंग चेयर",
+          "Suitably sized with ample load-bearing capacity of 110 kgs",
+          "Underwent 12,500 usage cycles to ensure smooth functioning and durability",
+          "Rigorously tested for 110 kg weight to ensure strength",
+          "Sturdy frame to enable stable seating"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07PMLC2Y8",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07PMLC2Y8"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07pmlc2y8-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 172.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PMLC2Y8"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Camping & Hiking/Camping Furniture/Chairs"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Camping Chair"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8cea9398.jpg",
+          "alt": "Amazon Brand - Solimo Foldable Camping Chair with Carrying Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8cea9398.jpg",
+          "src": "/images/products/new-arrivals/amazon-brand-solimo-amazon-brand-solimo-foldable-camping-chair-with-carrying-bag-b07pmlc2y8/main.webp",
+          "width": 912,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8cea9398.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07PMLC2Y8"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07CTS3Q7Y",
+      "fetchedAt": "2026-07-10T13:33:43.668Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07cts3q7y",
+        "handle": "amazonbasics-amazonbasics-portable-envelope-sleeping-bag-b07cts3q7y",
+        "name": "AmazonBasics Portable Envelope Sleeping Bag",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 333.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.com/dp/B07CTS3Q7Y",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B07CTS3Q7Y"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07cts3q7y-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 333.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07CTS3Q7Y"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SLEEPING_BAG"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg",
+          "alt": "AmazonBasics Portable Envelope Sleeping Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-portable-envelope-sleeping-bag-b07cts3q7y/main.webp",
+          "width": 1200,
+          "height": 959,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg",
+          "alt": "AmazonBasics Portable Envelope Sleeping Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-portable-envelope-sleeping-bag-b07cts3q7y/gallery-1.webp",
+          "width": 924,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B07CTS3Q7Y"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.mx/dp/B076PM29JV",
+      "fetchedAt": "2026-07-10T13:33:43.779Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b076pm29jv",
+        "handle": "amazon-basics-amazon-basics-hammock-stand-9-b076pm29jv",
+        "name": "Amazon Basics Hammock Stand, 9'",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 344.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Powder coated Steel frame for indoor or outdoor use",
+        "description": "",
+        "specs": [
+          "Powder coated Steel frame for indoor or outdoor use",
+          "Includes carrying case for ease of transport",
+          "Item measures approximately 118. 1\" X 46. 1\" X 39. 4\" (Wxdxh)"
+        ],
+        "sourceUrl": "https://www.amazon.com.mx/dp/B076PM29JV",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B076PM29JV"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076pm29jv-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 344.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "MX"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076PM29JV"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Iron"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100 % nailon"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hammock Stand"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "43 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "48 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "115 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "24.5 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg",
+          "alt": "Amazon Basics Hammock Stand, 9'",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg",
+          "src": "/images/products/new-arrivals/amazon-basics-amazon-basics-hammock-stand-9-b076pm29jv/main.webp",
+          "width": 1871,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a64ef218.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/3164f3a2.jpg",
+          "alt": "Amazon Basics Hammock Stand, 9'",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/3164f3a2.jpg",
+          "src": "/images/products/new-arrivals/amazon-basics-amazon-basics-hammock-stand-9-b076pm29jv/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/3164f3a2.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B076PM29JV"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07FP7KTZ2",
+      "fetchedAt": "2026-07-10T13:33:44.567Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07fp7ktz2",
+        "handle": "eono-eono-essentials-large-waterproof-outdoor-picnic-blanket-b07fp7ktz2",
+        "name": "Eono Essentials Large Waterproof Outdoor Picnic Blanket",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "New Arrivals",
+        "price": 265.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07FP7KTZ2",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_7.json.gz#B07FP7KTZ2"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fp7ktz2-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 265.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FP7KTZ2"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Garden & Outdoors/Categories/Barbecue & Outdoor Dining/Outdoor Tableware & Picnicware/Picnic Blankets"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe919dc1.jpg",
+          "alt": "Eono Essentials Large Waterproof Outdoor Picnic Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe919dc1.jpg",
+          "src": "/images/products/new-arrivals/eono-eono-essentials-large-waterproof-outdoor-picnic-blanket-b07fp7ktz2/main.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe919dc1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_7.json.gz#B07FP7KTZ2"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07GN15VB1",
+      "fetchedAt": "2026-07-10T13:33:44.579Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07gn15vb1",
+        "handle": "umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpacking-hiking-camping-traveling-orange-b07gn15vb1",
+        "name": "UMI Inflatable Camping Pillow, Ultralight 80 Gram, Soft Fabric, Ergonomic Design, with Storage Bag Portable for Backpacking, Hiking, Camping, Traveling - Orange",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "New Arrivals",
+        "price": 273.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#c96f2d"
+        ],
+        "shortDescription": "ERGONOMIC DESIGN: Neck and spine support, comfortable healthy fabric,sleeping well and leaving behind all the fatigues",
+        "description": "Inflating Travel Pillows with storage bag (only 4 x 2.6 inches), inflates to 17 x 13 x 5.5 inches, contoured to cradle your head and support your neck. Weighs only 2.8oz (80g), easy to pack into the carry pouch (included), ultralight camp gear perfect for backpacking, hiking, camping and traveling. 80% Polyester, 20% TPU, soft and durable material designed with an ergonomic profile. Slip resist air travel pillow ensures you have a good sleep.",
+        "specs": [
+          "ERGONOMIC DESIGN: Neck and spine support, comfortable healthy fabric,sleeping well and leaving behind all the fatigues",
+          "EASY STORE AND PORTABLE: Lightweight and compact with storage bag,you can bring wherever you are",
+          "QUICK INFLATE AND DEFLATED: Unique two-layer one way valve makes you to inflate in 3-5 breaths. The upper layer valve is for air in only, no air out when inflating",
+          "NONSKID DESIGN: Keep contacting most of the surface and can't move when you are sleeping"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07GN15VB1",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_7.json.gz#B07GN15VB1"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07gn15vb1-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 273.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07GN15VB1"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BODY_POSITIONER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Accessories/Travel Accessories/Travel Pillows"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.1763698096 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1e5872e.jpg",
+          "alt": "UMI Inflatable Camping Pillow, Ultralight 80 Gram, Soft Fabric, Ergonomic Design，with Storage Bag Portable for Backpacking, Hiking, Camping, Traveling - Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1e5872e.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpack/main.webp",
+          "width": 1500,
+          "height": 1500,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1e5872e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c474215.jpg",
+          "alt": "UMI Inflatable Camping Pillow, Ultralight 80 Gram, Soft Fabric, Ergonomic Design，with Storage Bag Portable for Backpacking, Hiking, Camping, Traveling - Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c474215.jpg",
+          "src": "/images/products/new-arrivals/umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpack/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c474215.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_7.json.gz#B07GN15VB1"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B076PPRQPP",
+      "fetchedAt": "2026-07-10T13:33:45.224Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b076pprqpp",
+        "handle": "amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-sky-blue-white-b076pprqpp",
+        "name": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock- Sky Blue/White",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 88.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a",
+          "#f2f0ea"
+        ],
+        "shortDescription": "Lightweight double camping hammock for relaxing outdoors; legally holds up to 400 pounds",
+        "description": "",
+        "specs": [
+          "Lightweight double camping hammock for relaxing outdoors; legally holds up to 400 pounds",
+          "Made of 69D nylon taffeta with 70g/m² thread count; triple stitching and reinforced extra-strong nylon end strap",
+          "Attached stuff sack with cinch for keeping small items within reach and for storing hammock when not in use; choice of color",
+          "Includes 2 lightweight aluminum carabiners and 2 118-inch ropes",
+          "Measures 9.8 by 6.6 feet (118.1 by 78.7 inches); backed by an AmazonBasics limited 1-year warranty",
+          "uvk99e"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B076PPRQPP",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B076PPRQPP"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076pprqpp-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 88.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076PPRQPP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_RECREATION_PRODUCT"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "75D Nylon Fabric"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Nylon"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hammock"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "78.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.55 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6fb26e5b.jpg",
+          "alt": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock- Sky Blue/White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6fb26e5b.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-sky-blue-white-b076pprqpp/main.webp",
+          "width": 1338,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6fb26e5b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56ddc634.jpg",
+          "alt": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock- Sky Blue/White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56ddc634.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-sky-blue-white-b076pprqpp/gallery-1.webp",
+          "width": 800,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56ddc634.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B076PPRQPP"
+    },
+    {
+      "sourceUrl": "https://www.amazon.es/dp/B07WMJQQWZ",
+      "fetchedAt": "2026-07-10T13:33:45.247Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07wmjqqwz",
+        "handle": "amazonbasics-amazonbasics-manta-para-p-cnic-con-base-impermeable-200-x-200-cm-b07wmjqqwz",
+        "name": "AmazonBasics - Manta para pícnic con base impermeable, 200 x 200 cm",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 163.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "La manta para pícnic al aire libre ofrece protección, comodidad y portabilidad; ideal para la playa, el parque, la piscina o el campamento",
+        "description": "",
+        "specs": [
+          "La manta para pícnic al aire libre ofrece protección, comodidad y portabilidad; ideal para la playa, el parque, la piscina o el campamento",
+          "Hecha de 100% poliéster con un acolchado de esponja y una película recubierta de aluminio",
+          "Adecuada para superficies húmedas gracias a su cara inferior impermeable y resistente a la arena",
+          "Encantador diseño de cuadros escoceses azules y blancos; se pliega a un tamaño compacto ultraligero; la solapa lo mantiene en su lugar; asa cosida para facilitar su transporte",
+          "Medidas 200 x 200 cm (longitud x anchra); medidas 40 x 25 cm cuando está plegado; lavable a máquina (preferiblemente) para facilitar su limpieza",
+          "O cobertor para piquenique ao ar livre oferece proteção, conforto e portabilidade; ideal para a praia, parque, piscina ou acampamento",
+          "Feito de 100% poliéster com acolchoamento de esponja e película revestida de alumínio",
+          "Adequado para superfícies húmidas graças ao seu fundo impermeável e resistente à areia"
+        ],
+        "sourceUrl": "https://www.amazon.es/dp/B07WMJQQWZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B07WMJQQWZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07wmjqqwz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 163.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "ES"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07WMJQQWZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HOME_BED_AND_BATH"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías/Barbacoa y comedor al aire libre/Vajilla de exterior y picnic/Alfombras"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "pineapple design"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "78.74 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.35 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "2.16 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7039f650.jpg",
+          "alt": "AmazonBasics - Manta para pícnic con base impermeable, 200 x 200 cm",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7039f650.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-manta-para-p-cnic-con-base-impermeable-200-x-200-cm-b07wmjqqwz/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/70/7039f650.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12afd3e3.jpg",
+          "alt": "AmazonBasics - Manta para pícnic con base impermeable, 200 x 200 cm",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12afd3e3.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-manta-para-p-cnic-con-base-impermeable-200-x-200-cm-b07wmjqqwz/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12afd3e3.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B07WMJQQWZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000XUO5ZS",
+      "fetchedAt": "2026-07-10T13:33:45.268Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b000xuo5zs",
+        "handle": "strathwood-by-amazon-com-strathwood-basics-cotton-rope-hammock-b000xuo5zs",
+        "name": "Strathwood Basics Cotton Rope Hammock",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "New Arrivals",
+        "price": 262.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "经典绳编金吊床带2提供终极户外休闲空间",
+        "description": "",
+        "specs": [
+          "经典绳编金吊床带2提供终极户外休闲空间",
+          "采用高质量 Twisted 棉绳硬木 spreader 酒吧",
+          "全金属悬挂用五金件护理、附带说明手册",
+          "最大承重能力为115无需组装",
+          "床尺寸为22.86 cm 宽 x 43.18 cm 长整体吊床是13英尺长亚马逊认证简约包装",
+          "Classic hamaca con espacio para 2 ofrece la máxima relajación exterior",
+          "Hecho de la más alta calidad cuerda trenzada algodón; barras separadoras de madera dura",
+          "Todo el hardware de metal para colgar incluido; ATENCIÓN y manual de instrucciones incluidos"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000XUO5ZS",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B000XUO5ZS"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000xuo5zs-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 262.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000XUO5ZS"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Hammocks, Stands & Accessories/Hammocks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Cotton"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Cotton"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a648b2a.jpg",
+          "alt": "Strathwood Basics Cotton Rope Hammock",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a648b2a.jpg",
+          "src": "/images/products/new-arrivals/strathwood-by-amazon-com-strathwood-basics-cotton-rope-hammock-b000xuo5zs/main.webp",
+          "width": 1200,
+          "height": 704,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a648b2a.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B000XUO5ZS"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B076PPRQPH",
+      "fetchedAt": "2026-07-10T13:33:45.556Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b076pprqph",
+        "handle": "amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-green-grey-b076pprqph",
+        "name": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock-Green/Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 86.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e",
+          "#8b8f8d"
+        ],
+        "shortDescription": "Lightweight double camping hammock for relaxing outdoors; legally holds up to 400 pounds",
+        "description": "",
+        "specs": [
+          "Lightweight double camping hammock for relaxing outdoors; legally holds up to 400 pounds",
+          "Made of 69D nylon taffeta with 70g/m² thread count; triple stitching and reinforced extra-strong nylon end strap",
+          "Attached stuff sack with cinch for keeping small items within reach and for storing hammock when not in use; choice of color",
+          "Includes 2 lightweight aluminum carabiners and 2 118-inch ropes",
+          "Measures 9.8 by 6.6 feet (118.1 by 78.7 inches); backed by an AmazonBasics limited 1-year warranty",
+          "uvk99e"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B076PPRQPH",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B076PPRQPH"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076pprqph-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 86.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076PPRQPH"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_RECREATION_PRODUCT"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "75D Nylon Fabric"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Nylon"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hammock"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "78.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.55 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42e21058.jpg",
+          "alt": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock-Green/Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42e21058.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-green-grey-b076pprqph/main.webp",
+          "width": 1243,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42e21058.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e035b8d5.jpg",
+          "alt": "AmazonBasics Lightweight Extra-Strong Nylon Double Camping Hammock-Green/Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e035b8d5.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-lightweight-extra-strong-nylon-double-camping-hammock-green-grey-b076pprqph/gallery-1.webp",
+          "width": 1199,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e035b8d5.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B076PPRQPH"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07FQZD9HZ",
+      "fetchedAt": "2026-07-10T13:33:45.762Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "abo-b07fqzd9hz",
+        "handle": "amazonbasics-amazonbasics-conscious-series-cool-touch-rayon-mattress-protector-90-x-190-cm-b07fqzd9hz",
+        "name": "AmazonBasics Conscious Series Cool-Touch Rayon Mattress Protector - 90 x 190 cm",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "New Arrivals",
+        "price": 86.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Waterproof rayon mattress protector",
+        "description": "",
+        "specs": [
+          "Waterproof rayon mattress protector",
+          "Provides a cooling effect that distributes heat evenly and regulates body temperature",
+          "Protects your mattress from stains, odors, and liquids",
+          "Noiseless, breathable waterproof membrane allows for airflow while effectively capturing liquid",
+          "Available in different sizes"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07FQZD9HZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B07FQZD9HZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fqzd9hz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 86.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FQZD9HZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HOME_FURNITURE_AND_DECOR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Furniture/Bedroom Furniture/Mattresses & Mattress Bases/Pads, Protectors & Toppers"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "10.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "6 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "10.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.98 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcb7af0e.jpg",
+          "alt": "AmazonBasics Conscious Series Cool-Touch Rayon Mattress Protector - 90 x 190 cm",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcb7af0e.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-conscious-series-cool-touch-rayon-mattress-protector-90-x-190-cm-b07fqzd9hz/main.webp",
+          "width": 1600,
+          "height": 1592,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcb7af0e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36c7f3d7.jpg",
+          "alt": "AmazonBasics Conscious Series Cool-Touch Rayon Mattress Protector - 90 x 190 cm",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36c7f3d7.jpg",
+          "src": "/images/products/new-arrivals/amazonbasics-amazonbasics-conscious-series-cool-touch-rayon-mattress-protector-90-x-190-cm-b07fqzd9hz/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36c7f3d7.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_8.json.gz#B07FQZD9HZ"
+    }
+  ]
+}

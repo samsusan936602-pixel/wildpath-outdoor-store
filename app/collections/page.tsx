@@ -1,38 +1,26 @@
-import Image from "next/image";
 import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { CartDrawer } from "@/components/cart-drawer";
 import { CollectionBrowser } from "@/components/collection-browser";
-import { categories, products, trips } from "@/lib/catalog";
+import { categories, products } from "@/lib/catalog";
 
 export default function CollectionsPage() {
   return (
     <main className="page-shell">
       <SiteHeader solid />
-      <section className="gear-section" style={{ paddingTop: 140 }}>
+      <section className="collection-page">
         <div className="container">
-          <h1 className="section-heading">Trail-tested collections</h1>
-          <p className="muted">
-            Find camp, trail, and travel gear by the way you get outside.
-          </p>
-          <div className="trip-grid" style={{ margin: "34px 0 56px" }}>
-            {trips.map((trip) => (
-              <article className="trip-card" key={trip.title}>
-                <Image
-                  src={trip.imageSrc}
-                  alt={trip.title}
-                  width={650}
-                  height={850}
-                />
-                <div className="trip-card-content">
-                  <h3>{trip.title}</h3>
-                  <p>{trip.description}</p>
-                </div>
-              </article>
-            ))}
+          <div className="collection-intro">
+            <span>Shop the catalog</span>
+            <h1 className="section-heading">Trail-tested collections</h1>
+            <p>
+              Search and narrow outdoor gear by category, brand, and price.
+            </p>
           </div>
           <CollectionBrowser categories={categories} products={products} />
         </div>
       </section>
+      <SiteFooter />
       <CartDrawer />
     </main>
   );

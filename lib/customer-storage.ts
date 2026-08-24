@@ -3,6 +3,13 @@ import type { StoredOrder } from "./orders.ts";
 import type { StoredSupportRequest } from "./support.ts";
 
 export const CUSTOMER_DATA_KEY = "orsenva-customer-data-v1";
+export const CUSTOMER_PASSWORDS_KEY = "orsenva-customer-passwords-v1";
+
+export type CustomerPasswordRecord = Pick<StoredAccount, "passwordHash" | "passwordSalt">;
+export type CustomerPasswords = {
+  version: 1;
+  records: Record<string, CustomerPasswordRecord>;
+};
 
 export type CustomerData = {
   version: 1;
@@ -20,11 +27,39 @@ export function serializeCustomerData(data: CustomerData): string {
   return JSON.stringify(data);
 }
 
+export function serializeCustomerPasswords(passwords: CustomerPasswords): string {
+  return JSON.stringify(passwords);
+}
+
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 const hasStringFields = (value: Record<string, unknown>, fields: string[]) =>
   fields.every((field) => typeof value[field] === "string");
+
+export function parseCustomerPasswords(value: string | null | undefined): CustomerPasswords {
+  const empty = (): CustomerPasswords => ({ version: 1, records: {} });
+  if (!value) return empty();
+
+  try {
+    const parsed: unknown = JSON.parse(value);
+    if (!isRecord(parsed) || parsed.version !== 1 || !isRecord(parsed.records)) return empty();
+
+    const records: Record<string, CustomerPasswordRecord> = {};
+    for (const [accountId, record] of Object.entries(parsed.records)) {
+      if (!accountId || !isRecord(record) || !hasStringFields(record, ["passwordHash", "passwordSalt"])) {
+        return empty();
+      }
+      records[accountId] = {
+        passwordHash: record.passwordHash as string,
+        passwordSalt: record.passwordSalt as string
+      };
+    }
+    return { version: 1, records };
+  } catch {
+    return empty();
+  }
+}
 
 const isFiniteNumber = (value: unknown): value is number =>
   typeof value === "number" && Number.isFinite(value);

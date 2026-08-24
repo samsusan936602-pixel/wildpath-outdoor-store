@@ -2,61 +2,48 @@
 
 import { useSyncExternalStore } from "react";
 
-const cookieEvent = "wildpath-cookie-choice-change";
+const storageEvent = "wildpath-storage-notice-change";
+const storageKey = "wildpath-storage-notice";
 
 function subscribe(callback: () => void) {
-  window.addEventListener(cookieEvent, callback);
+  window.addEventListener(storageEvent, callback);
   window.addEventListener("storage", callback);
   return () => {
-    window.removeEventListener(cookieEvent, callback);
+    window.removeEventListener(storageEvent, callback);
     window.removeEventListener("storage", callback);
   };
 }
 
 function getSnapshot() {
-  return localStorage.getItem("wildpath-cookie-choice") ?? "prompt";
+  return localStorage.getItem(storageKey) ?? "show";
 }
 
 export function CookieBanner() {
-  const choice = useSyncExternalStore(subscribe, getSnapshot, () => "accepted");
+  const choice = useSyncExternalStore(subscribe, getSnapshot, () => "hidden");
 
-  if (choice === "accepted") return null;
+  if (choice === "hidden") return null;
 
   return (
     <section
-      aria-label="Cookie notice"
-      style={{
-        position: "fixed",
-        zIndex: 100,
-        left: 18,
-        right: 18,
-        bottom: 18,
-        maxWidth: 760,
-        padding: 18,
-        borderRadius: 6,
-        background: "rgba(13, 36, 27, 0.96)",
-        color: "white",
-        boxShadow: "0 18px 55px rgba(0,0,0,.24)"
-      }}
+      className="storage-notice"
+      aria-label="Local storage notice"
     >
-      <p style={{ margin: "0 0 12px", lineHeight: 1.45 }}>
-        WILDPATH uses essential cookies for cart and site preferences. With
-        consent, analytics cookies can help us improve gear guides and shopping
-        journeys.
-      </p>
-      <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+      <p>Your kit is saved in this browser. You can clear it at any time from your browser settings.</p>
+      <div>
         <button
           className="button button-primary"
           type="button"
           onClick={() => {
-            localStorage.setItem("wildpath-cookie-choice", "accepted");
-            window.dispatchEvent(new Event(cookieEvent));
+            localStorage.setItem(storageKey, "hidden");
+            window.dispatchEvent(new Event(storageEvent));
           }}
         >
-          Accept
+          Dismiss
         </button>
-        <a className="button button-ghost" href="/policies/#cookie-policy">
-          Manage preferences
+        {/* Static export requires a document navigation on generic file hosts. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+        <a className="button button-ghost" href="/policies/privacy/">
+          Storage details
         </a>
       </div>
     </section>

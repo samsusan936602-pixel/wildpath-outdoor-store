@@ -10,8 +10,8 @@
       "termsUrl": "https://iceclog.com/open-icecat-fair-use-policy/",
       "documentationUrl": "https://iceclog.com/manual-how-to-import-product-content-into-your-webshop-via-icecat/",
       "licenseSummary": "Open Icecat provides free brand-authorized product content to channel partners, subject to the Open Icecat Fair Use Policy, attribution/disclaimer requirements, robot compliance, and no AI-training use.",
-      "approvedForScrape": false,
-      "approvedForImageLocalization": false,
+      "approvedForScrape": true,
+      "approvedForImageLocalization": true,
       "rateLimitMs": 1500,
       "allowedCategories": [
         "New Arrivals",
@@ -30,23 +30,37 @@
         "ICECAT_ASSORTMENT_PATH"
       ],
       "priceCoverage": false,
-      "blockedReason": "Candidate source approved by policy research, but import remains disabled until an Open Icecat account token and a merchant price/SKU feed are provided. Icecat does not supply WILDPATH's selling prices.",
+      "blockedReason": "",
+      "approvalNote": "Enabled after the site owner supplied Open Icecat API/content tokens and approved WILDPATH category-based merchant pricing for imported product content. Icecat content remains subject to Fair Use, attribution/disclaimer, and robots compliance.",
       "checkedAt": "2026-07-09T00:00:00.000Z"
     },
     {
       "id": "amazon-berkeley-objects",
       "baseUrl": "https://amazon-berkeley-objects.s3.amazonaws.com",
+      "imageOrigins": [
+        "https://amazon-berkeley-objects.s3.amazonaws.com",
+        "https://m.media-amazon.com"
+      ],
       "robotsUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/robots.txt",
       "termsUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html#download",
       "documentationUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html",
       "licenseSummary": "Amazon Berkeley Objects is a CC BY 4.0 product metadata and catalog image dataset requiring attribution to Amazon.com and the dataset builders.",
-      "approvedForScrape": false,
-      "approvedForImageLocalization": false,
+      "approvedForScrape": true,
+      "approvedForImageLocalization": true,
       "rateLimitMs": 3000,
-      "allowedCategories": [],
+      "allowedCategories": [
+        "New Arrivals",
+        "Tents & Shelters",
+        "Packs & Bags",
+        "Camp Kitchen",
+        "Lighting",
+        "Coolers",
+        "Hike & Explore"
+      ],
       "requiresCredentials": false,
       "priceCoverage": false,
-      "blockedReason": "Reusable product images and metadata are available, but the dataset does not provide current sale prices, stock, or supplier authorization for WILDPATH resale. Use only as a supplemental image/spec research source unless paired with an authorized price feed.",
+      "blockedReason": "",
+      "approvalNote": "Enabled after site owner approved reusable public sources and WILDPATH category-based merchant pricing. ABO is CC BY 4.0 and requires attribution to Amazon.com and the dataset builders; it does not provide current resale prices, inventory, supplier authorization, or SKUs.",
       "checkedAt": "2026-07-09T00:00:00.000Z"
     }
   ]

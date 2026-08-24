@@ -7,5 +7,6 @@ tsconfig.tsbuildinfo
 npm-debug.log*
 public/design-reference/*.tmp
 output/
+data/cache/
 .superpowers/
 .playwright-cli/

@@ -1,8 +1,18 @@
 "use client";
 
 import { Search } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ProductCard } from "@/components/product-card";
+import {
+  defaultCollectionState,
+  filterAndSortProducts,
+  getActiveFilterCount,
+  getCollectionHistoryMode,
+  parseCollectionState,
+  serializeCollectionState,
+  type CollectionSort,
+  type CollectionState
+} from "@/lib/collection-filters";
 import type { Product } from "@/lib/types";
 
 const sortOptions = [
@@ -12,8 +22,6 @@ const sortOptions = [
   { label: "Top Rated", value: "rating-desc" }
 ] as const;
 
-type SortValue = (typeof sortOptions)[number]["value"];
-
 export function CollectionBrowser({
   categories,
   products
@@ -21,37 +29,59 @@ export function CollectionBrowser({
   categories: string[];
   products: Product[];
 }) {
-  const [activeCategory, setActiveCategory] = useState("All Gear");
-  const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<SortValue>("featured");
+  const [state, setState] = useState<CollectionState>(defaultCollectionState);
+  const [urlReady, setUrlReady] = useState(false);
+  const nextHistoryMode = useRef<"push" | "replace">("replace");
+  const tabs = useMemo(() => ["All Gear", ...categories], [categories]);
 
   const filteredProducts = useMemo(() => {
-    const normalizedQuery = query.trim().toLowerCase();
-    const matches = products.filter((product) => {
-      const matchesCategory =
-        activeCategory === "All Gear" || product.category === activeCategory;
-      const haystack = [
-        product.name,
-        product.brand,
-        product.vendor,
-        product.category,
-        product.shortDescription
-      ]
-        .join(" ")
-        .toLowerCase();
+    return filterAndSortProducts(products, state);
+  }, [products, state]);
 
-      return matchesCategory && (!normalizedQuery || haystack.includes(normalizedQuery));
-    });
+  useEffect(() => {
+    const readUrl = () => {
+      nextHistoryMode.current = "replace";
+      const next = parseCollectionState(new URLSearchParams(window.location.search));
+      setState({
+        ...next,
+        category: tabs.includes(next.category) ? next.category : "All Gear"
+      });
+      setUrlReady(true);
+    };
 
-    return [...matches].sort((a, b) => {
-      if (sort === "price-asc") return a.price - b.price;
-      if (sort === "price-desc") return b.price - a.price;
-      if (sort === "rating-desc") return (b.rating ?? 0) - (a.rating ?? 0);
-      return products.indexOf(a) - products.indexOf(b);
-    });
-  }, [activeCategory, products, query, sort]);
+    readUrl();
+    window.addEventListener("popstate", readUrl);
+    return () => window.removeEventListener("popstate", readUrl);
+  }, [tabs]);
 
-  const tabs = ["All Gear", ...categories];
+  useEffect(() => {
+    if (!urlReady) return;
+    const query = serializeCollectionState(state).toString();
+    const nextUrl = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
+    if (nextHistoryMode.current === "push") {
+      window.history.pushState(null, "", nextUrl);
+    } else {
+      window.history.replaceState(null, "", nextUrl);
+    }
+    nextHistoryMode.current = "replace";
+  }, [state, urlReady]);
+
+  const updateState = <Key extends keyof CollectionState>(
+    key: Key,
+    value: CollectionState[Key]
+  ) => {
+    nextHistoryMode.current = getCollectionHistoryMode(key);
+    setState((current) => ({ ...current, [key]: value }));
+  };
+
+  const clearFilters = () => {
+    nextHistoryMode.current = "push";
+    setState(defaultCollectionState);
+  };
+
+  const hasActiveFilters =
+    serializeCollectionState({ ...state, sort: "featured" }).size > 0;
+  const activeFilterCount = getActiveFilterCount(state);
 
   return (
     <section className="collection-browser" aria-label="Product browser">
@@ -62,15 +92,38 @@ export function CollectionBrowser({
             aria-label="Search products"
             placeholder="Search tents, packs, lighting..."
             type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            value={state.query}
+            onChange={(event) => updateState("query", event.target.value)}
           />
+        </div>
+        <div className="price-filter" aria-label="Filter by price range">
+          <label>
+            <span>Min $</span>
+            <input
+              inputMode="decimal"
+              min="0"
+              type="number"
+              value={state.minPrice}
+              onChange={(event) => updateState("minPrice", event.target.value)}
+            />
+          </label>
+          <span aria-hidden="true">–</span>
+          <label>
+            <span>Max $</span>
+            <input
+              inputMode="decimal"
+              min="0"
+              type="number"
+              value={state.maxPrice}
+              onChange={(event) => updateState("maxPrice", event.target.value)}
+            />
+          </label>
         </div>
         <select
           aria-label="Sort products"
           className="select-field"
-          value={sort}
-          onChange={(event) => setSort(event.target.value as SortValue)}
+          value={state.sort}
+          onChange={(event) => updateState("sort", event.target.value as CollectionSort)}
         >
           {sortOptions.map((option) => (
             <option value={option.value} key={option.value}>
@@ -82,18 +135,30 @@ export function CollectionBrowser({
       <div className="tabs" aria-label="Collection categories">
         {tabs.map((category) => (
           <button
-            className={`tab ${category === activeCategory ? "active" : ""}`}
+            className={`tab ${category === state.category ? "active" : ""}`}
             type="button"
             key={category}
-            onClick={() => setActiveCategory(category)}
+            onClick={() => updateState("category", category)}
           >
             {category}
           </button>
         ))}
       </div>
       <div className="collection-results-top">
-        <h2>{activeCategory}</h2>
-        <span>{filteredProducts.length} items</span>
+        <div className="active-filter-summary">
+          <h2>{state.category}</h2>
+          {activeFilterCount > 0 ? (
+            <span>{activeFilterCount} active</span>
+          ) : null}
+        </div>
+        <div className="collection-result-meta">
+          <span aria-live="polite">{filteredProducts.length} items</span>
+          {hasActiveFilters ? (
+            <button type="button" onClick={clearFilters}>
+              Clear filters
+            </button>
+          ) : null}
+        </div>
       </div>
       {filteredProducts.length > 0 ? (
         <div className="product-grid">
@@ -104,7 +169,14 @@ export function CollectionBrowser({
       ) : (
         <div className="empty-collection">
           <h3>No gear found</h3>
-          <p>Try a different search or collection.</p>
+          <p>Try widening your price range or clearing a filter.</p>
+          <button
+            className="button button-dark"
+            type="button"
+            onClick={clearFilters}
+          >
+            Clear all filters
+          </button>
         </div>
       )}
     </section>

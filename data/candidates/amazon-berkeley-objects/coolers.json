@@ -1,0 +1,811 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Coolers",
+  "categorySlug": "coolers",
+  "importedAt": "2026-07-11T17:06:27.324Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07VWJ2C93",
+      "fetchedAt": "2026-07-11T17:05:38.423Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07vwj2c93",
+        "handle": "amazonbasics-amazonbasics-large-26-litre-insulated-foldable-shopping-bag-cooler-with-aluminium-handles-patchwork-design-b07vwj2c93",
+        "name": "Amazon Basics 26 L Insulated Foldable Cooler Bag, Patchwork",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Coolers",
+        "price": 54.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "AmazonBasics Foldable 26-litre Insulated Cooler with Aluminium Handles, Patchwork pattern",
+        "description": "",
+        "specs": [
+          "AmazonBasics Foldable 26-litre Insulated Cooler with Aluminium Handles, Patchwork pattern",
+          "3.5 mm thick padding and thermal insulation for perfect temperature control",
+          "This basket keeps food and drink warm or cold for up to 6-7 hours at a time"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07VWJ2C93",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VWJ2C93"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07vwj2c93-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 54.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07VWJ2C93"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BASKET"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Storage & Organisation/Baskets & Bins/Baskets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium Alloy"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Patchwork Design"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "9.8 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "18.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "2 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9f9ce05.jpg",
+          "alt": "AmazonBasics Large 26 Litre Insulated Foldable Shopping Bag Cooler with Aluminium Handles, Patchwork Design",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9f9ce05.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d720844c.jpg",
+          "alt": "AmazonBasics Large 26 Litre Insulated Foldable Shopping Bag Cooler with Aluminium Handles, Patchwork Design",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d720844c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/fff24f05.jpg",
+          "alt": "AmazonBasics Large 26 Litre Insulated Foldable Shopping Bag Cooler with Aluminium Handles, Patchwork Design",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/fff24f05.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a7a07c9e.jpg",
+          "alt": "AmazonBasics Large 26 Litre Insulated Foldable Shopping Bag Cooler with Aluminium Handles, Patchwork Design",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a7a07c9e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c79af6d.jpg",
+          "alt": "AmazonBasics Large 26 Litre Insulated Foldable Shopping Bag Cooler with Aluminium Handles, Patchwork Design",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c79af6d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VWJ2C93"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07NVJLM1X",
+      "fetchedAt": "2026-07-11T17:05:56.011Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07nvjlm1x",
+        "handle": "eono-eono-by-amazon-picnic-backpack-cool-bag-with-crockery-set-andamp-blanket-blue-b07nvjlm1x",
+        "name": "Eono Picnic Backpack Cooler with Tableware and Blanket, Blue",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Coolers",
+        "price": 41.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Picknickrugzak van premium kwaliteit, met alles wat je voor je picknick nodig hebt; comfortabel dragen door gevoerde bandjes en met veel ruimte dankzij meerdere vakken.",
+        "description": "<p>Backpack with complete picnic equipment <br /><br />This high quality backpack and picnic set is perfect for enjoying the day with friends or family. It has everything you need for a nice outdoor lunch, including the complete cutlery, plates, wine glass, accessories and of course a large picnic blanket. <br /><br />Tableware and cutlery well packaged <br /><br />For all other important things you want to take to your picnic, there is a spacious front pocket with zipper. <br /><br />Components of the set: <br /><br />4 x Stainless Steel Knife/Forks/Spoons Polypropylene Handles <br />4 x 23 cm Polypropylene Dinner Plates (BPA Free) <br />4 x Cotton Napkins <br />4 x Plastic Wine Glasses <br />2 x Salt and Pepper Shakers <br />1 x polyethylene chopping board. <br />1 x Stainless Steel Cheese Butter Knife with Polypropylene Handle <br />1 x bottle opener with polypropylene handle. <br /><br />A fully removable bottle holder/cooler is also included, along with a large picnic blanket (114cm x 135cm) with stripes and waterproof base. <br /><br />Dimensions: 30 x 19 x 42 cm (W x D x H) <br /><br /><br />For any occasion <br /><br />Never wear a bulky picnic blanket and basket, enjoy the comfort and ease of this padded designer backpack with two straps. Perfect for beach, hiking or camping. </p>",
+        "specs": [
+          "Picknickrugzak van premium kwaliteit, met alles wat je voor je picknick nodig hebt; comfortabel dragen door gevoerde bandjes en met veel ruimte dankzij meerdere vakken.",
+          "Inhoud: 4 × roestvrijstalen messen, vorken, lepel, eetbord, katoenen servetten, wijnglazen; 1 × kaas/botermes; 1 × flesopener; 2 × zout-/pepervaatjes; en 1 × kunststof snijplank.",
+          "Vak voor levensmiddelen met 15% groter volume door hoogwaardige isolatievoering om gerechten en dranken warm of koud te houden; incl. volledig afneembare flessenhouder/koeler; grote (114 cm x 135 cm) gestreepte picknickdeken met waterdichte onderkant.",
+          "30 x 19 x 42 cm (b x d x h); beschikt over een koelvak om brood, salades, cake en vele andere dingen vers te houden.",
+          "Het perfecte cadeau voor bruiloften, housewarmingen, jubilea, verjaardagen, Kerstmis, enz.; ideaal voor outdoor, familieuitstapjes, camping, barbecue en strandfeesten.",
+          "Piknikový batoh v prémiové kvalitě se vším, co potřebujete pro váš piknik, pohodlné nošení díky polstrovaným ramínkům a spoustu místa díky více přihrádkám.",
+          "Obsah: 4 × nůž z ušlechtilé oceli, vidlička, lžíce, jídelní talíř, bavlněné ubrousky, sklenice na víno; 1 × nůž na sýr, 1 × otvírák na láhv; 2 × slánka / pepřenka; a 1 × plastové prkénko.",
+          "Přihrádka na potraviny o 15 % vyššího objemu díky kvalitní izolační podšívce, která udrží pokrmy a nápoje teplé nebo studené; vč. zcela odnímatelného držáku na láhv/chladiče; velká (114 cm x 135 cm) pruhovaná pikniková deka s vodotěsnou spodní stranou"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07NVJLM1X",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07NVJLM1X"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07nvjlm1x-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 41.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07NVJLM1X"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Grills & Zubehör/Picknickbedarf/Picknickrucksäcke"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "16.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "7.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "5.291094288 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43623478.jpg",
+          "alt": "Eono by Amazon - Picnic Backpack Cool Bag with Crockery Set &amp; Blanket, blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43623478.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d3c22d5d.jpg",
+          "alt": "Eono by Amazon - Picnic Backpack Cool Bag with Crockery Set &amp; Blanket, blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d3c22d5d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c2313898.jpg",
+          "alt": "Eono by Amazon - Picnic Backpack Cool Bag with Crockery Set &amp; Blanket, blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c2313898.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/15/15e4ab7d.jpg",
+          "alt": "Eono by Amazon - Picnic Backpack Cool Bag with Crockery Set &amp; Blanket, blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/15/15e4ab7d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c10dcc11.jpg",
+          "alt": "Eono by Amazon - Picnic Backpack Cool Bag with Crockery Set &amp; Blanket, blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c10dcc11.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07NVJLM1X"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07DBLVYTH",
+      "fetchedAt": "2026-07-11T17:05:57.026Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07dblvyth",
+        "handle": "eono-eono-soft-cooler-insulated-travel-cooler-bag-b07dblvyth",
+        "name": "Eono Soft Insulated Travel Cooler Bag",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Coolers",
+        "price": 139.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Durable water resistant outer material",
+        "description": "Product Description EONO Cool Bag provides temperature retention performance through IsoTec insulation using a multi-layered insulation structure consisting of a layer of dense, closed cell polyethylene foam positioned between a rugged outer layer of textile and an additional moisture repellant heat-sealed PEVA lining. Box Contains 1 x cool bag",
+        "specs": [
+          "Durable water resistant outer material",
+          "Leak-proof, reflective silver Aluminium foil liner for improved insulation",
+          "100% PVC free liner",
+          "Unique EONO IsoTec insulation - superior quality closed cell polyethylene foam Insulation",
+          "Keeps cold for 5 hours"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07DBLVYTH",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07DBLVYTH"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07dblvyth-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 139.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07DBLVYTH"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Cooking & Dining/Kitchen Storage & Organisation/Food Storage/Food Carriers/Cooler Bags"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a848be67.jpg",
+          "alt": "EONO Soft Cooler, Insulated Travel Cooler Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a848be67.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/616d958a.jpg",
+          "alt": "EONO Soft Cooler, Insulated Travel Cooler Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/616d958a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b975397b.jpg",
+          "alt": "EONO Soft Cooler, Insulated Travel Cooler Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b975397b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10bf994b.jpg",
+          "alt": "EONO Soft Cooler, Insulated Travel Cooler Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10bf994b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c7e3013.jpg",
+          "alt": "EONO Soft Cooler, Insulated Travel Cooler Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c7e3013.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07DBLVYTH"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B0711HXRTL",
+      "fetchedAt": "2026-07-11T17:06:01.943Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b0711hxrtl",
+        "handle": "amazonbasics-amazonbasics-portable-cooler-and-warmer-32-quart-b0711hxrtl",
+        "name": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Coolers",
+        "price": 279.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "32-Quart portable cooler box in metallic blue offers high-capacity convenience—holds up to 43 cans and fits a single 2L bottle in the upright position; cooler does not require ice if plugged in",
+        "description": "",
+        "specs": [
+          "32-Quart portable cooler box in metallic blue offers high-capacity convenience—holds up to 43 cans and fits a single 2L bottle in the upright position; cooler does not require ice if plugged in",
+          "The device is suitable for cooling or heating foodstuffs. It can cool items down and keep them cool to max. 18 °C below ambient temperature or heat items and keep them warm to max. 65 °C",
+          "Energy-efficiency class A+++ (55W max); ECO function only 6.2W; powered by separate 12V DC car cigarette-lighter connector or 120V AC mains lead",
+          "Cable-storage compartment integrated in lid; locking carry handle and hinged lid for easy access",
+          "Measures 15.6 by 17.5 by 11.7 inches (LxHxW); weighs 10.1 pounds; backed by an AmazonBasics limited one-year warranty"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B0711HXRTL",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B0711HXRTL"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0711hxrtl-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 279.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0711HXRTL"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "AUTO_ACCESSORY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Camping & Hiking/Camp Kitchen/Coolers & Cool Bags"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "17.5196850215 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "11.64960628733 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.58661415733 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "9.0169065158 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1dee6cae.jpg",
+          "alt": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1dee6cae.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a761f189.jpg",
+          "alt": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a761f189.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a44fd25.jpg",
+          "alt": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a44fd25.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f113be06.jpg",
+          "alt": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f113be06.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e10963f.jpg",
+          "alt": "AmazonBasics Portable Cooler and Warmer | 32-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e10963f.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B0711HXRTL"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07GLJDVLV",
+      "fetchedAt": "2026-07-11T17:06:05.896Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07gljdvlv",
+        "handle": "whole-foods-market-whole-foods-market-large-square-insulated-cooler-bag-1-ea-b07gljdvlv",
+        "name": "WHOLE FOODS MARKET Large Square Insulated Cooler Bag, 1 EA",
+        "brand": "WHOLE FOODS MARKET",
+        "vendor": "WHOLE FOODS MARKET",
+        "category": "Coolers",
+        "price": 187.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Brought to you by Whole Foods Market.  When it comes to innovative flavors and products sourced from artisans and producers around the world, the Whole Foods Market brand has you covered. Amazing products, exceptional ingredients, no compromises.",
+        "description": "",
+        "specs": [
+          "Brought to you by Whole Foods Market.  When it comes to innovative flavors and products sourced from artisans and producers around the world, the Whole Foods Market brand has you covered. Amazing products, exceptional ingredients, no compromises.",
+          "Hot or Cold, It's in the Bag!"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07GLJDVLV",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B07GLJDVLV"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07gljdvlv-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 187.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "WholeFoods"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07GLJDVLV"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Products/Household Supplies/Paper & Plastic/Disposable Food Storage"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4a450b3.jpg",
+          "alt": "WHOLE FOODS MARKET Large Square Insulated Cooler Bag, 1 EA",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4a450b3.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410e57e2.jpg",
+          "alt": "WHOLE FOODS MARKET Large Square Insulated Cooler Bag, 1 EA",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410e57e2.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/ce0fd23d.jpg",
+          "alt": "WHOLE FOODS MARKET Large Square Insulated Cooler Bag, 1 EA",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/ce0fd23d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/ba94dfd7.jpg",
+          "alt": "WHOLE FOODS MARKET Large Square Insulated Cooler Bag, 1 EA",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/ba94dfd7.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_6.json.gz#B07GLJDVLV"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B07D9YX1QR",
+      "fetchedAt": "2026-07-11T17:06:20.912Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07d9yx1qr",
+        "handle": "eono-eono-hopper-portable-cooler-25l-100-a-tenuta-stagna-ice-for-days-progettato-da-trasportare-grandi-carichi-food-and-beverage-con-facilit-grigio-b07d9yx1qr",
+        "name": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Coolers",
+        "price": 285.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "Il eono è stato progettato per trasportare carichi Big food-and-beverage con facilità ed è quindi ideale per lunghe escursioni o grandi gruppi",
+        "description": "eono Hopper portatile Cooler 25L Grab & Go Adventure Gear<br/>La tramoggia è stata realizzata per le avventure in cui si desidera solo per afferrare la vostra attrezzatura e non occupa spazio. La versione originale 100% a tenuta stagna, ice-for-days portatile Cooler. e perché abbiamo utilizzato materiali trovati in cose come sopravvivenza Suits, è altrettanto duri come chiodi. Il contenitore è realizzato in dimensioni per adattarsi a qualsiasi avventura, se questo è su un fiume in un kayak o a floatplane Trip to a remote salmone stream.<br/>I nostri ice-for-days portatile Cooler. Non importa dove si cala – dal campeggio al ponte barca La tramoggia 20 è sempre un' ottima scelta.<br/>100% a tenuta stagna, Refrigeratore portatile che è costruito per durare a lungo e può tenere il ghiaccio per giorni. È affidabile. Conveniente. È facile da trasportare ed è progettata per gli utenti sempre in viaggio. È adatto per diversi giorni Il Ranch, una cena byob al di sali minerali, o un pomeriggio sull' acqua.<br/>Progettato per trasportare grandi carichi food-and-beverage con facilità. Portate con voi il contenitore 40 al falò, alle montagne, sulla vostra prossima battuta di caccia, o in qualsiasi momento avete bisogno di portare un maggior carico in un portatile. Non inviare qualunque morbido per fare un duro lavoro borsa frigo utilizzando la stessa tecnologia che ci si trova in hazmat Suit, la cerniera hydrolok è l' ultimo impermeabile, 100% ermetico, chiusura ermetica. Schiuma a cellule chiuse offre molto cold-holding superiore ai normali morbido caldo.<br/>Alta tenacità tessuto simile a whitewater rafts è impermeabile e resistente alle forature e ai raggi UV. Fodera è anche antibatterico, resistente alla muffa, e FDA per uso alimentare.<br/>Arricchite il vostro tramoggia con la flessibilità del hitchpoint Grid. Fissare facilmente apribottiglie, moschettone, portachiavi, o accessori come il eono Sidekick.<br/>",
+        "specs": [
+          "Il eono è stato progettato per trasportare carichi Big food-and-beverage con facilità ed è quindi ideale per lunghe escursioni o grandi gruppi",
+          "Il Cooler ha una capacità di carico di fino a 30 litri impermeabile con ghiaccio per quelli più lunghe escursioni o prendere più grandi gruppi",
+          "dryhide guscio può contenere fino a anche nelle condizioni più estreme in modo da prendere con voi per il falò, per la montagna, o sul vostro prossimo viaggio caccia",
+          "Il dispositivo di raffreddamento Dimensioni sono 18.1 in long x 9.5 in wide x 13.4 in high con un peso a vuoto di 2.4 kgs"
+        ],
+        "sourceUrl": "https://www.amazon.it/dp/B07D9YX1QR",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_9.json.gz#B07D9YX1QR"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d9yx1qr-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 285.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D9YX1QR"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie/Attività ricreative all'aperto/Camping e outdoor/Cucine e accessori da campeggio/Frigoriferi"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "13.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "18.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "5.51155655 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/185ff972.jpg",
+          "alt": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/185ff972.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26f1c18e.jpg",
+          "alt": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26f1c18e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f24caeb.jpg",
+          "alt": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f24caeb.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5e1a0c6d.jpg",
+          "alt": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5e1a0c6d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/71/71c12644.jpg",
+          "alt": "EONO Hopper Portable Cooler 25L 100% a tenuta stagna, ice-for-days progettato da trasportare grandi carichi food-and-beverage con facilità (grigio)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/71/71c12644.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_9.json.gz#B07D9YX1QR"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07P1Z1Y4D",
+      "fetchedAt": "2026-07-11T17:06:23.846Z",
+      "category": "Coolers",
+      "rawProduct": {
+        "id": "abo-b07p1z1y4d",
+        "handle": "eono-eono-by-amazon-2-person-picnic-backpack-cooler-bag-with-tableware-set-and-blanket-b07p1z1y4d",
+        "name": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Coolers",
+        "price": 152.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "Material: 600D Oxford Fabric with thermal aluminium foil (Certification: Germany LFGB Food Grade Test)",
+        "description": "<p> High-Quality, Fully Equipped and Insulate<br /> <br /> Enjoy picnics without worrying about food spoiling with this insulated bag. It has a cold storage compartment to keep sandwiches, cold meats, and cakes fresh and cool for hours at a time.<br /> <br /> Included in Set<br /> <br /> 2 x Stainless steel knives/forks/spoons polypropylene handles<br /> 2 x 9\"\" polypropylene dinner plates (BPA-Free)<br /> 2 x Cotton napkins&nbsp;<br /> 2 x plastic wine glasses&nbsp;<br /> 2 x Salt &amp; pepper shakers<br /> 1 x PE cutting board<br /> 1 x Stainless Steel Cheese/Butter knife with polypropylene handle<br /> 1 x Bottle opener with polypropylene handle&nbsp;<br /> 1 x Large 45\"\" x 53\"\" stripe picnic blanket with waterproof base<br /> <br /> For Any Occasion<br /> <br /> Forget the hassle of carrying a bulky picnic blanket or hamper, and enjoy the comfort and ease of this designer picnic pack. Perfect for days at the beach, hiking, or camping. </p>",
+        "specs": [
+          "Material: 600D Oxford Fabric with thermal aluminium foil (Certification: Germany LFGB Food Grade Test)",
+          "Includes: 2 x stainless steel knives, forks and spoons with plastic handles; 2 x washable cotton napkins; 2 x plastic wine glasses; 2 x 8\" plastic dinner plates; 2 x plastic salt and pepper shakes; 1 x stainless steel corkscrew / bottle opener; 1 x cheese/butter knife; and 1 x plastic cutting board",
+          "Includes fully detachable bottle holder/cooler; large 45 x 53\" striped picnic blanket with waterproof base",
+          "Includes a cold storage compartment to keep sandwiches, cold meats, cakes, and more fresh for longer",
+          "The perfect gift for weddings, housewarmings, anniversaries, birthdays, Christmas, etc.; great for outdoors, families, camping, BBQs, and beach parties"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07P1Z1Y4D",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_9.json.gz#B07P1Z1Y4D"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p1z1y4d-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 152.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P1Z1Y4D"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Garden & Outdoors/Categories/Barbecue & Outdoor Dining/Outdoor Tableware & Picnicware/Picnic Backpacks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "16.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "8.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "10.6 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0db56492.jpg",
+          "alt": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0db56492.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/296efed7.jpg",
+          "alt": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/296efed7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410e7d1b.jpg",
+          "alt": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410e7d1b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8e0d8fd.jpg",
+          "alt": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8e0d8fd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/359227be.jpg",
+          "alt": "Eono by Amazon - 2 Person Picnic Backpack Cooler Bag with Tableware Set & Blanket",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/359227be.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_9.json.gz#B07P1Z1Y4D"
+    }
+  ]
+}

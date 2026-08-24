@@ -2,12 +2,13 @@
 
 import { ArrowRight } from "lucide-react";
 import { useCart } from "@/components/cart-provider";
+import type { CartMerchandise } from "@/lib/commerce/types";
 
 export function AddToCartButton({
-  productId,
+  merchandise,
   text = "Add to kit"
 }: {
-  productId: string;
+  merchandise: CartMerchandise;
   text?: string;
 }) {
   const { addItem } = useCart();
@@ -16,7 +17,7 @@ export function AddToCartButton({
     <button
       className="button button-dark"
       type="button"
-      onClick={() => addItem(productId)}
+      onClick={(event) => addItem(merchandise, event.currentTarget)}
     >
       {text} <ArrowRight size={16} />
     </button>

@@ -1,4 +1,4 @@
-import catalogData from "@/data/products/sample-catalog.json";
+import catalogData from "@/data/products/catalog.json";
 import type { Product, Trip } from "@/lib/types";
 
 export const categories = [
@@ -36,7 +36,12 @@ export const trips: Trip[] = [
 
 export const products = catalogData.map((product) => ({
   ...product,
+  priceSource: product.priceSource as Product["priceSource"],
   currency: "USD" as const,
+  variants: product.variants.map((variant) => ({
+    ...variant,
+    priceSource: variant.priceSource as Product["priceSource"]
+  })),
   images: product.images.map((image) => ({
     ...image,
     role: image.role as "main" | "gallery" | "variant" | "detail"

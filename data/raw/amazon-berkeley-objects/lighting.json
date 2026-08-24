@@ -1,0 +1,214 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Lighting",
+  "categorySlug": "lighting",
+  "importedAt": "2026-07-10T13:33:46.756Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B000VDI8UK",
+      "fetchedAt": "2026-07-10T13:33:40.463Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "abo-b000vdi8uk",
+        "handle": "denali-denali-led-aluminum-flashlight-set-2aa-and-3d-b000vdi8uk",
+        "name": "Denali LED Aluminum Flashlight Set, 2-AA and 3-D-Cell",
+        "brand": "Denali",
+        "vendor": "Denali",
+        "category": "Lighting",
+        "price": 91.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "La Denali 2-pack de linterna LED dispone de dos de los más populares de hoy y útil tamaños",
+        "description": "",
+        "specs": [
+          "La Denali 2-pack de linterna LED dispone de dos de los más populares de hoy y útil tamaños",
+          "El popular 2 AA Linterna viene en práctico cuando se trabaja en espacios reducidos y la inclinación de la cabeza de 3d linterna, esta linterna tradicional ofrece muchos más usos",
+          "Linterna LED son fabricado con resistente aluminio mecanizado",
+          "3d linterna cuenta con un cabezal orientable; ideal para camping, trabajo en el coche, y otros trabajos que requieren una fuente de luz en",
+          "Juego incluye: 1 AA Linterna LED de aluminio y 1 3d linterna LED de aluminio con cabezal orientable",
+          "Die Denali 2er Pack von LED-Taschenlampen mit zwei der heutigen beliebtesten und nützlichen Größen",
+          "Der beliebten 2 AA Taschenlampe kommt in praktisch, wenn arbeiten in engen Räumen und der Neigekopf von 3D-Taschenlampe gibt das traditionelle Taschenlampe viele mehr Einsatzmöglichkeiten",
+          "LED-Taschenlampen sind aus robusten bearbeitete Aluminium"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B000VDI8UK",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B000VDI8UK"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b000vdi8uk-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 91.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B000VDI8UK"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "TOOLS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Safety & Security/Flashlights/Handheld Flashlights"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14aabb75.jpg",
+          "alt": "Denali LED Aluminum Flashlight Set, 2AA and 3D",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14aabb75.jpg",
+          "src": "/images/products/lighting/denali-denali-led-aluminum-flashlight-set-2aa-and-3d-b000vdi8uk/main.webp",
+          "width": 1600,
+          "height": 956,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/14aabb75.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c454a1b4.jpg",
+          "alt": "Denali LED Aluminum Flashlight Set, 2AA and 3D",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c454a1b4.jpg",
+          "src": "/images/products/lighting/denali-denali-led-aluminum-flashlight-set-2aa-and-3d-b000vdi8uk/gallery-1.webp",
+          "width": 1597,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c454a1b4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B000VDI8UK"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B07T9G2M6M",
+      "fetchedAt": "2026-07-10T13:33:41.956Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "abo-b07t9g2m6m",
+        "handle": "amazonbasics-amazonbasics-6v-led-lantern-b07t9g2m6m",
+        "name": "Amazon Basics 6 V LED Lantern",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Lighting",
+        "price": 105.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "6V plastic lantern",
+        "description": "",
+        "specs": [
+          "6V plastic lantern",
+          "Buoyant shell floats in water",
+          "Durable, heavy-duty construction",
+          "Requires 4 x D batteries",
+          "Amazon own brand"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B07T9G2M6M",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07T9G2M6M"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07t9g2m6m-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 105.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07T9G2M6M"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_RECREATION_PRODUCT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Home Décor/Candles & Holders"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "3.96 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "4.46 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "5.8 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.9 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f8559e7.jpg",
+          "alt": "Amazonbasics 6V LED Lantern",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f8559e7.jpg",
+          "src": "/images/products/lighting/amazonbasics-amazonbasics-6v-led-lantern-b07t9g2m6m/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f8559e7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/2456d30d.jpg",
+          "alt": "Amazonbasics 6V LED Lantern",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/2456d30d.jpg",
+          "src": "/images/products/lighting/amazonbasics-amazonbasics-6v-led-lantern-b07t9g2m6m/gallery-1.webp",
+          "width": 1153,
+          "height": 1153,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/2456d30d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07T9G2M6M"
+    }
+  ]
+}

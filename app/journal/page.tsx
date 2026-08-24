@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { CartDrawer } from "@/components/cart-drawer";
 
 export default function JournalPage() {
@@ -17,7 +18,7 @@ export default function JournalPage() {
           </p>
           <p className="muted">
             This static article page is ready for a CMS feed later. For now it
-            establishes the editorial rhythm behind the WILDPATH brand.
+            establishes the editorial rhythm behind the ORSC MAKEYON brand.
           </p>
         </div>
         <div className="journal-image">
@@ -30,6 +31,7 @@ export default function JournalPage() {
           />
         </div>
       </article>
+      <SiteFooter />
       <CartDrawer />
     </main>
   );

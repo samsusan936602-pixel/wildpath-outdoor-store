@@ -4,22 +4,42 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode
 } from "react";
-import { findProduct, getProductPrice } from "@/lib/catalog";
-import type { CartLine } from "@/lib/types";
+import {
+  CART_STORAGE_KEY,
+  addCartLine,
+  decreaseCartLine,
+  getCartLineId,
+  getCartSubtotal,
+  getCartTotalQuantity,
+  increaseCartLine,
+  parseStoredCart,
+  removeCartLine,
+  serializeCart,
+  setCartLineQuantity
+} from "@/lib/cart";
+import type { CartLine, CartMerchandise } from "@/lib/commerce/types";
 
 type CartContextValue = {
   lines: CartLine[];
   isOpen: boolean;
   totalQuantity: number;
   subtotal: number;
-  openCart: () => void;
+  announcement: string;
+  returnFocusTarget: () => HTMLElement | null;
+  openCart: (trigger?: HTMLElement | null) => void;
   closeCart: () => void;
-  addItem: (productId: string) => void;
-  removeItem: (productId: string) => void;
+  addItem: (item: CartMerchandise, trigger?: HTMLElement | null) => void;
+  increaseLine: (lineId: string) => void;
+  decreaseLine: (lineId: string) => void;
+  setLineQuantity: (lineId: string, quantity: number) => void;
+  removeLine: (lineId: string) => void;
+  clearCart: () => void;
 };
 
 const CartContext = createContext<CartContextValue | null>(null);
@@ -27,51 +47,127 @@ const CartContext = createContext<CartContextValue | null>(null);
 export function CartProvider({ children }: { children: ReactNode }) {
   const [lines, setLines] = useState<CartLine[]>([]);
   const [isOpen, setIsOpen] = useState(false);
+  const [hydrated, setHydrated] = useState(false);
+  const [announcement, setAnnouncement] = useState("");
+  const returnFocusRef = useRef<HTMLElement | null>(null);
 
-  const addItem = useCallback((productId: string) => {
-    setLines((current) => {
-      const existing = current.find((line) => line.productId === productId);
-      if (existing) {
-        return current.map((line) =>
-          line.productId === productId
-            ? { ...line, quantity: line.quantity + 1 }
-            : line
-        );
+  useEffect(() => {
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      try {
+        setLines(parseStoredCart(window.localStorage.getItem(CART_STORAGE_KEY)));
+      } catch {
+        setLines([]);
+      } finally {
+        setHydrated(true);
       }
-      return [...current, { productId, quantity: 1 }];
     });
+
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!hydrated) return;
+
+    try {
+      window.localStorage.setItem(CART_STORAGE_KEY, serializeCart(lines));
+    } catch {
+      // The in-memory cart remains available when browser storage is blocked.
+    }
+  }, [hydrated, lines]);
+
+  useEffect(() => {
+    const handleStorage = (event: StorageEvent) => {
+      if (event.key === CART_STORAGE_KEY) {
+        setLines(parseStoredCart(event.newValue));
+      }
+    };
+
+    window.addEventListener("storage", handleStorage);
+    return () => window.removeEventListener("storage", handleStorage);
+  }, []);
+
+  const openCart = useCallback((trigger?: HTMLElement | null) => {
+    if (trigger) returnFocusRef.current = trigger;
     setIsOpen(true);
   }, []);
 
-  const removeItem = useCallback((productId: string) => {
-    setLines((current) =>
-      current
-        .map((line) =>
-          line.productId === productId
-            ? { ...line, quantity: line.quantity - 1 }
-            : line
-        )
-        .filter((line) => line.quantity > 0)
-    );
+  const closeCart = useCallback(() => {
+    setIsOpen(false);
+    const target = returnFocusRef.current;
+    window.requestAnimationFrame(() => {
+      if (target?.isConnected) target.focus();
+    });
   }, []);
 
-  const value = useMemo(() => {
-    const subtotal = lines.reduce((sum, line) => {
-      const product = findProduct(line.productId);
-      return sum + (product ? getProductPrice(product) * line.quantity : 0);
-    }, 0);
+  const addItem = useCallback(
+    (item: CartMerchandise, trigger?: HTMLElement | null) => {
+      setLines((current) => addCartLine(current, item));
+      setAnnouncement(`${item.productName} added to kit.`);
+      openCart(trigger);
+    },
+    [openCart]
+  );
 
-    return {
+  const increaseLine = useCallback((lineId: string) => {
+    setLines((current) => increaseCartLine(current, lineId));
+    setAnnouncement("Kit quantity increased.");
+  }, []);
+
+  const decreaseLine = useCallback((lineId: string) => {
+    setLines((current) => decreaseCartLine(current, lineId));
+    setAnnouncement("Kit quantity decreased.");
+  }, []);
+
+  const setLineQuantity = useCallback((lineId: string, quantity: number) => {
+    setLines((current) => setCartLineQuantity(current, lineId, quantity));
+    setAnnouncement(quantity === 0 ? "Kit item removed." : "Kit quantity updated.");
+  }, []);
+
+  const removeLine = useCallback((lineId: string) => {
+    setLines((current) => removeCartLine(current, lineId));
+    setAnnouncement("Kit item removed.");
+  }, []);
+
+  const clearCart = useCallback(() => {
+    setLines([]);
+    setAnnouncement("Kit cleared.");
+  }, []);
+
+  const value = useMemo<CartContextValue>(
+    () => ({
       lines,
       isOpen,
-      subtotal,
-      totalQuantity: lines.reduce((sum, line) => sum + line.quantity, 0),
-      openCart: () => setIsOpen(true),
-      closeCart: () => setIsOpen(false),
+      subtotal: getCartSubtotal(lines),
+      totalQuantity: getCartTotalQuantity(lines),
+      announcement,
+      returnFocusTarget: () => returnFocusRef.current,
+      openCart,
+      closeCart,
       addItem,
-      removeItem
-    };
-  }, [addItem, isOpen, lines, removeItem]);
+      increaseLine,
+      decreaseLine,
+      setLineQuantity,
+      removeLine,
+      clearCart
+    }),
+    [
+      addItem,
+      announcement,
+      closeCart,
+      decreaseLine,
+      increaseLine,
+      isOpen,
+      lines,
+      openCart,
+      removeLine,
+      clearCart,
+      setLineQuantity
+    ]
+  );
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }

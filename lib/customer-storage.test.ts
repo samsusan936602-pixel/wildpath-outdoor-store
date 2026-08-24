@@ -2,9 +2,12 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   CUSTOMER_DATA_KEY,
+  CUSTOMER_PASSWORDS_KEY,
   emptyCustomerData,
   parseCustomerData,
+  parseCustomerPasswords,
   serializeCustomerData,
+  serializeCustomerPasswords,
   type CustomerData
 } from "./customer-storage.ts";
 
@@ -85,6 +88,23 @@ test("returns fresh empty customer data for missing or malformed payloads", () =
     assert.deepEqual(parsed, emptyCustomerData());
     assert.notEqual(parsed.accounts, emptyCustomerData().accounts);
   }
+});
+
+test("stores replacement password records independently from customer snapshots", () => {
+  const passwords = {
+    version: 1 as const,
+    records: {
+      "account-1": { passwordHash: "replacement-hash", passwordSalt: "replacement-salt" }
+    }
+  };
+
+  assert.equal(CUSTOMER_PASSWORDS_KEY, "orsenva-customer-passwords-v1");
+  assert.deepEqual(parseCustomerPasswords(serializeCustomerPasswords(passwords)), passwords);
+  assert.deepEqual(parseCustomerPasswords("not json"), { version: 1, records: {} });
+  assert.deepEqual(
+    parseCustomerPasswords(JSON.stringify({ version: 1, records: { "account-1": { passwordHash: 42 } } })),
+    { version: 1, records: {} }
+  );
 });
 
 test("rejects malformed nested customer records instead of returning partial data", () => {

@@ -1,0 +1,3882 @@
+{
+  "sourceId": "open-icecat",
+  "category": "Lighting",
+  "categorySlug": "lighting",
+  "importedAt": "2026-07-10T09:29:35.965Z",
+  "records": [
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/120862695.xml",
+      "fetchedAt": "2026-07-10T09:27:37.895Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-120862695",
+        "handle": "coreparts-coreparts-mbxfl-ba082-flashlight-120862695",
+        "name": "CoreParts MBXFL-BA082 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 97.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for ADARO Flashlight 3.7V 5200mAh 19.24Wh Adalit L-3000,Adalit L-3000 Power,IL-300",
+        "description": "Discover the trusted quality of CoreParts. Engineered to deliver unmatched performance and ensures that your device remains powered and ready for all your demands. Produced with rigorous quality control, each component meets high standards for reliability and longevity. Backed by a 12 Month(s) warranty, CoreParts products offer you confidence in every use, knowing you're investing in sustainability and cost efficiency. Our easy-to-install parts help you avoid costly replacements, empowering you to extend the life of your devices, reduce e-waste, and support a greener future. Choose CoreParts for high-quality, value-driven solutions that stand up to daily use and deliver ongoing reliability.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/120862695.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-120862695-mbxfl-ba082",
+          "sku": "MBXFL-BA082",
+          "title": "Default (MBXFL-BA082)",
+          "optionValues": {},
+          "price": 97.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "68.2 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "22 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "40 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "95 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "68.2 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "22 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "40 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "120 g"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/322c22c5c4b155bec38ccf9b07b41e893a5e9e8e.jpg",
+          "alt": "CoreParts MBXFL-BA082 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/322c22c5c4b155bec38ccf9b07b41e893a5e9e8e.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba082-flashlight-120862695/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/322c22c5c4b155bec38ccf9b07b41e893a5e9e8e.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581272.xml",
+      "fetchedAt": "2026-07-10T09:27:41.679Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-89581272",
+        "handle": "philips-by-signify-philips-sfl7002t-10-flashlight-black-push-flashlight-led-89581272",
+        "name": "Philips SFL7002T/10 flashlight Black Push flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 60.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "LED, IPX4, 6 x AA",
+        "description": "The Everyday torch answers your need for light in and around the house.",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581272.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-89581272-sfl7002t-10",
+          "sku": "SFL7002T/10",
+          "title": "Default (SFL7002T/10)",
+          "optionValues": {},
+          "price": 60.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Push flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IPX4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "6"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AA"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Alkaline"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "120 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "53 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "380 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "466 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Height (cm) outer carton",
+          "value": "26.8 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Length (cm) outer carton",
+          "value": "40.4 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Width (cm) outer carton",
+          "value": "27.2 cm"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581272_1919213873.jpg",
+          "alt": "Philips SFL7002T/10 flashlight Black Push flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581272_1919213873.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl7002t-10-flashlight-black-push-flashlight-led-89581272/main.webp",
+          "width": 960,
+          "height": 1440,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581272_1919213873.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581272_9967900205.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581272_9967900205.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl7002t-10-flashlight-black-push-flashlight-led-89581272/gallery-1.webp",
+          "width": 700,
+          "height": 1750,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581272_9967900205.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581267.xml",
+      "fetchedAt": "2026-07-10T09:27:46.676Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-89581267",
+        "handle": "philips-by-signify-philips-sfl7001t-10-flashlight-black-push-flashlight-led-89581267",
+        "name": "Philips SFL7001T/10 flashlight Black Push flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 57.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "LED, IPX4, 4 x AAA",
+        "description": "The Everyday torch answers your need for light in and around the house.",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581267.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-89581267-sfl7001t-10",
+          "sku": "SFL7001T/10",
+          "title": "Default (SFL7001T/10)",
+          "optionValues": {},
+          "price": 57.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Push flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IPX4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "4"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "LR03"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "90 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "52 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "210 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "188 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Height (cm) outer carton",
+          "value": "18.2 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Length (cm) outer carton",
+          "value": "45.2 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Width (cm) outer carton",
+          "value": "31.4 cm"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581267_7652616324.jpg",
+          "alt": "Philips SFL7001T/10 flashlight Black Push flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581267_7652616324.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl7001t-10-flashlight-black-push-flashlight-led-89581267/main.webp",
+          "width": 960,
+          "height": 1448,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581267_7652616324.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581267_9134437061.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581267_9134437061.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl7001t-10-flashlight-black-push-flashlight-led-89581267/gallery-1.webp",
+          "width": 960,
+          "height": 1493,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581267_9134437061.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581263.xml",
+      "fetchedAt": "2026-07-10T09:27:49.789Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-89581263",
+        "handle": "philips-by-signify-philips-sfl4003t-10-flashlight-black-push-flashlight-led-89581263",
+        "name": "Philips SFL4003T/10 flashlight Black Push flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 56.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "LED, IPX4, 6 AA",
+        "description": "The Everyday torch answers your need for light in and around the house.",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89581263.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-89581263-sfl4003t-10",
+          "sku": "SFL4003T/10",
+          "title": "Default (SFL4003T/10)",
+          "optionValues": {},
+          "price": 56.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Push flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IPX4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "6"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AA"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Alkaline"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "120 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "50 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "380 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "406 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Height (cm) outer carton",
+          "value": "33.2 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Length (cm) outer carton",
+          "value": "40.4 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Width (cm) outer carton",
+          "value": "40.1 cm"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581263_6688725375.jpg",
+          "alt": "Philips SFL4003T/10 flashlight Black Push flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581263_6688725375.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl4003t-10-flashlight-black-push-flashlight-led-89581263/main.jpg",
+          "width": 960,
+          "height": 1440,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581263_6688725375.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/89581263_3635832802.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89581263_3635832802.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-sfl4003t-10-flashlight-black-push-flashlight-led-89581263/gallery-1.webp",
+          "width": 700,
+          "height": 1726,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89581263_3635832802.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/25557958.xml",
+      "fetchedAt": "2026-07-10T09:27:53.087Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-25557958",
+        "handle": "philips-by-signify-philips-flashlights-sfl4010-10-flashlight-black-hand-flashlight-led-25557958",
+        "name": "Philips Flashlights SFL4010/10 flashlight Black Hand flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 61.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "0.5W LED, 50lm, 60m, 3 x LR03, 10000h",
+        "description": "<b>Explore the outside</b><br><b>With this Metal LED torch</b><br>The Metal LED torch is featured with high performance LED that gives the maxium brightness and power. The compact and ergonomical features of this Metal LED make it a practical torch for a variety of activities.<br><br><b>Top Performance</b><br>- 0.5W High Power LED for brighter light<br>- Unbreakable LED with up to 100.000 hours lifetime<br>- 50 lumens light output<br>- 60 meters beam distance<br>- 10 hours run time<br>- Shock resistant housing<br>- Water resistant body<br><br><b>Ease of Use</b><br>- Ergonomical body for a comfortable grip<br>- Nylon strap for easy carry<br>- By-packed 3xAAA Power Alkaline for one-stop shopping",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/25557958.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-25557958-sfl4010-10",
+          "sku": "SFL4010/10",
+          "title": "Default (SFL4010/10)",
+          "optionValues": {},
+          "price": 61.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Metal"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Bulb power",
+          "value": "0.5 W"
+        },
+        {
+          "group": "Lighting",
+          "name": "Service life of lamp",
+          "value": "100000 h"
+        },
+        {
+          "group": "Lighting",
+          "name": "Luminous flux",
+          "value": "50 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "60 m"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "3"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "LR03"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Alkaline"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "28.2 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "28.2 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "106.7 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "73 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "100 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "293 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "224 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "131 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Hand strap",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/39054554401714e340c0e76a3f91f2e2.jpg",
+          "alt": "Philips Flashlights SFL4010/10 flashlight Black Hand flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/39054554401714e340c0e76a3f91f2e2.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-flashlights-sfl4010-10-flashlight-black-hand-flashlight-led-25557958/main.webp",
+          "width": 700,
+          "height": 2223,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/39054554401714e340c0e76a3f91f2e2.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/20818791.xml",
+      "fetchedAt": "2026-07-10T09:27:55.555Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-20818791",
+        "handle": "philips-by-signify-philips-flashlights-sfl5250-10-flashlight-black-hand-flashlight-led-20818791",
+        "name": "Philips Flashlights SFL5250/10 flashlight Black Hand flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 93.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "0.5W LED, 40lm, 120m, 2xD",
+        "description": "The Rubber LED torch is designed to last through outdoor and sports activites. The<br>rugged and water resistant body makes the torch ideal for camping, jogging or hill walking<br>in all wheather conditions.<br><br><b>Top Performance</b><br>- 0.5W High Performance LED for brighter light<br>- Unbreakable LED with up to 100.000 hours lifetime<br>- 40 lumens light output<br>- 120 meters beam distance<br>- 200 hours run time<br>- Shock resistant housing<br>- Water resistant body<br><br><b>Ease of Use</b><br>- Nylon strap for easy carry",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/20818791.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-20818791-sfl5250-10",
+          "sku": "SFL5250/10",
+          "title": "Default (SFL5250/10)",
+          "optionValues": {},
+          "price": 93.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Rubber"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Bulb power",
+          "value": "0.5 W"
+        },
+        {
+          "group": "Lighting",
+          "name": "Service life of lamp",
+          "value": "100000 h"
+        },
+        {
+          "group": "Lighting",
+          "name": "Luminous flux",
+          "value": "40 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "120 m"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "2"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "D"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "200 h"
+        },
+        {
+          "group": "Technical details",
+          "name": "Quantity",
+          "value": "1"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Alkaline"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "63.5 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "48 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "201 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "195 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "145.5 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "68 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "275 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "252 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package type",
+          "value": "Hanger tag"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "No"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Hand strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Gross weight of outer carton",
+          "value": "2 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Height (cm) outer carton",
+          "value": "15.8 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Length (cm) outer carton",
+          "value": "40.8 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Net weight of outer carton",
+          "value": "1.17 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Packaging net weight",
+          "value": "0.195 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Packaging tare weight",
+          "value": "0.057 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity outer carton",
+          "value": "6 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Tare weight outer carton",
+          "value": "0.83 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Width (cm) outer carton",
+          "value": "24.2 cm"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/img_20818791_high_1482460448_7513_3862.jpg",
+          "alt": "Philips Flashlights SFL5250/10 flashlight Black Hand flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/img_20818791_high_1482460448_7513_3862.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-flashlights-sfl5250-10-flashlight-black-hand-flashlight-led-20818791/main.webp",
+          "width": 700,
+          "height": 1584,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/img_20818791_high_1482460448_7513_3862.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/20818788.xml",
+      "fetchedAt": "2026-07-10T09:27:57.985Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-20818788",
+        "handle": "philips-by-signify-philips-flashlights-sfl5200-10-flashlight-black-hand-flashlight-led-20818788",
+        "name": "Philips Flashlights SFL5200/10 flashlight Black Hand flashlight LED",
+        "brand": "Philips by Signify",
+        "vendor": "Philips by Signify",
+        "category": "Lighting",
+        "price": 90.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "0.3W LED, 25lm, 60m, 2xAA",
+        "description": "The Rubber LED torch is designed to last through outdoor and sports activites. The<br>rugged and water resistant body makes the torch ideal for camping, jogging or hill walking<br>in all weather conditions.<br><br><b>Top Performance</b><br>- 0.3W High Performance LED for brighter light<br>- Unbreakable LED with up to 100.000 hours lifetime<br>- 25 lumens light output<br>- 60 meters beam distance<br>- 46 hours run time<br>- Shock resistant housing<br>- Water resistant body<br><br><b>Ease of Use</b><br>- Nylon strap for easy carry",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/20818788.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-20818788-sfl5200-10",
+          "sku": "SFL5200/10",
+          "title": "Default (SFL5200/10)",
+          "optionValues": {},
+          "price": 90.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Rubber"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Bulb power",
+          "value": "0.3 W"
+        },
+        {
+          "group": "Lighting",
+          "name": "Service life of lamp",
+          "value": "100000 h"
+        },
+        {
+          "group": "Lighting",
+          "name": "Luminous flux",
+          "value": "25 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "60 m"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "2"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AA"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "46 h"
+        },
+        {
+          "group": "Technical details",
+          "name": "Quantity",
+          "value": "1"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Alkaline"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "455 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "30 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "154 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "89 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "10.6 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "4.55 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "20.5 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package type",
+          "value": "Hanger tag"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "No"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Hand strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Gross weight of outer carton",
+          "value": "1 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Height (cm) outer carton",
+          "value": "12 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Length (cm) outer carton",
+          "value": "31.2 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Net weight of outer carton",
+          "value": "0.534 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Packaging net weight",
+          "value": "0.089 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Packaging tare weight",
+          "value": "0.028 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity outer carton",
+          "value": "6 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Tare weight outer carton",
+          "value": "0.466 kg"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Width (cm) outer carton",
+          "value": "16.7 cm"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/img_20818788_high_1482460444_9378_3787.jpg",
+          "alt": "Philips Flashlights SFL5200/10 flashlight Black Hand flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/img_20818788_high_1482460444_9378_3787.jpg",
+          "src": "/images/products/lighting/philips-by-signify-philips-flashlights-sfl5200-10-flashlight-black-hand-flashlight-led-20818788/main.webp",
+          "width": 700,
+          "height": 1562,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/img_20818788_high_1482460444_9378_3787.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/137555032.xml",
+      "fetchedAt": "2026-07-10T09:28:00.907Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-137555032",
+        "handle": "sandberg-sandberg-headlamp-500-duo-137555032",
+        "name": "Sandberg Headlamp 500 Duo",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 91.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Headlamp 500 Duo",
+        "description": "Sandberg Headlamp 500 Duo is your flexible companion in the dark. The swivel head on the lamp allows you to use it both as a headlamp and as a handheld flashlight – perfect when you need both hands free and a handheld light source. With a rechargeable battery and a bright 500 Lumen LED light, you always have reliable lighting at your fingertips. The lamp has 5 light settings and the option for red light, while the lightweight headband provides a comfortable fit during extended use. The water-resistant IP44 construction makes it perfect for outdoor work, camping, or running in light rain. Charge it via USB and be ready for any adventure.",
+        "specs": [
+          "2in1 headlamp and hand torch",
+          "Powerful and lightweight",
+          "Rechargeable",
+          "Rain resistant"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/137555032.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-137555032-421-35",
+          "sku": "421-35",
+          "title": "Default (421-35)",
+          "optionValues": {},
+          "price": 91.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Headband flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Magnet",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Adjustable headband",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Pivoting head",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Detachable strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (min)",
+          "value": "25 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "500 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "100 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "5"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Strobe mode, Turbo"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "Red, White"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "13 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (boost mode)",
+          "value": "1 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery recharge time",
+          "value": "1 h"
+        },
+        {
+          "group": "Power",
+          "name": "Input voltage",
+          "value": "5 V"
+        },
+        {
+          "group": "Technical details",
+          "name": "Compliance certificates",
+          "value": "CE, Federal Communications Commission (FCC), UKCA"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium-Ion (Li-Ion)"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "800 mAh"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "87.4 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "22.5 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "23 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "105 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "108 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "52 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "150 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "210 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/29306042568f289b02c03b8ce32498b41c7c7962.jpg",
+          "alt": "Sandberg Headlamp 500 Duo",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/29306042568f289b02c03b8ce32498b41c7c7962.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-headlamp-500-duo-137555032/main.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/29306042568f289b02c03b8ce32498b41c7c7962.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/1a538e1032745ac6275356cbb445bae17c2bd25f.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/1a538e1032745ac6275356cbb445bae17c2bd25f.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-headlamp-500-duo-137555032/gallery-1.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/1a538e1032745ac6275356cbb445bae17c2bd25f.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334356.xml",
+      "fetchedAt": "2026-07-10T09:28:03.108Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-122334356",
+        "handle": "sandberg-sandberg-survivor-7in1-torch-powerbank-5000-122334356",
+        "name": "Sandberg Survivor 7in1 Torch Powerbank 5000",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 47.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Survivor 7in1 Torch Powerbank 5000",
+        "description": "The Sandberg Survivor 7in1 Torch Powerbank 5000 is perfect for camping or a good hike in nature. It offers a wide range of useful features in one device: Powerful LED torch with multiple brightness levels and zoom lens, side lantern with multiple functions and red light option. The built-in rechargeable battery works both as a battery for the light, but can also be used as a powerbank to charge a smartphone via the built-in USB connector. Robustly built in an IPx4 certified aluminium design, so you can safely carry it with you in harsh conditions. Additionally, the torch can be used as an emergency hammer via the crown at the top.",
+        "specs": [
+          "Powerful lantern and flashlight",
+          "Adjustable light intensity",
+          "Zoom lens",
+          "Powerbank for your smartphone"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334356.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-122334356-421-08",
+          "sku": "421-08",
+          "title": "Default (421-08)",
+          "optionValues": {},
+          "price": 47.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "2 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of power levels",
+          "value": "2"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (min)",
+          "value": "200 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "500 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "500 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Strobe mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "LED type",
+          "value": "XHP50"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "Built-in battery"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "6 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery recharge time",
+          "value": "3 h"
+        },
+        {
+          "group": "Power",
+          "name": "Input voltage",
+          "value": "5 V"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium-Ion (Li-Ion)"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "5000 mAh"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "40 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "40 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "180 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "286 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "190 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "60 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "70 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "360 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/a21080c1219eca65af6f2df1c558f8bff1d9fead.jpg",
+          "alt": "Sandberg Survivor 7in1 Torch Powerbank 5000",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/a21080c1219eca65af6f2df1c558f8bff1d9fead.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-7in1-torch-powerbank-5000-122334356/main.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/a21080c1219eca65af6f2df1c558f8bff1d9fead.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/5ac48dcc9991506c885a2c05332ec7a1ebd46876.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/5ac48dcc9991506c885a2c05332ec7a1ebd46876.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-7in1-torch-powerbank-5000-122334356/gallery-1.webp",
+          "width": 1600,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/5ac48dcc9991506c885a2c05332ec7a1ebd46876.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334355.xml",
+      "fetchedAt": "2026-07-10T09:28:05.829Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-122334355",
+        "handle": "sandberg-sandberg-survivor-torch-for-aaa-battery-122334355",
+        "name": "Sandberg Survivor Torch for AAA battery",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 47.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Survivor Torch for AAA battery",
+        "description": "Compact and ultra powerful, this torch fits easily in your backpack, survival pack or car. The powerful beam of light easily illuminates the way far ahead of you. With adjustable zoom and multiple light settings, it is versatile enough to replace several types of torches. Built with a robust, water-resistant aluminium body and with rubber reinforced ends. Withstands rain, snow and falling onto hard surfaces. A reliable tool in any home, emergency kit or on your next outdoor adventure.",
+        "specs": [
+          "Water resistant",
+          "Shock proof",
+          "Small but powerful"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334355.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-122334355-421-07",
+          "sku": "421-07",
+          "title": "Default (421-07)",
+          "optionValues": {},
+          "price": 47.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of power levels",
+          "value": "2"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp power",
+          "value": "3 W"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (min)",
+          "value": "150 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "300 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "3"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Strobe mode"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "3"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "38 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "38 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "135 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "185 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "150 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "70 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "70 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "245 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "No"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/baf4150521924ac8105a6dcd89375e095381941a.jpg",
+          "alt": "Sandberg Survivor Torch for AAA battery",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/baf4150521924ac8105a6dcd89375e095381941a.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-torch-for-aaa-battery-122334355/main.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/baf4150521924ac8105a6dcd89375e095381941a.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/daf7de287438ff3dcc0f98b684ddff41bebf0b16.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/daf7de287438ff3dcc0f98b684ddff41bebf0b16.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-torch-for-aaa-battery-122334355/gallery-1.webp",
+          "width": 1600,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/daf7de287438ff3dcc0f98b684ddff41bebf0b16.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334357.xml",
+      "fetchedAt": "2026-07-10T09:28:08.540Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-122334357",
+        "handle": "sandberg-sandberg-survivor-7in1-torch-powerbank-10000-122334357",
+        "name": "Sandberg Survivor 7in1 Torch Powerbank 10000",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 48.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Survivor 7in1 Torch Powerbank 10000",
+        "description": "The Sandberg Survivor 7in1 Torch Powerbank 10000 is perfect for camping or a good hike in nature. You will get a wide range of useful features in one device: Powerful LED torch with multiple brightness levels and zoom lens, side lantern with multiple functions and red light option. The built-in rechargeable battery works as a battery for the light, and can also be used as a powerbank to charge a smartphone via the built-in USB connector. Robustly built in an IPx4 certified aluminium design, so you can safely carry it with you in harsh conditions. Additionally, the hardened top of the torch can be used as an emergency hammer.",
+        "specs": [
+          "Powerbank for your smartphone",
+          "Adjustable light intensity",
+          "Zoom lens",
+          "Powerful lantern and flashlight"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/122334357.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-122334357-421-09",
+          "sku": "421-09",
+          "title": "Default (421-09)",
+          "optionValues": {},
+          "price": 48.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "2 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of power levels",
+          "value": "2"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (min)",
+          "value": "500 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "1000 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "500 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Strobe mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "LED type",
+          "value": "XHP70"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "Built-in battery"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "8 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery recharge time",
+          "value": "4 h"
+        },
+        {
+          "group": "Power",
+          "name": "Input voltage",
+          "value": "5 V"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium-Ion (Li-Ion)"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "10000 mAh"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "60 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "60 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "260 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "558 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "30 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "80 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "80 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "750 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/aea6b2d13c57bb782d4ee7dcb62ad2c7209ee80c.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/aea6b2d13c57bb782d4ee7dcb62ad2c7209ee80c.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-7in1-torch-powerbank-10000-122334357/main.webp",
+          "width": 1600,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/aea6b2d13c57bb782d4ee7dcb62ad2c7209ee80c.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/107518195.xml",
+      "fetchedAt": "2026-07-10T09:28:12.896Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-107518195",
+        "handle": "sandberg-sandberg-survivor-torch-powerbank-5000-107518195",
+        "name": "Sandberg Survivor Torch Powerbank 5000",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 56.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Survivor Torch Powerbank 5000",
+        "description": "Sandberg Survivor Torch Powerbank 5000 is the perfect gear for adventure, expeditions and camping – and could save your life in an emergency. The strong, built-in battery ensures a long-lasting strong light and the possibility of hazard flashers for many hours. On the side of the torch there is a USB port allowing you to charge your smart phone. Highly robust design that will make it last in rough conditions. You can adjust the light cone as necessary. Additionally, the torch can be used as an emergency hammer.",
+        "specs": [
+          "Extreme durability",
+          "Adjustable light intensity",
+          "Solidly constructed in metal"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/107518195.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-107518195-420-89",
+          "sku": "420-89",
+          "title": "Default (420-89)",
+          "optionValues": {},
+          "price": 56.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "On/off switch",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IPX4"
+        },
+        {
+          "group": "Features",
+          "name": "Operating temperature (T-T)",
+          "value": "-30 - 40 °C"
+        },
+        {
+          "group": "Features",
+          "name": "Power bank function",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Certification",
+          "value": "FCC, RoHS, UKCA, CE"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of power levels",
+          "value": "3"
+        },
+        {
+          "group": "Lighting",
+          "name": "Luminous flux",
+          "value": "1200 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "500 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Medium, SOS mode, Strobe mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "LED type",
+          "value": "XHP160LED"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "8 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery recharge time",
+          "value": "2.5 h"
+        },
+        {
+          "group": "Power",
+          "name": "Input voltage",
+          "value": "5, 9 V"
+        },
+        {
+          "group": "Technical details",
+          "name": "Compliance certificates",
+          "value": "CE, Federal Communications Commission (FCC), UKCA"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium-Ion (Li-Ion)"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "5000 mAh"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "18.5 Wh"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "50 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "50 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "178 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "341 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "198 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "58 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "70 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "506 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package type",
+          "value": "Box"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB Type-A to USB Type-C"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Packaging content",
+          "value": "Hand strap"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/6c27f81857e16803586f33a3623baea2.jpg",
+          "alt": "Sandberg Survivor Torch Powerbank 5000",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/6c27f81857e16803586f33a3623baea2.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-torch-powerbank-5000-107518195/main.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/6c27f81857e16803586f33a3623baea2.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/c87bc4c2d0c3b7c093a469dee98f2687.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/c87bc4c2d0c3b7c093a469dee98f2687.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-survivor-torch-powerbank-5000-107518195/gallery-1.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/c87bc4c2d0c3b7c093a469dee98f2687.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/120862868.xml",
+      "fetchedAt": "2026-07-10T09:28:15.054Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-120862868",
+        "handle": "coreparts-coreparts-mbxfl-ba080-flashlight-120862868",
+        "name": "CoreParts MBXFL-BA080 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 75.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for Trail Tech Bicycles Flashlights 12.0V 3800mAh 45.60Wh 040-BATT3.7",
+        "description": "CoreParts offer a one-stop shop for all rechargeable batteries for all kinds of devices from different brands. Our wide assortment consists of more than 14K part no. All our batteries are designed and produced by High end certified manufacturers.<br>All our batteries are linked with the right models, so it is easy to find the right batteries for your device through our product guide.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/120862868.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-120862868-mbxfl-ba080",
+          "sku": "MBXFL-BA080",
+          "title": "Default (MBXFL-BA080)",
+          "optionValues": {},
+          "price": 75.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/62912c481bdfbd0b145e5559055ebad4fa2b0a24.jpg",
+          "alt": "CoreParts MBXFL-BA080 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/62912c481bdfbd0b145e5559055ebad4fa2b0a24.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba080-flashlight-120862868/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/62912c481bdfbd0b145e5559055ebad4fa2b0a24.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/119917724.xml",
+      "fetchedAt": "2026-07-10T09:28:17.466Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-119917724",
+        "handle": "coreparts-coreparts-mbxfl-ba079-flashlight-119917724",
+        "name": "CoreParts MBXFL-BA079 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 63.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for Streamlight Flashlight 2.96Wh 3.7V 800mAh for MicroStream",
+        "description": "CoreParts offer a one-stop shop for all rechargeable batteries for all kinds of devices from different brands. Our wide assortment consists of more than 14K part no. All our batteries are designed and produced by High end certified manufacturers.<br>All our batteries are linked with the right models, so it is easy to find the right batteries for your device through our product guide.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/119917724.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-119917724-mbxfl-ba079",
+          "sku": "MBXFL-BA079",
+          "title": "Default (MBXFL-BA079)",
+          "optionValues": {},
+          "price": 63.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/daea2db92275d1f99125878194d3228ae0d32f1b.jpg",
+          "alt": "CoreParts MBXFL-BA079 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/daea2db92275d1f99125878194d3228ae0d32f1b.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba079-flashlight-119917724/main.webp",
+          "width": 1400,
+          "height": 1400,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/daea2db92275d1f99125878194d3228ae0d32f1b.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/119917723.xml",
+      "fetchedAt": "2026-07-10T09:28:20.754Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-119917723",
+        "handle": "coreparts-coreparts-mbxfl-ba078-flashlight-119917723",
+        "name": "CoreParts MBXFL-BA078 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 63.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for SCANGRIP Flashlight 5.92Wh 3.7V 1600mAh for Spotlight,Scangrip,03.5404",
+        "description": "CoreParts offer a one-stop shop for all rechargeable batteries for all kinds of devices from different brands. Our wide assortment consists of more than 14K part no. All our batteries are designed and produced by High end certified manufacturers.<br>All our batteries are linked with the right models, so it is easy to find the right batteries for your device through our product guide.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/119917723.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-119917723-mbxfl-ba078",
+          "sku": "MBXFL-BA078",
+          "title": "Default (MBXFL-BA078)",
+          "optionValues": {},
+          "price": 63.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/fe2bbf5f86010fbcdc13915b47be84b2e80b4187.jpg",
+          "alt": "CoreParts MBXFL-BA078 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/fe2bbf5f86010fbcdc13915b47be84b2e80b4187.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba078-flashlight-119917723/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/fe2bbf5f86010fbcdc13915b47be84b2e80b4187.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760559.xml",
+      "fetchedAt": "2026-07-10T09:28:24.462Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-130760559",
+        "handle": "hama-hama-hl350-black-blue-yellow-headband-flashlight-led-130760559",
+        "name": "Hama HL350 Black, Blue, Yellow Headband flashlight LED",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "Lighting",
+        "price": 35.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "\"HL350\" LED Head Torch, Batteries, COB, Head T., Warn. Light, Whistle, 7 Modes",
+        "description": "Clear view to the front and safe from the rear: with the head torch, not only can you see everything in the right light, but you can also be seen if necessary - whether indoors at work, outdoors when jogging, hiking or climbing, hunting, in your leisure time or when camping<br><br><b>High-brightness COB LED</b><br>Luminous range plus: the COB LED illuminates evenly and expansively - so you always have the perfect view of everything<br><br><b>Waterproof to IP44</b><br>Whether it be rain or a cloud of insects: the head torch is ideal for outdoor use thanks to its splash protection (IP44)<br><br><b>7 light modes</b><br>Adjustable in 7 modes: the head torch provides the right lighting mode for every situation - a white LED and COB LED with very bright light, bright light, dimmed light and flashing, as well as red and green light<br><br><b>Safety first</b><br>You can’t miss me: the red light on the head torch ensures greater visibility and draws attention in an emergency with its flashes, whether while running on a country road or while hiking alone in the forest<br><br><b>Head torch with green light</b><br>Green all the way: a green light causes less of a colour shift for you, does not attract insects and at the same time scares fewer animals - so it’s ideal as a head torch while hunting or on a nature watch<br><br><b>Loud in an emergency</b><br>Confused, lost, injured: in an emergency, use the SOS whistle integrated into the head torch to attract attention - so you can be found quicker even in difficult terrain<br><br><b>Adjustable angle of tilt</b><br>Efficient and flexible: whether as a work light, running torch or head torch for reading, you can adjust the direction of the lighting vertically and have your light precisely where you need it at all times",
+        "specs": [
+          "Clear view to the front and safe from the rear: with the head torch, not only can you see everything in the right light, but you can also be seen if necessary - whether indoors at work, outdoors when jogging, hiking or climbing, hunting, in your leisure time or when camping",
+          "LED technology for bright, even illumination",
+          "Power-saving and long-lasting",
+          "Shockproof",
+          "Plastic housing",
+          "Lightweight head torch that is comfortable to wear",
+          "Elasticated and length-adjustable headband holds the head torch securely and comfortably in place",
+          "Additional red warning light, can be flexibly attached to the headband of the LED head torch"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760559.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-130760559-00228616",
+          "sku": "00228616",
+          "title": "Default (00228616)",
+          "optionValues": {},
+          "price": 35.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Headband flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black, Blue, Yellow"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Plastic"
+        },
+        {
+          "group": "Design",
+          "name": "Control type",
+          "value": "Buttons"
+        },
+        {
+          "group": "Design",
+          "name": "Adjustable headband",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Splash proof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "3 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "350 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "60 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "7"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "Green, Red, White"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "4"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "CR2032/AAA"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "61 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "33 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "46 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "95 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "230 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "75 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "45 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "120 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Number of batteries included",
+          "value": "4 pc(s)"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/676e0e47b9701c3e2cb58e31376251b2f2a0654c.jpg",
+          "alt": "PackageContents",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/676e0e47b9701c3e2cb58e31376251b2f2a0654c.jpg",
+          "src": "/images/products/lighting/hama-hama-hl350-black-blue-yellow-headband-flashlight-led-130760559/main.webp",
+          "width": 953,
+          "height": 736,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/676e0e47b9701c3e2cb58e31376251b2f2a0654c.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/81a4be2a5855b912a4082fb07a83d2fee7a061ed.jpg",
+          "alt": "LifestyleImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/81a4be2a5855b912a4082fb07a83d2fee7a061ed.jpg",
+          "src": "/images/products/lighting/hama-hama-hl350-black-blue-yellow-headband-flashlight-led-130760559/gallery-1.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/81a4be2a5855b912a4082fb07a83d2fee7a061ed.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760605.xml",
+      "fetchedAt": "2026-07-10T09:28:32.889Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-130760605",
+        "handle": "hama-hama-flx1200-c-grey-hand-flashlight-led-130760605",
+        "name": "Hama FLX1200-C Grey Hand flashlight LED",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "Lighting",
+        "price": 139.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "“FLX1200-C” LED Torch, Rechargeable, Shockproof, Alu, 4 Modes + SOS, Zoom",
+        "description": "Hiking, festivals, adventure holidays - with this bright LED torch, everything is in the spotlight for up to 300 metres - the path to the toilet, the stumbling block on the trail or the pasture fence. An impact-resistant outdoor torch for bold adventures!<br><br><b>4 light modes</b><br>Adjustable in 4 modes: the right light mode for every situation - a white LED with bright light, medium light, dimmed light and flashing light<br><br><b>SOS button</b><br>Travel safely with the LED torch: SOS button emits a signalling light with white LED<br><br><b>Zoom function</b><br>Focussable torch: adjustable light cone for perfect illumination of near and far areas, ideal for going into detail, but also for the big picture<br><br><b>Bright diffuser</b><br>Light range plus: additional clip-on diffuser for wide light distribution and uniform area illumination<br><br><b>Rechargeable</b><br>Rechargeable LED torch: to ensure that the rechargeable torch is always available, simply charge it with the USB-C cable on your laptop or with a suitable charger at a power socket<br><br><b>Removable hook</b><br>Light on, hand free: Simply use the detachable hook to hang the outdoor torch wherever you need the light<br><br><b>Large range</b><br>For adventurers: With a light range of 300 metres, the LED torch provides reliable long-range illumination - so you can always see the path and obstacles in good time, even in confusing terrain<br><br><b>Shockproof</b><br>It can take a lot: the robust, high-quality aluminium housing can withstand a drop height of up to 1.5 metres<br><br><b>Battery level indicator</b><br>Charge or not - see what the light says: simply press the Power button and tell from its colour how long the battery will still last - Green 100 - 50%, Orange 49 - 21%, Red 20 - 1%",
+        "specs": [
+          "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch",
+          "LED technology for bright, even illumination",
+          "Power-saving and long-lasting",
+          "IP44: even in snow, rain and slush, the LED torch shines reliably",
+          "The outdoor torch can be held securely and non-slip in the hand thanks to the ribbed handle, and the zoom function is also easy to adjust thanks to the ribbing"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760605.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-130760605-00228607",
+          "sku": "00228607",
+          "title": "Default (00228607)",
+          "optionValues": {},
+          "price": 139.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Grey"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Hook",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Anti-slip",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Splash proof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof up to",
+          "value": "1.5 m"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "1 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "1200 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "300 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "Flashing mode, Medium, SOS mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "White"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "1"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "21700"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "210 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "288 g"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Head diameter",
+          "value": "3.5 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "235 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "75 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "45 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "400 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Number of batteries included",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/28809b68204779ba025cefa295f959c7734e24d1.jpg",
+          "alt": "Hama FLX1200-C Grey Hand flashlight LED",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/28809b68204779ba025cefa295f959c7734e24d1.jpg",
+          "src": "/images/products/lighting/hama-hama-flx1200-c-grey-hand-flashlight-led-130760605/main.webp",
+          "width": 814,
+          "height": 980,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/28809b68204779ba025cefa295f959c7734e24d1.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/94b82a88cb442c59e3a97b8f81d21e2efef84583.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/94b82a88cb442c59e3a97b8f81d21e2efef84583.jpg",
+          "src": "/images/products/lighting/hama-hama-flx1200-c-grey-hand-flashlight-led-130760605/gallery-1.webp",
+          "width": 854,
+          "height": 1067,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/94b82a88cb442c59e3a97b8f81d21e2efef84583.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760603.xml",
+      "fetchedAt": "2026-07-10T09:28:36.173Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-130760603",
+        "handle": "hama-hama-flx1000-grey-hand-flashlight-led-130760603",
+        "name": "Hama FLX1000 Grey Hand flashlight LED",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "Lighting",
+        "price": 139.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "“FLX1000” LED Torch, Batteries, Shockproof, Aluminium, 4 Modes + SOS, Zoom",
+        "description": "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch<br><br><b>4 light modes</b><br>Adjustable in 4 modes: the right light mode for every situation - a white LED with bright light, medium light, dimmed light and flashing light<br><br><b>SOS button</b><br>Travel safely with the LED torch: SOS button emits a signalling light with white LED<br><br><b>Zoom function</b><br>Focussable torch: adjustable light cone for perfect illumination of near and far areas, ideal for going into detail, but also for the big picture<br><br><b>Bright diffuser</b><br>Light range plus: additional clip-on diffuser for wide light distribution and uniform area illumination<br><br><b>Removable hook</b><br>Light on, hand free: Simply use the detachable hook to hang the outdoor torch wherever you need the light<br><br><b>Large range</b><br>For adventurers: With a light range of 260 metres, the LED torch provides reliable long-range illumination - so you can always see the path and obstacles in good time, even in confusing terrain<br><br><b>Shockproof</b><br>It can take a lot: the robust, high-quality aluminium housing can withstand a drop height of up to 1.5 metres",
+        "specs": [
+          "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch",
+          "LED technology for bright, even illumination",
+          "Power-saving and long-lasting",
+          "IP44: even in snow, rain and slush, the LED torch shines reliably",
+          "The outdoor torch can be held securely and non-slip in the hand thanks to the ribbed handle, and the zoom function is also easy to adjust thanks to the ribbing"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760603.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-130760603-00228606",
+          "sku": "00228606",
+          "title": "Default (00228606)",
+          "optionValues": {},
+          "price": 139.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Grey"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Hook",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Anti-slip",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Splash proof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof up to",
+          "value": "1.5 m"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "1 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "1000 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "270 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "Flashing mode, Medium, SOS mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "White"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "6"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "210 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "329 g"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Head diameter",
+          "value": "3.5 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "235 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "75 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "45 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "410 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Number of batteries included",
+          "value": "6 pc(s)"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/8963baca55658d3da14454a027bfafa594c85d16.jpg",
+          "alt": "Other",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/8963baca55658d3da14454a027bfafa594c85d16.jpg",
+          "src": "/images/products/lighting/hama-hama-flx1000-grey-hand-flashlight-led-130760603/main.webp",
+          "width": 854,
+          "height": 1067,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/8963baca55658d3da14454a027bfafa594c85d16.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/7c2f777e32d14821d37f239e68b3040a64078139.jpg",
+          "alt": "LifestyleImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/7c2f777e32d14821d37f239e68b3040a64078139.jpg",
+          "src": "/images/products/lighting/hama-hama-flx1000-grey-hand-flashlight-led-130760603/gallery-1.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/7c2f777e32d14821d37f239e68b3040a64078139.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760599.xml",
+      "fetchedAt": "2026-07-10T09:28:40.216Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-130760599",
+        "handle": "hama-hama-flx600-grey-hand-flashlight-led-130760599",
+        "name": "Hama FLX600 Grey Hand flashlight LED",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "Lighting",
+        "price": 51.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "“FLX600” LED Torch, Batteries, Shockproof, Aluminium, 4 Modes+SOS, Zoom",
+        "description": "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch<br><br><b>4 light modes</b><br>Adjustable in 4 modes: the right light mode for every situation - a white LED with bright light, medium light, dimmed light and flashing light<br><br><b>SOS button</b><br>Travel safely with the LED torch: SOS button emits a signalling light with white LED<br><br><b>Zoom function</b><br>Focussable torch: adjustable light cone for perfect illumination of near and far areas, ideal for going into detail, but also for the big picture<br><br><b>Removable hook</b><br>Light on, hand free: Simply use the detachable hook to hang the outdoor torch wherever you need the light<br><br><b>Large range</b><br>For adventurers: With a light range of 260 metres, the LED torch provides reliable long-range illumination - so you can always see the path and obstacles in good time, even in confusing terrain<br><br><b>Shockproof</b><br>It can take a lot: the robust, high-quality aluminium housing can withstand a drop height of up to 1.5 metres",
+        "specs": [
+          "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch",
+          "LED technology for bright, even illumination",
+          "Power-saving and long-lasting",
+          "IP44: even in snow, rain and slush, the LED torch shines reliably",
+          "The outdoor torch can be held securely and non-slip in the hand thanks to the ribbed handle, and the zoom function is also easy to adjust thanks to the ribbing"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760599.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-130760599-00228605",
+          "sku": "00228605",
+          "title": "Default (00228605)",
+          "optionValues": {},
+          "price": 51.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Grey"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Hook",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Anti-slip",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Splash proof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof up to",
+          "value": "1.5 m"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "1 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "600 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "250 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "Flashing mode, Medium, SOS mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "White"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "3"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "175 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "266 g"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Head diameter",
+          "value": "3.5 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "230 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "75 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "45 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "275 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Number of batteries included",
+          "value": "3 pc(s)"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/6b7eb1d958cda6c862abf3b341d0bdf0c059eb61.jpg",
+          "alt": "Other",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/6b7eb1d958cda6c862abf3b341d0bdf0c059eb61.jpg",
+          "src": "/images/products/lighting/hama-hama-flx600-grey-hand-flashlight-led-130760599/main.webp",
+          "width": 837,
+          "height": 1068,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/6b7eb1d958cda6c862abf3b341d0bdf0c059eb61.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760595.xml",
+      "fetchedAt": "2026-07-10T09:28:44.276Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-130760595",
+        "handle": "hama-hama-flx350-grey-hand-flashlight-led-130760595",
+        "name": "Hama FLX350 Grey Hand flashlight LED",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "Lighting",
+        "price": 50.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "“FLX350” LED Torch, Batteries, Shockproof, Aluminium, 4 Modes+SOS, Zoom",
+        "description": "Made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch<br><br><b>4 light modes</b><br>Adjustable in 4 modes: the right light mode for every situation - a white LED with bright light, medium light, dimmed light and flashing light<br><br><b>SOS button</b><br>Travel safely with the LED torch: SOS button emits a signalling light with white LED<br><br><b>Zoom function</b><br>Focussable torch: adjustable light cone for perfect illumination of near and far areas, ideal for going into detail, but also for the big picture<br><br><b>Removable hook</b><br>Light on, hand free: Simply use the detachable hook to hang the outdoor torch wherever you need the light<br><br><b>Shockproof</b><br>It can take a lot: the robust, high-quality aluminium housing can withstand a drop height of up to 1.5 metres",
+        "specs": [
+          "made for outdoors: Camping, hiking, leisure – adverse weather conditions, shocks and emergency situations; you are equipped for your outdoor trip with this high-quality and extremely robust LED torch",
+          "LED technology for bright, even illumination",
+          "Power-saving and long-lasting",
+          "IP44: even in snow, rain and slush, the LED torch shines reliably",
+          "The outdoor torch can be held securely and non-slip in the hand thanks to the ribbed handle, and the zoom function is also easy to adjust thanks to the ribbing"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/130760595.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-130760595-00228604",
+          "sku": "00228604",
+          "title": "Default (00228604)",
+          "optionValues": {},
+          "price": 50.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Hand flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Grey"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Hook",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Anti-slip",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Splash proof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Shockproof up to",
+          "value": "1.5 m"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP44"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamps quantity",
+          "value": "1 lamp(s)"
+        },
+        {
+          "group": "Lighting",
+          "name": "Luminous flux",
+          "value": "350 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "350 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Manual focus",
+          "value": "Yes"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "230 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "4"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "Flashing mode, Medium, SOS mode"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "White"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "3"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "155 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "233 g"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Head diameter",
+          "value": "3.5 cm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "226 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "77 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "48 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "300 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Batteries included",
+          "value": "Yes"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Number of batteries included",
+          "value": "3 pc(s)"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/d57ba35324e9798da8ca87d8d4e1b0ed3333b30c.jpg",
+          "alt": "Other",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/d57ba35324e9798da8ca87d8d4e1b0ed3333b30c.jpg",
+          "src": "/images/products/lighting/hama-hama-flx350-grey-hand-flashlight-led-130760595/main.webp",
+          "width": 828,
+          "height": 1069,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/d57ba35324e9798da8ca87d8d4e1b0ed3333b30c.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/137555031.xml",
+      "fetchedAt": "2026-07-10T09:29:22.273Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-137555031",
+        "handle": "sandberg-sandberg-headlamp-1000-pro-137555031",
+        "name": "Sandberg Headlamp 1000 Pro",
+        "brand": "Sandberg",
+        "vendor": "Sandberg",
+        "category": "Lighting",
+        "price": 91.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sandberg Headlamp 1000 Pro",
+        "description": "Sandberg Headlamp 1000 Pro delivers maximum brightness and durability for demanding users. The powerful 1000 lumens LED provides light comparable to car headlights, ensuring clear visibility even in dark and challenging conditions. With 6 adjustable light modes, it’s perfect for both outdoor adventures and professional use.<br>The additional overhead strap offers a secure fit even during movement, while the IP66 rating makes the headlamp completely dustproof and waterproof. The rechargeable battery keeps it ready for action, while the magnetic base lets you attach it easily to metal surfaces. Charge via USB, and stay prepared, whatever the weather or terrain.",
+        "specs": [
+          "As strong as car head beams",
+          "Rechargeable",
+          "Magnetic mount",
+          "IP66 Waterproof"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/137555031.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-137555031-421-36",
+          "sku": "421-36",
+          "title": "Default (421-36)",
+          "optionValues": {},
+          "price": 91.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Flashlight type",
+          "value": "Headband flashlight"
+        },
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black"
+        },
+        {
+          "group": "Design",
+          "name": "Housing material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Design",
+          "name": "Magnet",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Adjustable headband",
+          "value": "Yes"
+        },
+        {
+          "group": "Design",
+          "name": "Detachable strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "International Protection (IP) code",
+          "value": "IP66"
+        },
+        {
+          "group": "Lighting",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (min)",
+          "value": "25 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light output (max)",
+          "value": "1000 lm"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light beam distance (max)",
+          "value": "100 m"
+        },
+        {
+          "group": "Lighting",
+          "name": "Number of light modes",
+          "value": "5"
+        },
+        {
+          "group": "Lighting",
+          "name": "Flashlight modes",
+          "value": "High, Low, Strobe mode, Turbo"
+        },
+        {
+          "group": "Lighting",
+          "name": "Light colour",
+          "value": "Red, White"
+        },
+        {
+          "group": "Power",
+          "name": "Charging source",
+          "value": "USB"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (max)",
+          "value": "6 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery life (boost mode)",
+          "value": "1 h"
+        },
+        {
+          "group": "Power",
+          "name": "Battery recharge time",
+          "value": "2 h"
+        },
+        {
+          "group": "Power",
+          "name": "Input voltage",
+          "value": "5 V"
+        },
+        {
+          "group": "Technical details",
+          "name": "Compliance certificates",
+          "value": "CE, Federal Communications Commission (FCC), UKCA"
+        },
+        {
+          "group": "Battery",
+          "name": "Rechargeable battery",
+          "value": "Yes"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery technology",
+          "value": "Lithium-Ion (Li-Ion)"
+        },
+        {
+          "group": "Battery",
+          "name": "Battery capacity",
+          "value": "2000 mAh"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "112.2 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "20 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "25 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "150 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "100 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "46 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "200 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "255 g"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Cables included",
+          "value": "USB"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Manual",
+          "value": "Yes"
+        },
+        {
+          "group": "Other features",
+          "name": "Warranty period",
+          "value": "5 year(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/89dcadd02f2a9b876978e854dde52768905ff813.jpg",
+          "alt": "Sandberg Headlamp 1000 Pro",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89dcadd02f2a9b876978e854dde52768905ff813.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-headlamp-1000-pro-137555031/main.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89dcadd02f2a9b876978e854dde52768905ff813.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/d3c0c08bc55f6daba0a79edd7125e12486fa6f54.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/d3c0c08bc55f6daba0a79edd7125e12486fa6f54.jpg",
+          "src": "/images/products/lighting/sandberg-sandberg-headlamp-1000-pro-137555031/gallery-1.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/d3c0c08bc55f6daba0a79edd7125e12486fa6f54.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/94575168.xml",
+      "fetchedAt": "2026-07-10T09:29:29.940Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-94575168",
+        "handle": "coreparts-coreparts-mbxfl-ba040-flashlight-94575168",
+        "name": "CoreParts MBXFL-BA040 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 45.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for Flashlight 2.22Wh Li-Polymer 3.7V 600mAh for Streamlight ClipMate USB",
+        "description": "In CoreParts you will find a wide range of alternative batteries that match the performance of your original Laptop battery with different sizes, and mAh capacities, all manufactured by High-end, certified and trusted suppliers.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/94575168.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-94575168-mbxfl-ba040",
+          "sku": "MBXFL-BA040",
+          "title": "Default (MBXFL-BA040)",
+          "optionValues": {},
+          "price": 45.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "20.1 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "6.7 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "46 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "10 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "86 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "29 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "76 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "40 g"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/04103438f611ce27ec59323275a9bee4.jpg",
+          "alt": "CoreParts MBXFL-BA040 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/04103438f611ce27ec59323275a9bee4.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba040-flashlight-94575168/main.webp",
+          "width": 1400,
+          "height": 1400,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/04103438f611ce27ec59323275a9bee4.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/94575167.xml",
+      "fetchedAt": "2026-07-10T09:29:34.458Z",
+      "category": "Lighting",
+      "rawProduct": {
+        "id": "icecat-94575167",
+        "handle": "coreparts-coreparts-mbxfl-ba039-flashlight-94575167",
+        "name": "CoreParts MBXFL-BA039 flashlight",
+        "brand": "CoreParts",
+        "vendor": "CoreParts",
+        "category": "Lighting",
+        "price": 45.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Battery for Flashlight 50.32Wh Li-ion 3.7V 13600mAh for Streamlight Vulcan 180",
+        "description": "In CoreParts you will find a wide range of alternative batteries that match the performance of your original Laptop battery with different sizes, and mAh capacities, all manufactured by High-end, certified and trusted suppliers.",
+        "specs": [
+          "High Quality",
+          "Tested and certified",
+          "Matching Performance",
+          "Reliable with 12 month Warranty"
+        ],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/94575167.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-94575167-mbxfl-ba039",
+          "sku": "MBXFL-BA039",
+          "title": "Default (MBXFL-BA039)",
+          "optionValues": {},
+          "price": 45.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "49.3 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "38.4 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Height",
+          "value": "75 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "200 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "104 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "82 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "113 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "270 g"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/f60c0d32017067e9555d41455cdcb7d2.jpg",
+          "alt": "CoreParts MBXFL-BA039 flashlight",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/f60c0d32017067e9555d41455cdcb7d2.jpg",
+          "src": "/images/products/lighting/coreparts-coreparts-mbxfl-ba039-flashlight-94575167/main.webp",
+          "width": 1400,
+          "height": 1400,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/f60c0d32017067e9555d41455cdcb7d2.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -12,6 +12,7 @@ import {
 } from "react";
 import {
   createPasswordRecord,
+  hasRegisteredEmail,
   normalizeEmail,
   validateNewPassword,
   validateRegistration,
@@ -24,9 +25,12 @@ import { getProductMainImage, getProductPrice, products } from "@/lib/catalog";
 import { getEnglishShopperTitle } from "@/lib/customer-copy";
 import {
   CUSTOMER_DATA_KEY,
+  CUSTOMER_PASSWORDS_KEY,
   emptyCustomerData,
   parseCustomerData,
+  parseCustomerPasswords,
   serializeCustomerData,
+  serializeCustomerPasswords,
   type CustomerData
 } from "@/lib/customer-storage";
 import { createPresetOrders, type OrderProduct, type StoredOrder } from "@/lib/orders";
@@ -50,6 +54,7 @@ export type CustomerContextValue = {
   requests: StoredSupportRequest[];
   register(fields: RegistrationFields): Promise<ActionResult>;
   signIn(email: string, password: string): Promise<ActionResult>;
+  checkRecoveryEmail(email: string): ActionResult;
   recoverPassword(email: string, password: string, confirmation: string): Promise<ActionResult>;
   updateProfile(name: string): ActionResult;
   signOut(): void;
@@ -60,6 +65,13 @@ const CustomerContext = createContext<CustomerContextValue | null>(null);
 
 const firstError = (errors: Record<string, string | undefined>) =>
   Object.values(errors).find(Boolean) ?? "Please check the highlighted details.";
+
+const accountWithCurrentPassword = (account: StoredAccount): StoredAccount => {
+  const passwords = parseCustomerPasswords(
+    window.localStorage.getItem(CUSTOMER_PASSWORDS_KEY)
+  );
+  return { ...account, ...passwords.records[account.id] };
+};
 
 const presetProducts = (): OrderProduct[] => products.slice(0, 5).map((product) => ({
   id: product.id,
@@ -174,30 +186,66 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     const account = dataRef.current.accounts.find(
       (candidate) => normalizeEmail(candidate.email) === normalizeEmail(email)
     );
-    if (!account || !(await verifyPassword(password, account))) {
+    let passwordAccount = account;
+    try {
+      if (account) passwordAccount = accountWithCurrentPassword(account);
+    } catch {
+      // The account's original password record remains available in memory.
+    }
+    if (!passwordAccount || !(await verifyPassword(password, passwordAccount))) {
       return { ok: false, message: "We couldn't sign you in with those details." };
     }
 
     const verifiedRecord = {
-      passwordHash: account.passwordHash,
-      passwordSalt: account.passwordSalt
+      passwordHash: passwordAccount.passwordHash,
+      passwordSalt: passwordAccount.passwordSalt
     };
-    const current = dataRef.current;
-    const latestAccount = current.accounts.find((candidate) => candidate.id === account.id);
-    if (!latestAccount ||
-      latestAccount.passwordHash !== verifiedRecord.passwordHash ||
-      latestAccount.passwordSalt !== verifiedRecord.passwordSalt) {
-      return { ok: false, message: "We couldn't sign you in with those details." };
+    const finishSignIn = (): ActionResult => {
+      let current = dataRef.current;
+      try {
+        current = parseCustomerData(window.localStorage.getItem(CUSTOMER_DATA_KEY));
+      } catch {
+        // Fall back to the current in-memory customer snapshot.
+      }
+      let latestAccount = current.accounts.find(
+        (candidate) => candidate.id === passwordAccount.id
+      );
+      try {
+        if (latestAccount) latestAccount = accountWithCurrentPassword(latestAccount);
+      } catch {
+        // Fall back to the current account record when browser storage is blocked.
+      }
+      if (!latestAccount ||
+        latestAccount.passwordHash !== verifiedRecord.passwordHash ||
+        latestAccount.passwordSalt !== verifiedRecord.passwordSalt) {
+        return { ok: false, message: "We couldn't sign you in with those details." };
+      }
+
+      const next = {
+        ...current,
+        session: { accountId: passwordAccount.id, createdAt: new Date().toISOString() }
+      };
+      return commit(next)
+        ? { ok: true }
+        : { ok: false, message: "We couldn't sign you in with those details." };
+    };
+
+    if (typeof navigator !== "undefined" && navigator.locks) {
+      return navigator.locks.request(CUSTOMER_PASSWORDS_KEY, finishSignIn);
+    }
+    return { ok: false, message: "We couldn't sign you in with those details." };
+  }, [commit]);
+
+  const checkRecoveryEmail = useCallback((email: string): ActionResult => {
+    const normalizedEmail = normalizeEmail(email);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
+      return { ok: false, message: "Enter a valid email address." };
     }
 
-    const next = {
-      ...current,
-      session: { accountId: account.id, createdAt: new Date().toISOString() }
-    };
-    return commit(next)
+    return hasRegisteredEmail(dataRef.current.accounts, normalizedEmail)
       ? { ok: true }
-      : { ok: false, message: "We couldn't sign you in with those details." };
-  }, [commit]);
+      : { ok: false, message: "No account matches that email address." };
+  }, []);
 
   const recoverPassword = useCallback(async (
     email: string,
@@ -216,21 +264,65 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     );
     if (!account) return { ok: false, message: "No account matches that email address." };
 
-    const record = await createPasswordRecord(password);
-    const current = dataRef.current;
-    if (!current.accounts.some((candidate) => candidate.id === account.id)) {
-      return { ok: false, message: "No account matches that email address." };
+    let verifiedAccount = account;
+    try {
+      verifiedAccount = accountWithCurrentPassword(account);
+    } catch {
+      // The original in-memory password record remains the comparison baseline.
     }
-    const next = {
-      ...current,
-      accounts: current.accounts.map((candidate) =>
-        candidate.id === account.id ? { ...candidate, ...record } : candidate
-      )
+
+    const record = await createPasswordRecord(password);
+    const finishRecovery = (): ActionResult => {
+      let current = dataRef.current;
+      try {
+        current = parseCustomerData(window.localStorage.getItem(CUSTOMER_DATA_KEY));
+      } catch {
+        // Keep the in-memory account available when browser storage is blocked.
+      }
+
+      const currentAccountBase = current.accounts.find((candidate) => candidate.id === account.id);
+      if (!currentAccountBase) {
+        return { ok: false, message: "No account matches that email address." };
+      }
+      const passwords = parseCustomerPasswords(
+        window.localStorage.getItem(CUSTOMER_PASSWORDS_KEY)
+      );
+      const currentAccount = {
+        ...currentAccountBase,
+        ...passwords.records[account.id]
+      };
+      if (
+        currentAccount.passwordHash !== verifiedAccount.passwordHash ||
+        currentAccount.passwordSalt !== verifiedAccount.passwordSalt
+      ) {
+        return { ok: false, message: "We couldn't update your password. Please try again." };
+      }
+      const nextPasswords = {
+        ...passwords,
+        records: { ...passwords.records, [account.id]: record }
+      };
+      try {
+        window.localStorage.setItem(
+          CUSTOMER_PASSWORDS_KEY,
+          serializeCustomerPasswords(nextPasswords)
+        );
+        replaceData({
+          ...current,
+          accounts: current.accounts.map((candidate) =>
+            candidate.id === account.id ? { ...candidate, ...record } : candidate
+          )
+        });
+        return { ok: true };
+      } catch {
+        return { ok: false, message: "We couldn't update your password. Please try again." };
+      }
     };
-    return commit(next)
-      ? { ok: true }
-      : { ok: false, message: "We couldn't update your password. Please try again." };
-  }, [commit]);
+
+    if (typeof navigator !== "undefined" && navigator.locks) {
+      return navigator.locks.request(CUSTOMER_PASSWORDS_KEY, finishRecovery);
+    }
+    return { ok: false, message: "We couldn't update your password. Please try again." };
+  }, [replaceData]);
 
   const updateProfile = useCallback((name: string): ActionResult => {
     const accountId = dataRef.current.session?.accountId;
@@ -321,11 +413,12 @@ export function CustomerProvider({ children }: { children: ReactNode }): React.J
     requests,
     register,
     signIn,
+    checkRecoveryEmail,
     recoverPassword,
     updateProfile,
     signOut,
     submitSupportRequest
-  }), [account, orders, ready, recoverPassword, register, requests, signIn, signOut, submitSupportRequest, updateProfile]);
+  }), [account, checkRecoveryEmail, orders, ready, recoverPassword, register, requests, signIn, signOut, submitSupportRequest, updateProfile]);
 
   return <CustomerContext.Provider value={value}>{children}</CustomerContext.Provider>;
 }

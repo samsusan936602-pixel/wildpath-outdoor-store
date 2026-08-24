@@ -1,8 +1,12 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { curateAboRecord } from "./abo-curation.mjs";
+import { curateIcecatRecord } from "./icecat-curation.mjs";
 
 const root = process.cwd();
 const auditPath = path.join(root, "data", "sources", "source-audit.json");
+const aboCurationPath = path.join(root, "data", "products", "abo-curation.json");
+const icecatCurationPath = path.join(root, "data", "products", "icecat-curation.json");
 const rawRoot = path.join(root, "data", "raw");
 const outputPath = path.join(root, "data", "products", "catalog.json");
 
@@ -127,7 +131,13 @@ const normalizeImages = (record, rawFile, productId, productName) => {
   });
 };
 
-const buildDefaultVariant = (productId, fallbackPrice, imageSrc, rawFile) => {
+const buildDefaultVariant = (
+  productId,
+  fallbackPrice,
+  fallbackPriceSource,
+  imageSrc,
+  rawFile,
+) => {
   if (fallbackPrice === null || fallbackPrice <= 0) {
     throw new Error(
       `Cannot normalize ${rawFile}: product "${productId}" is missing a positive price required for default variant fallback.`,
@@ -141,17 +151,33 @@ const buildDefaultVariant = (productId, fallbackPrice, imageSrc, rawFile) => {
     title: `Default (${fallbackPrice.toFixed(2)} USD)`,
     optionValues: {},
     price: fallbackPrice,
+    priceSource: fallbackPriceSource,
     compareAtPrice: null,
     available: null,
     imageSrc,
   };
 };
 
-const normalizeVariants = (record, rawFile, productId, fallbackPrice, imageSrc) => {
+const normalizeVariants = (
+  record,
+  rawFile,
+  productId,
+  fallbackPrice,
+  fallbackPriceSource,
+  imageSrc,
+) => {
   const rawVariants = Array.isArray(record.rawVariants) ? record.rawVariants : [];
 
   if (rawVariants.length === 0) {
-    return [buildDefaultVariant(productId, fallbackPrice, imageSrc, rawFile)];
+    return [
+      buildDefaultVariant(
+        productId,
+        fallbackPrice,
+        fallbackPriceSource,
+        imageSrc,
+        rawFile,
+      ),
+    ];
   }
 
   return rawVariants.map((variant, index) => {
@@ -163,6 +189,7 @@ const normalizeVariants = (record, rawFile, productId, fallbackPrice, imageSrc) 
 
     const sku = firstString(variant.sku);
     const price = firstFiniteNumber(variant.price, fallbackPrice);
+    const priceSource = firstString(variant.priceSource, fallbackPriceSource);
     if (price === null || price <= 0) {
       throw new Error(
         `Cannot normalize ${rawFile}: product "${productId}" variant ${index} is missing a positive price.`,
@@ -195,6 +222,7 @@ const normalizeVariants = (record, rawFile, productId, fallbackPrice, imageSrc) 
       title,
       optionValues,
       price,
+      priceSource,
       compareAtPrice,
       available: typeof variant.available === "boolean" ? variant.available : null,
       imageSrc: imageSource || null,
@@ -222,6 +250,7 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     rawProduct.summary,
   );
   const price = firstFiniteNumber(rawProduct.price, rawProduct.currentPrice);
+  const priceSource = firstString(rawProduct.priceSource);
   const compareAtPrice = firstFiniteNumber(
     rawProduct.compareAtPrice,
     rawProduct.originalPrice,
@@ -235,6 +264,11 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     Array.isArray(rawProduct.colors) ? rawProduct.colors : [],
   );
   const sourceUrl = firstString(record.sourceUrl, rawProduct.sourceUrl);
+  const provenanceUrl = firstString(
+    record.provenanceUrl,
+    rawProduct.provenanceUrl,
+    sourceUrl,
+  );
   const scrapedAt = firstString(record.fetchedAt);
 
   const missingFields = [
@@ -244,6 +278,7 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     ["rawProduct.brand/vendor", brand || vendor],
     ["rawProduct.category", category],
     ["rawProduct.price", price],
+    ["rawProduct.priceSource", priceSource],
     ["sourceUrl", sourceUrl],
     ["fetchedAt", scrapedAt],
   ].filter(([, value]) => value === "" || value === null);
@@ -255,7 +290,14 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
 
   const images = normalizeImages(record, rawFile, productId, name);
   const imageSrc = images[0]?.src ?? "";
-  const variants = normalizeVariants(record, rawFile, productId, price, imageSrc);
+  const variants = normalizeVariants(
+    record,
+    rawFile,
+    productId,
+    price,
+    priceSource,
+    imageSrc,
+  );
 
   return {
     id: productId,
@@ -266,6 +308,7 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     category,
     currency: "USD",
     price,
+    priceSource,
     compareAtPrice,
     rating,
     reviews,
@@ -282,11 +325,14 @@ const normalizeRecord = (rawFile, record, fallbackCategory) => {
     images,
     variants,
     sourceUrl,
+    provenanceUrl,
     scrapedAt,
   };
 };
 
 const audit = await readJson(auditPath);
+const aboCuration = await readJson(aboCurationPath);
+const icecatCuration = await readJson(icecatCurationPath);
 const approvedSources = getApprovedSources(audit);
 
 if (approvedSources.length === 0) {
@@ -339,8 +385,19 @@ for (const rawFile of rawFiles.sort()) {
   }
 
   for (const record of records) {
+    let curatedRecord = record;
+    if (rawFile.includes(`${path.sep}amazon-berkeley-objects${path.sep}`)) {
+      curatedRecord = curateAboRecord(record, aboCuration);
+    } else if (rawFile.includes(`${path.sep}open-icecat${path.sep}`)) {
+      curatedRecord = curateIcecatRecord(record, icecatCuration);
+    }
+    if (!curatedRecord) continue;
     catalog.push(
-      normalizeRecord(path.relative(root, rawFile), record, payload.category ?? ""),
+      normalizeRecord(
+        path.relative(root, rawFile),
+        curatedRecord,
+        payload.category ?? "",
+      ),
     );
   }
 }

@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-07-10T08:45:00.000Z",
+  "products": {
+    "abo-b072z68jw3": {
+      "name": "Amazon Basics Outdoor Camping Cookware Set"
+    },
+    "abo-b07nvh9hdd": {
+      "name": "Eono 4-Person Picnic Backpack with Tableware and Blanket"
+    },
+    "abo-b07nynwxbd": {
+      "name": "Eono Essentials Insulated Picnic Basket with Blanket, Brown"
+    },
+    "abo-b074mywrfn": {
+      "name": "Amazon Basics Heavy-Duty Folding Campfire Grill, Large"
+    },
+    "abo-b07nymgst6": {
+      "name": "Eono 22 L Insulated Picnic Basket for Two"
+    },
+    "abo-b07vwj2c93": {
+      "name": "Amazon Basics 26 L Insulated Foldable Cooler Bag, Patchwork"
+    },
+    "abo-b07db667kt": {
+      "name": "Eono Hopper 25 L Portable Cooler, Green",
+      "qualityStatus": "exclude",
+      "qualityNote": "Main image shows ALLCAMP branding and does not match the Eono source metadata; no verified matching replacement is available."
+    },
+    "abo-b07nvjlm1x": {
+      "name": "Eono Picnic Backpack Cooler with Tableware and Blanket, Blue"
+    },
+    "abo-b07dblvyth": {
+      "name": "Eono Soft Insulated Travel Cooler Bag"
+    },
+    "abo-b0711hxrtl": {
+      "name": "Amazon Basics 32 qt Portable Cooler and Warmer"
+    },
+    "abo-b07xynvf6l": {
+      "name": "Umi Lightweight Down Throw Blanket, 127 x 178 cm, Navy",
+      "category": "New Arrivals"
+    },
+    "abo-b07hnjfgh4": {
+      "name": "Umi Portable Ultralight Camping Chair, Red"
+    },
+    "abo-b06y6lrwzq": {
+      "name": "Amazon Basics 75 L Internal Frame Hiking Backpack with Rainfly, Green"
+    },
+    "abo-b0865r5f7n": {
+      "name": "Eono Ultralight Waterproof Picnic Blanket, 135 x 150 cm, Green",
+      "category": "New Arrivals",
+      "qualityStatus": "exclude",
+      "qualityNote": "Main image is a marketing infographic rather than a clean product image, and no approved clean replacement is available."
+    },
+    "abo-b000vdi8uk": {
+      "name": "Denali LED Aluminum Flashlight Set, 2-AA and 3-D-Cell"
+    },
+    "abo-b07t9g2m6m": {
+      "name": "Amazon Basics 6 V LED Lantern"
+    },
+    "abo-b002kmioc2": {
+      "name": "Strathwood Large Steel Hammock Stand, Dark Green"
+    },
+    "abo-b079ld81kc": {
+      "name": "Amazon Basics Medium-Weather Camping Sleeping Bag, Blue"
+    },
+    "abo-b07gn2gg77": {
+      "name": "Umi Ultralight Inflatable Camping Pillow, Green"
+    },
+    "abo-b07hkhkk8b": {
+      "name": "Poecent Lightweight Hammock Straps, 2-Pack"
+    },
+    "abo-b07tpylkq6": {
+      "name": "Amazon Basics Casual Sports Backpack",
+      "qualityStatus": "replace",
+      "qualityNote": "Sports backpack is a weak fit for an outdoor specialty catalog."
+    },
+    "abo-b08f7bnksq": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The only source image is below the 50 KB localization floor and has no alternate image."
+    },
+    "abo-b0841yrwgs": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Pet harness is not an outdoor equipment product."
+    },
+    "abo-b08bxz98wx": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Microscope is not an outdoor equipment product."
+    },
+    "abo-b07b5194bm": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor chandelier is a category false positive."
+    },
+    "abo-b07qc9xxq8": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor pendant light is a category false positive."
+    },
+    "abo-b0719h3ktx": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor ceiling chandelier is a category false positive."
+    },
+    "abo-b07t4rlncs": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Pet pen is a category false positive."
+    },
+    "abo-b07tv743xg": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Decorative holiday light is not camping lighting."
+    },
+    "abo-b0753p5z9w": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor decorative pillow is a category false positive."
+    },
+    "abo-b07ctjjnqx": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor decorative pillow is a category false positive."
+    },
+    "abo-b07tpykd43": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Ball-sports backpack is not a general outdoor pack."
+    },
+    "abo-b07tpygs7c": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Ball-sports backpack is not a general outdoor pack."
+    },
+    "abo-b07t2c43jw": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Cable lock is not a pack or outdoor bag."
+    },
+    "abo-b07qpc8gr7": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Camera backpack is not a general outdoor pack."
+    },
+    "abo-b07h267651": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Diaper bag is not an outdoor pack."
+    },
+    "abo-b079ld81kc": {
+      "category": "New Arrivals"
+    },
+    "abo-b01aivt5m4": {
+      "category": "Packs & Bags"
+    },
+    "abo-b06y6lrwzq": {
+      "category": "Packs & Bags"
+    },
+    "abo-b07glk95hp": {
+      "category": "Packs & Bags"
+    },
+    "abo-b07hnjfgh4": {
+      "category": "New Arrivals"
+    },
+    "abo-b0711hxrtl": {
+      "category": "Coolers"
+    },
+    "abo-b076qfbfs5": {
+      "name": "Solimo Voyager 43 L Rucksack, Midnight Blue and Grey"
+    },
+    "abo-b07tpykd43": {
+      "name": "Amazon Basics 30 L Soccer and Basketball Backpack",
+      "qualityStatus": "replace",
+      "qualityNote": "Ball-sports backpack is a false positive for the outdoor packs category."
+    },
+    "abo-b07c2db8mm": {
+      "name": "Eono Essentials Ultralight Waterproof Hiking Backpack"
+    },
+    "abo-b07t8blnt3": {
+      "name": "Amazon Basics Outdoor Daypack"
+    },
+    "abo-b07ym1fj1m": {
+      "name": "Amazon Basics 8 x 8 ft One-Push Pop-Up Canopy, White"
+    },
+    "abo-b07h25tpq8": {
+      "name": "Umi Essentials 3 x 3 m Waterproof Folding Gazebo"
+    },
+    "abo-b07ym19q9k": {
+      "name": "Amazon Basics 8 x 8 ft One-Push Pop-Up Canopy, Red"
+    },
+    "abo-b076n5v6ln": {
+      "name": "Amazon Basics 10 x 10 ft Pop-Up Canopy, Grey"
+    },
+    "abo-b07ym1czms": {
+      "name": "Amazon Basics 9 x 9 ft Pop-Up Canopy, Red"
+    },
+    "abo-b0731g364h": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Cast iron kettlebell is exercise equipment, not camp kitchen gear."
+    },
+    "abo-b0731fzn5j": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Cast iron kettlebell is exercise equipment, not camp kitchen gear."
+    },
+    "abo-b07d9k242b": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The cooler listing did not produce a qualifying localized product image."
+    },
+    "abo-b07nvh9hdd": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The cooler listing did not produce a qualifying localized product image."
+    },
+    "abo-b07nynwxbd": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The cooler listing did not produce a qualifying localized product image."
+    },
+    "abo-b07db67kh5": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Medical insulin cooler bag is outside the outdoor recreation cooler assortment."
+    },
+    "abo-b07ttn59zw": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Car trunk organizer is not a standalone outdoor cooler."
+    },
+    "abo-b07bjzwjvn": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Everyday school and office lunch bag is outside the camping cooler assortment."
+    },
+    "abo-b07d9yx1qr": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Both localized images visibly show ALLCAMP branding while the source metadata identifies the product as Eono; no matching replacement is available."
+    },
+    "abo-b07fl1hyly": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The main image is effectively black and the only visible alternative shows a high-rise boot that conflicts with the low-rise product title."
+    },
+    "abo-b07hnwbt63": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The only localized trekking-pole image is a text-heavy feature infographic, not a clean catalog main image."
+    },
+    "abo-b08dny464n": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The localized main image is a text-heavy material diagram and no usable localized replacement file is available."
+    },
+    "abo-b085y33sxk": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The only localized travel-pillow image contains prominent promotional copy and no clean replacement is available."
+    },
+    "abo-b07g3jk26b": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Cat scratching furniture is not outdoor recreation equipment."
+    },
+    "abo-b07fqzd9hz": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor mattress protector is not outdoor recreation equipment."
+    },
+    "abo-b07t5mpj8l": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Six-pack of TSA luggage locks is a travel accessory, not an outdoor pack or bag."
+    },
+    "abo-b08dgb533f": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The only localized canopy image is an AmazonBasics logo placeholder rather than a product image."
+    },
+    "abo-b07dc554zz": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The localized image shows an inflatable balance cushion and pump, not the listed double sleeping bag."
+    },
+    "abo-b07sk9mfm7": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Indoor dining chairs are not outdoor tents, shelters, or camping furniture."
+    }
+  }
+}

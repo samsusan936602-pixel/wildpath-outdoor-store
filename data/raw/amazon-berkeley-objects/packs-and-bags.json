@@ -1,0 +1,3086 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Packs & Bags",
+  "categorySlug": "packs-and-bags",
+  "importedAt": "2026-07-10T13:33:46.740Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B07TPYLKQ6",
+      "fetchedAt": "2026-07-10T13:33:37.359Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07tpylkq6",
+        "handle": "amazonbasics-amazonbasics-casual-sports-backpack-b07tpylkq6",
+        "name": "Amazon Basics Casual Sports Backpack",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 98.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#6C79B8"
+        ],
+        "shortDescription": "Casual sports backpack with 30L capacity and a compact size for carrying essential items",
+        "description": "",
+        "specs": [
+          "Casual sports backpack with 30L capacity and a compact size for carrying essential items",
+          "Main compartment for clothing; zippered pocket in main compartment; front zippered accessory pocket with organizers; front bungee strap system for securing a jacket or pair of shoes",
+          "Made of durable polyester in a stylish blue color; air holes for ventilation",
+          "Padded shoulder straps and back panel provide added comfort; top handle makes it easy to lift; folds into a small size when not in use"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B07TPYLKQ6",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07TPYLKQ6"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07tpylkq6-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 98.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07TPYLKQ6"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Bags & Backpacks"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "20.47 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "5.71 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.6 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.86 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6d72579.jpg",
+          "alt": "AmazonBasics Casual Sports Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6d72579.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-casual-sports-backpack-b07tpylkq6/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6d72579.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec9c3420.jpg",
+          "alt": "AmazonBasics Casual Sports Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec9c3420.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-casual-sports-backpack-b07tpylkq6/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec9c3420.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07TPYLKQ6"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B076QFBFS5",
+      "fetchedAt": "2026-07-10T13:33:37.369Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b076qfbfs5",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-voyager-rucksack-43-litres-midnight-blue-and-grey-b076qfbfs5",
+        "name": "Solimo Voyager 43 L Rucksack, Midnight Blue and Grey",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Packs & Bags",
+        "price": 83.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8791BF"
+        ],
+        "shortDescription": "വലുപ്പം: 45 x 32 x 16 cm; ശേഷി: 43 L",
+        "description": "",
+        "specs": [
+          "വലുപ്പം: 45 x 32 x 16 cm; ശേഷി: 43 L",
+          "തേയ്മാന പ്രതിരോധശേഷിയുള്ള മെറ്റീരിയൽ വിവിധ കാലാവസ്ഥകളിൽ നിന്ന് റക്സാക്ക് പരിരക്ഷിക്കുന്നു",
+          "അവശ്യസാധനങ്ങൾ എളുപ്പത്തിൽ എടുക്കാനായി വെയ്സ്റ്റ് പൗച്ച്",
+          "കൂടുതൽ ഈടുനിൽക്കുന്നതിനായി പോളിസ്റ്റർ നിർമ്മിക്കുന്നു",
+          "ആവശ്യത്തിനനുസരിച്ച് കംപ്രസ് ചെയ്യാനുള്ള ബക്കിളുകൾ",
+          "ചുവടെയുള്ള സിപ്പർ എല്ലാം പായ്ക്ക് ചെയ്തുകഴിഞ്ഞാൽ വേഗത്തിൽ ആക്സസ് ചെയ്യാൻ അനുവദിക്കുന്നു",
+          "ട്രെക്കിംഗ്, യാത്ര എന്നിവയ്ക്ക് ഉപയോഗപ്രദമാണ്",
+          "Sized: 45*32*16cm ; Capacity: 43 Litres"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B076QFBFS5",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B076QFBFS5"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076qfbfs5-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 83.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076QFBFS5"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "PORTABLE_STOVE"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Camping & Hiking/Camp Kitchen/Backpacking Stoves"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6.2992 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "12.5984 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17.7165 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e7/e772ad8e.jpg",
+          "alt": "Amazon Brand - Solimo Voyager Rucksack (43 litres, Midnight Blue & Grey)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e7/e772ad8e.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-voyager-rucksack-43-litres-midnight-blue-and-grey-b076qfbfs5/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e7/e772ad8e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a3d99ac.jpg",
+          "alt": "Amazon Brand - Solimo Voyager Rucksack (43 litres, Midnight Blue & Grey)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a3d99ac.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-voyager-rucksack-43-litres-midnight-blue-and-grey-b076qfbfs5/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a3d99ac.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B076QFBFS5"
+    },
+    {
+      "sourceUrl": "https://www.amazon.sg/dp/B07TPYKD43",
+      "fetchedAt": "2026-07-10T13:33:37.703Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07tpykd43",
+        "handle": "amazonbasics-amazonbasics-soccer-and-basketball-backpack-30l-b07tpykd43",
+        "name": "Amazon Basics 30 L Soccer and Basketball Backpack",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 249.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Sports backpack combines simplicity and functionality for everyday use",
+        "description": "",
+        "specs": [
+          "Sports backpack combines simplicity and functionality for everyday use",
+          "Constructed with durable 600D polyester and 420D jacquard polyester",
+          "Front zipper pockets with dividers, 2 mesh side pockets, main compartment with additional divided pockets for small items, and a front compartment for ball or shoe storage",
+          "Sternum strap and luggage pass through",
+          "Padded back panel and shoulder straps for easy, comfortable carrying",
+          "2 year warranty on manufacturer defects"
+        ],
+        "sourceUrl": "https://www.amazon.sg/dp/B07TPYKD43",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07TPYKD43"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07tpykd43-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 249.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "SG"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07TPYKD43"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Sports/Football/Training & Playing Field Equipment"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "20.47 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.06 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.99 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.06 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/77e9f41b.jpg",
+          "alt": "AmazonBasics Soccer and Basketball Backpack, 30L",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/77e9f41b.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-soccer-and-basketball-backpack-30l-b07tpykd43/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/77e9f41b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25d1f24d.jpg",
+          "alt": "AmazonBasics Soccer and Basketball Backpack, 30L",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25d1f24d.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-soccer-and-basketball-backpack-30l-b07tpykd43/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25d1f24d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07TPYKD43"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07C2DB8MM",
+      "fetchedAt": "2026-07-10T13:33:37.716Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07c2db8mm",
+        "handle": "eono-eono-essentials-waterproof-ultra-light-hiking-backpack-with-inner-frame-and-breathable-mesh-back-b07c2db8mm",
+        "name": "Eono Essentials Ultralight Waterproof Hiking Backpack",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 246.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Das weiche, gepolsterte Rückenteil mit einem Überzug aus Netzgewebe sorgt für ausreichend Komfort, egal wo Sie unterwegs sind. Das atmungsaktive Material hilft nicht nur dabei, dass Sie weniger schwitzen, sondern garantiert auch eine bessere Luftzirkulation, sodass Ihr Rucksack trocken bleibt",
+        "description": "Die 30L Rucksack Wanderrucksack ist der Inbegriff der Kontrolle, dass die Boxen für Casual Wanderungen, seine mit qualitativ hochwertiger Verarbeitung und Haltbarkeit für alle Outdoor-Aktivitäten von einer Woche für die tägliche Pendeln. Ob Ihre Reise führt sie zu den Schluchten, die der Colorado oder die Streets of Kandahar, diesem sehr wandelbaren Wanderrucksack hat sie mit vielen Fächern, einfachen Zugriff auf alle Ihre Ausrüstung. Dieser Rucksack verfügt über ein großes Hauptfach macht es einfach, verstaubarer Ihr Jacke oder Hoodie und sind innen Organisatoren für die Karten, Elektronik, Schlüssel, Karten, Brieftasche, Ladegeräte und andere für die Reise. Einen zusätzlichen fast Tasche auf der Oberseite für Handy ist leicht zu erreichen für die beim Gehen.<br/> Dieser Tagesrucksack ist mit Premium-Features wie Wanderstock-Schleifen auf der Vorderseite schützt das Pole eine Kompressionsriemen zur Packvolumen und verbessert die Stabilität laden kann auch verwendet werden, um zusätzliche Ausrüstung. Die voll funktionstüchtigen 30L Tagesrucksack HA alles, was Sie benötigen, einschließlich der ergonomisch konturierte Schultergurte und belüfteter Rückenbereich für mehr Komfort. Leitet die heiße Luft die frei von beiden Seiten Mesh-Rücken ermöglicht aber gleichzeitig verbesserte Luftzirkulation, um die Hitze zu reduzieren. Wie Sie erwarten, die Schulter- und Hüftgurt sind super bequem und geformt, um fit die Figur, während außen eine einfache Konstruktion sorgt dafür, dass das Pack sauber und frei von Hängenbleiben auf Aufzüge, Bäumen oder ähnlichem finden Sie auf. Dieses Modell hält alles für ein gut ausgestattetes Tagesausflug.",
+        "specs": [
+          "Das weiche, gepolsterte Rückenteil mit einem Überzug aus Netzgewebe sorgt für ausreichend Komfort, egal wo Sie unterwegs sind. Das atmungsaktive Material hilft nicht nur dabei, dass Sie weniger schwitzen, sondern garantiert auch eine bessere Luftzirkulation, sodass Ihr Rucksack trocken bleibt",
+          "Der Rucksack ist aus robustem, wasserfestem Nylon-Gewebe gefertigt, was ihn nicht nur besonders resistent gegenüber den Strapazen eines Wanderausflugs macht, sondern den Inhalt auch vor Schweiß, Regentropfen und Kratzern schützt",
+          "Dank des großen Hauptfaches, einer leicht zugänglichen Tasche auf der Oberseite, spezieller Schlaufen für Wanderstöcke oder einen Schirm sowie einer Innentasche für Wertgegenstände werden Sie mit diesem Rucksack jederzeit auf alle Eventualitäten vorbereitet sein",
+          "Mithilfe der Kompressionsriemen kann die Größe des Rucksacks angepasst sowie die Stabilität verbessert werden. Außerdem eignen sie sich ideal zur Befestigung zusätzlicher Ausrüstung",
+          "Lange Haltbarkeit und geringes Gewicht; zusätzliche Verstärkung an besonders beanspruchten Stellen; verstellbare Riemen für einen einfachen und komfortablen Gebrauch den ganzen Tag lang"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07C2DB8MM",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07C2DB8MM"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07c2db8mm-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 246.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07C2DB8MM"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Sport & Outdoor Aktivitäten/Camping & Outdoor/Rucksäcke, Taschen & Zubehör/Wanderrucksäcke"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "20 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.2 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d323126.jpg",
+          "alt": "EONO Essentials Waterproof Ultra-Light Hiking Backpack with Inner Frame and Breathable Mesh Back",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d323126.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-essentials-waterproof-ultra-light-hiking-backpack-with-inner-frame-and-breathable-mesh-back-b07c2db8mm/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d323126.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/afe89ec1.jpg",
+          "alt": "EONO Essentials Waterproof Ultra-Light Hiking Backpack with Inner Frame and Breathable Mesh Back",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/afe89ec1.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-essentials-waterproof-ultra-light-hiking-backpack-with-inner-frame-and-breathable-mesh-back-b07c2db8mm/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/afe89ec1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07C2DB8MM"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07T8BLNT3",
+      "fetchedAt": "2026-07-10T13:33:38.054Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07t8blnt3",
+        "handle": "amazonbasics-amazonbasics-outdoor-daypack-backpack-b07t8blnt3",
+        "name": "Amazon Basics Outdoor Daypack",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 193.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#D9603B"
+        ],
+        "shortDescription": "AmazonBasics Outdoor Daypack Backpack",
+        "description": "",
+        "specs": [
+          "AmazonBasics Outdoor Daypack Backpack",
+          "An Amazon Brand",
+          "Content coming soon"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07T8BLNT3",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07T8BLNT3"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07t8blnt3-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 193.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07T8BLNT3"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Sports/Cycling/Accessories/Bike Pump Accessories"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "20.08 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "6.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "11.02 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.54 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11f33bb9.jpg",
+          "alt": "AmazonBasics Outdoor Daypack Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11f33bb9.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-outdoor-daypack-backpack-b07t8blnt3/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11f33bb9.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/8858ff49.jpg",
+          "alt": "AmazonBasics Outdoor Daypack Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/8858ff49.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-outdoor-daypack-backpack-b07t8blnt3/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/8858ff49.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07T8BLNT3"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.mx/dp/B06Y6LRWZQ",
+      "fetchedAt": "2026-07-10T13:33:38.169Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b06y6lrwzq",
+        "handle": "amazon-basics-amazonbasics-internal-frame-hiking-backpack-with-rainfly-75-l-green-b06y6lrwzq",
+        "name": "AmazonBasics Internal Frame Hiking Backpack with Rainfly, 75 L, Green",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 269.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#57554C"
+        ],
+        "shortDescription": "Mochila con marco interno con capacidad de 75 L (70 L 5 collar de extensión L); Hecho de poliéster duradero; Ideal para senderismo y camping.",
+        "description": "",
+        "specs": [
+          "Mochila con marco interno con capacidad de 75 L (70 L 5 collar de extensión L); Hecho de poliéster duradero; Ideal para senderismo y camping.",
+          "Amplios bolsillos y compartimentos de almacenamiento; compartimiento grande del saco de dormir; Correas de compresión multidireccionales",
+          "Correas ajustables y correas de hombro acolchadas para un ajuste cómodo; Almohadilla lumbar de espuma de celda abierta y canales moldeados para soporte de espalda inferior y flujo de aire",
+          "Recubrimiento exterior repelente al agua e impermeable impermeable integrado para lluvia ligera; Incluye funda impermeable para lluvia más pesada; elección de color",
+          "Mide 26 pulgadas de largo; respaldado por una garantía limitada de un año de AmazonBasics"
+        ],
+        "sourceUrl": "https://www.amazon.com.mx/dp/B06Y6LRWZQ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B06Y6LRWZQ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b06y6lrwzq-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 269.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "MX"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B06Y6LRWZQ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías/Campismo y Senderismo/Mochilas y Bolsas/Mochilas de Senderismo"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "75 L"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "8 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "29 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "18.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "5.12 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43b74a30.jpg",
+          "alt": "AmazonBasics Internal Frame Hiking Backpack with Rainfly, 75 L, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43b74a30.jpg",
+          "src": "/images/products/packs-and-bags/amazon-basics-amazonbasics-internal-frame-hiking-backpack-with-rainfly-75-l-green-b06y6lrwzq/main.webp",
+          "width": 762,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43b74a30.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410cde21.jpg",
+          "alt": "AmazonBasics Internal Frame Hiking Backpack with Rainfly, 75 L, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410cde21.jpg",
+          "src": "/images/products/packs-and-bags/amazon-basics-amazonbasics-internal-frame-hiking-backpack-with-rainfly-75-l-green-b06y6lrwzq/gallery-1.webp",
+          "width": 737,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410cde21.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B06Y6LRWZQ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07PGMRKSC",
+      "fetchedAt": "2026-07-10T13:33:38.284Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07pgmrksc",
+        "handle": "amazonbasics-amazonbasics-casual-travel-backpack-grey-b07pgmrksc",
+        "name": "AmazonBasics Casual Travel Backpack, Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 301.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#555555"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.in/dp/B07PGMRKSC",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07PGMRKSC"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07pgmrksc-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 301.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PGMRKSC"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Bags & Backpacks/Backpacks/Casual Backpacks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "others"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "5.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.74 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aad0fd97.jpg",
+          "alt": "AmazonBasics Casual Travel Backpack, Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aad0fd97.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-casual-travel-backpack-grey-b07pgmrksc/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aad0fd97.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/5635d81a.jpg",
+          "alt": "AmazonBasics Casual Travel Backpack, Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/5635d81a.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-casual-travel-backpack-grey-b07pgmrksc/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/5635d81a.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07PGMRKSC"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07D8VR8QB",
+      "fetchedAt": "2026-07-10T13:33:38.294Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07d8vr8qb",
+        "handle": "eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-pink-b07d8vr8qb",
+        "name": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Pink",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 177.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#E8CCD7"
+        ],
+        "shortDescription": "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+        "description": "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+        "specs": [
+          "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+          "VALUED &CONVENIENT:Mesh top panel for easy identification of contents, and ventilationThese cubes will go the distance. No broken zippers, no weak stitching. Eono Packing Cubes will become your most valued and reliable travel buddy!",
+          "AVOID OVERWEIGHT CHARGES - Your 6 piece set fits like a glove into most airline carry-on suitcases, tote, weekender, backpacks and duffel bags. Great way to keep organized for FAMILY breaks, BUSINESS travel, BACKPACKING, CAMPING, HIKING, RV, CRUISE holidays & SADDLEBAGS. Take 1 cube with you as a carry-on item to reduce weight on checked-in luggage.",
+          "VARIOUS SIZES-Three sizes can be used for your deifferent packing purpose,save your place ,and make your luggage clean and tidy.",
+          "6 Packing Cubes - 2* Large( 45*35*10cm) 2*Medium (35*25*10cm) 2 *slim (35*12.5*10cm)"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07D8VR8QB",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07D8VR8QB"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d8vr8qb-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 177.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D8VR8QB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "STORAGE_BAG"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Accessories/Travel Accessories/Luggage Accessories/Packing Organisers"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Nylon"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.10231131 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1b927da.jpg",
+          "alt": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Pink",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1b927da.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-pink/main.webp",
+          "width": 1200,
+          "height": 1129,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1b927da.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f9feb17.jpg",
+          "alt": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Pink",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f9feb17.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-pink/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f9feb17.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07D8VR8QB"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07S96NM3X",
+      "fetchedAt": "2026-07-10T13:33:38.332Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07s96nm3x",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-3-in-1-messenger-bag-black-b07s96nm3x",
+        "name": "Amazon Brand - Solimo 3 in 1 Messenger Bag-Black",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Packs & Bags",
+        "price": 155.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#222222"
+        ],
+        "shortDescription": "आउटर मटीरियल: नायलॉन, रंग: काला",
+        "description": "",
+        "specs": [
+          "आउटर मटीरियल: नायलॉन, रंग: काला",
+          "क्षमता: 28 लीटर; वज़न: 150 ग्राम; आयाम: 45 cms x 35 cms x 10 cms (LxWxH)",
+          "लॉक टाइप: की लॉक, पहियों की संख्या: 0, कम्पार्टमेंट की संख्या: 3",
+          "लैपटॉप कम्पैटिबिलिटी: हां, लैपटॉप साइज़: 15 इंच",
+          "वारंटी टाइप: निर्माता; 1 साल की निर्माता वारंटी जो ट्रांसफर नहीं हो सकती और खरीदारी की मूल दिनांक से 1 वर्ष के लिए मान्य है",
+          "Laptop Backpack cum Messenger Bag cum Briefcase",
+          "Compatible with upto 15.6 inch laptop",
+          "Laptop Compatibility: Yes, Laptop Size: 15 inches"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07S96NM3X",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07S96NM3X"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07s96nm3x-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 155.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07S96NM3X"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Bags & Backpacks/Backpacks/Casual Backpacks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Nylon"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "3.937 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13.7795 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17.7165 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.330693393 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4cb338a.jpg",
+          "alt": "Amazon Brand - Solimo 3 in 1 Messenger Bag-Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4cb338a.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-3-in-1-messenger-bag-black-b07s96nm3x/main.webp",
+          "width": 1200,
+          "height": 1073,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4cb338a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc701eb1.jpg",
+          "alt": "Amazon Brand - Solimo 3 in 1 Messenger Bag-Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc701eb1.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-3-in-1-messenger-bag-black-b07s96nm3x/gallery-1.webp",
+          "width": 700,
+          "height": 1551,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc701eb1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07S96NM3X"
+    },
+    {
+      "sourceUrl": "https://www.amazon.fr/dp/B07FP7ZF7P",
+      "fetchedAt": "2026-07-10T13:33:38.338Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07fp7zf7p",
+        "handle": "amazonbasics-amazonbasics-sac-dos-bleu-camouflage-b07fp7zf7p",
+        "name": "AmazonBasics Sac à dos - Bleu camouflage",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 131.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#555555"
+        ],
+        "shortDescription": "Sac à dos imperméable, léger mais solide Parfait pour l’école et les sorties quotidiennes",
+        "description": "",
+        "specs": [
+          "Sac à dos imperméable, léger mais solide Parfait pour l’école et les sorties quotidiennes",
+          "Un compartiment principal avec double fermeture Éclair et poche rembourrée pour ordinateur portable",
+          "Une poche avant zippée pour les articles plus petits et pour accéder rapidement aux affaires essentielles",
+          "Bretelles rembourrées réglables pour un confort optimal",
+          "Dimensions : Extérieur : 17 x 30.5 x 40 cm ; Intérieur : 16,5 x 30 x 39,5 cm ; Volume : 15 litres",
+          "100 % polyester pour une résistance aux UV et aux  déchirures"
+        ],
+        "sourceUrl": "https://www.amazon.fr/dp/B07FP7ZF7P",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07FP7ZF7P"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fp7zf7p-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 131.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "FR"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FP7ZF7P"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Catégories/Sacs à dos/Sacs à dos loisir"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "15.94 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "6.89 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "11.81 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.722 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3fddd92a.jpg",
+          "alt": "AmazonBasics Sac à dos - Bleu camouflage",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3fddd92a.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sac-dos-bleu-camouflage-b07fp7zf7p/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3fddd92a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5d2fa62.jpg",
+          "alt": "AmazonBasics Sac à dos - Bleu camouflage",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5d2fa62.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sac-dos-bleu-camouflage-b07fp7zf7p/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5d2fa62.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07FP7ZF7P"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07NBX337Q",
+      "fetchedAt": "2026-07-10T13:33:38.492Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07nbx337q",
+        "handle": "amazonbasics-amazonbasics-klassischer-rucksack-k-nigsblau-4-st-ck-b07nbx337q",
+        "name": "AmazonBasics – Klassischer Rucksack, königsblau, 4 Stück",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 87.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#436B95"
+        ],
+        "shortDescription": "4 Stück",
+        "description": "",
+        "specs": [
+          "4 Stück",
+          "Leichter, stabiler Rucksack mit verstellbaren, gepolsterten Schultergurten und praktischen Seitenfächern für eine Wasserflasche",
+          "Aufhängeschlaufe an der Oberseite",
+          "Großes Hauptfach mit Doppel-Reißverschluss und kleines Frontfach mit Reißverschluss",
+          "Für Kinder ab 13 Jahren"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07NBX337Q",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07NBX337Q"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07nbx337q-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 87.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07NBX337Q"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Rucksäcke/Daypacks"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Nur Rucksack"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "23.93 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "15.98 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.99 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "3.53 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ffb17a47.jpg",
+          "alt": "AmazonBasics – Klassischer Rucksack, königsblau, 4 Stück",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ffb17a47.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-klassischer-rucksack-k-nigsblau-4-st-ck-b07nbx337q/main.webp",
+          "width": 794,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ffb17a47.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95bb3265.jpg",
+          "alt": "AmazonBasics – Klassischer Rucksack, königsblau, 4 Stück",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95bb3265.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-klassischer-rucksack-k-nigsblau-4-st-ck-b07nbx337q/gallery-1.webp",
+          "width": 730,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95bb3265.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07NBX337Q"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.jp/dp/B017M6P5AE",
+      "fetchedAt": "2026-07-10T13:33:38.523Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b017m6p5ae",
+        "handle": "amazon-amazonbasics-amazonbasics-classic-backpack-b017m6p5ae",
+        "name": "AmazonBasics Classic Backpack",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 218.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Lightweight, durable backpack featuring adjustable padded shoulder straps and convenient side water bottle pockets",
+        "description": "",
+        "specs": [
+          "Lightweight, durable backpack featuring adjustable padded shoulder straps and convenient side water bottle pockets",
+          "Locker loop at top",
+          "Large main compartment with double-zipper closure and small front pocket with zip closure"
+        ],
+        "sourceUrl": "https://www.amazon.co.jp/dp/B017M6P5AE",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B017M6P5AE"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b017m6p5ae-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 218.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "JP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B017M6P5AE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/カテゴリー別"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33d300a4.jpg",
+          "alt": "AmazonBasics Classic Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33d300a4.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazonbasics-classic-backpack-b017m6p5ae/main.webp",
+          "width": 746,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33d300a4.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc4478cc.jpg",
+          "alt": "AmazonBasics Classic Backpack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc4478cc.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazonbasics-classic-backpack-b017m6p5ae/gallery-1.webp",
+          "width": 718,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc4478cc.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B017M6P5AE"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B07D811C4R",
+      "fetchedAt": "2026-07-10T13:33:38.652Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07d811c4r",
+        "handle": "amazonbasics-amazonbasics-sports-backpack-red-b07d811c4r",
+        "name": "AmazonBasics Sports Backpack, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 257.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#BE0032"
+        ],
+        "shortDescription": "Sports backpack features a main pocket with a soft-lined laptop sleeve",
+        "description": "",
+        "specs": [
+          "Sports backpack features a main pocket with a soft-lined laptop sleeve",
+          "Small padded pocket for a cell phone or sunglasses; handy pocket with organizers",
+          "Small front pocket for keeping things separate; 2 side water-bottle holders; bottom pocket for shoes (not vented)",
+          "Made of 100% polyester with a tough, abrasion-resistant bottom panel; bold Red color",
+          "Backed by an AmazonBasics 1-year limited warranty"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B07D811C4R",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07D811C4R"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d811c4r-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 257.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D811C4R"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Luggage & Travel Gear/Backpacks/Casual Daypacks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "840D & 900D Twisted Poly"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "8.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "18.75 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.31 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ad806b.jpg",
+          "alt": "AmazonBasics Sports Backpack, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ad806b.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sports-backpack-red-b07d811c4r/main.webp",
+          "width": 723,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ad806b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9e2ee20.jpg",
+          "alt": "AmazonBasics Sports Backpack, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9e2ee20.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sports-backpack-red-b07d811c4r/gallery-1.webp",
+          "width": 785,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9e2ee20.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07D811C4R"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.jp/dp/B07TGPSSFH",
+      "fetchedAt": "2026-07-10T13:33:38.676Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07tgpssfh",
+        "handle": "amazon-amazonbasics-amazon-b07tgpssfh",
+        "name": "Amazonベーシック サイクリングバックパック デイライト",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 320.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "シンプルさと機能性を兼ね備えた、普段使いも出来るサイクリング用バックパック",
+        "description": "",
+        "specs": [
+          "シンプルさと機能性を兼ね備えた、普段使いも出来るサイクリング用バックパック",
+          "耐久性に優れた200Dポリエステルと、反射材を使用",
+          "小物を入れられる2つのフロントジッパー付ポケット、ハイドレーションホルダー、ストラップ付メインコンパートメント、ヘルメットホルダー、バイクライトホルダー",
+          "トップの持ち運びハンドル、胸元のストラップ、調節可能なヒップベルト",
+          "通気性のあるバックパネルと、パッド入りの調節可能なショルダーストラップ付",
+          "1年間の保証付き"
+        ],
+        "sourceUrl": "https://www.amazon.co.jp/dp/B07TGPSSFH",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07TGPSSFH"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07tgpssfh-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 320.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "JP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07TGPSSFH"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/カテゴリー別/スカッシュ/シューズ・バッグ/バッグ"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "サイクリング"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "20.28 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "5.12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "14.57 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.56 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/894a0f8b.jpg",
+          "alt": "Amazonベーシック サイクリングバックパック デイライト",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/894a0f8b.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazon-b07tgpssfh/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/894a0f8b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b847ac9d.jpg",
+          "alt": "Amazonベーシック サイクリングバックパック デイライト",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b847ac9d.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazon-b07tgpssfh/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b847ac9d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07TGPSSFH"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07FQMN9VN",
+      "fetchedAt": "2026-07-10T13:33:38.761Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07fqmn9vn",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-rain-and-dust-cover-for-backpack-30-litres-black-b07fqmn9vn",
+        "name": "Amazon Brand - Solimo Rain & Dust Cover for Backpack (30 litres, Black)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Packs & Bags",
+        "price": 284.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#242124"
+        ],
+        "shortDescription": "कवर का 100% वाटरप्रूफ़ मटीरियल पानी और धूल (बारिश, फैलाव, कीचड़ और अधिक) के ख़िलाफ़ बैग/लगेज की सुरक्षा करता है",
+        "description": "",
+        "specs": [
+          "कवर का 100% वाटरप्रूफ़ मटीरियल पानी और धूल (बारिश, फैलाव, कीचड़ और अधिक) के ख़िलाफ़ बैग/लगेज की सुरक्षा करता है",
+          "लोचदार एज बैग पर एक स्नैग फ़िट सुनिश्चित करते हैं जबकि बकसुआ सर्वोत्कृष्ट सुरक्षा के लिए कवर में जगह रखता है",
+          "स्टोर करने योग्य पाउच आपको आसानी से स्टोर करने और कवर को ले जाने की अनुमति देता है, भले ही वह गीला हो या उपयोग के बाद भीग गया हो",
+          "साइज़ 22*15*7 इंच और 17 \"लैपटॉप के लिए बैकपैक फिट कर सकते हैं",
+          "100% waterproof material of the cover protects the backpack/luggage against water and dust (rain, spills, mud and more)",
+          "Elastic edges ensure a snug fit on the bag while the buckle holds the cover in place for optimal protection",
+          "Storable pouch allows you to conveniently store and carry the cover even when it is wet or soiled after use",
+          "Sized 20*10*9 inches inches and can fit backpacks for 17\" laptops"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07FQMN9VN",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FQMN9VN"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fqmn9vn-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 284.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FQMN9VN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "LUGGAGE"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Bags & Backpacks/Bag Accessories/Bag Covers"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Fabric"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "3.5433 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3.937 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "7.874 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.21825763938 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84af49a7.jpg",
+          "alt": "Amazon Brand - Solimo Rain & Dust Cover for Backpack (30 litres, Black)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84af49a7.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-rain-and-dust-cover-for-backpack-30-litres-black-b07fqmn9vn/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84af49a7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd216237.jpg",
+          "alt": "Amazon Brand - Solimo Rain & Dust Cover for Backpack (30 litres, Black)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd216237.jpg",
+          "src": "/images/products/packs-and-bags/amazon-brand-solimo-amazon-brand-solimo-rain-and-dust-cover-for-backpack-30-litres-black-b07fqmn9vn/gallery-1.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd216237.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FQMN9VN"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.jp/dp/B07PGMPXRZ",
+      "fetchedAt": "2026-07-10T13:33:38.767Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07pgmpxrz",
+        "handle": "amazon-amazonbasics-amazonbasics-adventure-backpack-25l-black-b07pgmpxrz",
+        "name": "AmazonBasics Adventure Backpack, 25L, Black",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 276.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.jp/dp/B07PGMPXRZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PGMPXRZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07pgmpxrz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 276.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "JP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PGMPXRZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/カテゴリー別/生活雑貨/ショッピングバッグ・キャリー/ショッピングキャリー"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "25"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "19 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.95 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc7162dc.jpg",
+          "alt": "AmazonBasics Adventure Backpack, 25L, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc7162dc.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazonbasics-adventure-backpack-25l-black-b07pgmpxrz/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc7162dc.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5daba263.jpg",
+          "alt": "AmazonBasics Adventure Backpack, 25L, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5daba263.jpg",
+          "src": "/images/products/packs-and-bags/amazon-amazonbasics-amazonbasics-adventure-backpack-25l-black-b07pgmpxrz/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5daba263.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PGMPXRZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07PHRHNPR",
+      "fetchedAt": "2026-07-10T13:33:38.804Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07phrhnpr",
+        "handle": "amazonbasics-amazonbasics-adventure-backpack-35l-black-b07phrhnpr",
+        "name": "AmazonBasics Adventure Backpack, 35L, Black",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 133.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#5D555B"
+        ],
+        "shortDescription": "AmazonBasics Adventure Backpack, 35L, Black",
+        "description": "",
+        "specs": [
+          "AmazonBasics Adventure Backpack, 35L, Black",
+          "An Amazon Brand",
+          "Content coming soon"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07PHRHNPR",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PHRHNPR"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07phrhnpr-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 133.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PHRHNPR"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "35L"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "12.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "20 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "2.1 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10de9f0a.jpg",
+          "alt": "AmazonBasics Adventure Backpack, 35L, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10de9f0a.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-adventure-backpack-35l-black-b07phrhnpr/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10de9f0a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01914609.jpg",
+          "alt": "AmazonBasics Adventure Backpack, 35L, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01914609.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-adventure-backpack-35l-black-b07phrhnpr/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01914609.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PHRHNPR"
+    },
+    {
+      "sourceUrl": "https://www.amazon.fr/dp/B01HIXAHUE",
+      "fetchedAt": "2026-07-10T13:33:38.874Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b01hixahue",
+        "handle": "amazonbasics-amazonbasics-sac-dos-pour-appareil-photo-s-rie-randonn-e-orange-b01hixahue",
+        "name": "AmazonBasics Sac à dos pour appareil photo, Série Randonnée - Orange",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 169.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#E66721"
+        ],
+        "shortDescription": "Sac à dos durable et léger pour appareil photo parfait pour les randonneurs et tous les mordus de sport d'extérieur",
+        "description": "",
+        "specs": [
+          "Sac à dos durable et léger pour appareil photo parfait pour les randonneurs et tous les mordus de sport d'extérieur",
+          "Peut contenir un appareil photo réflex numérique avec son objectif, un flash, un chargeur et des batteries",
+          "Poche latérale rembourrée et configurable offrant un accès facile à l'appareil photo ; compartiment interne rembourré pour une tablette ou un ordinateur portable",
+          "Compartiment supérieur à ouverture par le dessus avec accès pour câble d'écouteurs et fermeture par cordon coulissant ; les cordons coulissants peuvent servir à accrocher des bâtons de randonnée",
+          "Poche latérale pour un trépied ou un monopode ; poche avant ; dos et bretelles rembourrés ; ceinture réglable",
+          "Housse de pluie incluse"
+        ],
+        "sourceUrl": "https://www.amazon.fr/dp/B01HIXAHUE",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B01HIXAHUE"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b01hixahue-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 169.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "FR"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B01HIXAHUE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Catégories/Photo et caméscopes/Accessoires/Housses et étuis/Sacs à dos pour appareils photo"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "9 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "18.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "11 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "3.19 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4ec2d1b1.jpg",
+          "alt": "AmazonBasics Sac à dos pour appareil photo, Série Randonnée - Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4ec2d1b1.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sac-dos-pour-appareil-photo-s-rie-randonn-e-orange-b01hixahue/main.webp",
+          "width": 746,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4ec2d1b1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e9ab0dc4.jpg",
+          "alt": "AmazonBasics Sac à dos pour appareil photo, Série Randonnée - Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e9ab0dc4.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sac-dos-pour-appareil-photo-s-rie-randonn-e-orange-b01hixahue/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e9ab0dc4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B01HIXAHUE"
+    },
+    {
+      "sourceUrl": "https://www.amazon.se/dp/B07TJD2DZZ",
+      "fetchedAt": "2026-07-10T13:33:38.881Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07tjd2dzz",
+        "handle": "eono-eono-by-amazon-10-l-ultral-tt-ryggs-ck-ledig-dagv-ska-f-r-m-n-kvinnor-barn-vattent-lig-vandringsryggs-ck-f-r-resor-utomhusaktiviteter-b07tjd2dzz",
+        "name": "Eono by Amazon – 10 l ultralätt ryggsäck ledig dagväska för män kvinnor barn, vattentålig vandringsryggsäck för resor, utomhusaktiviteter",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 143.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.se/dp/B07TJD2DZZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07TJD2DZZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07tjd2dzz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 143.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "SE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07TJD2DZZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorier/Bagage & reseutrustning/Ryggsäckar/Dagsturryggsäckar"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "13.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.440924524 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/409188ed.jpg",
+          "alt": "Eono by Amazon – 10 l ultralätt ryggsäck ledig dagväska för män kvinnor barn, vattentålig vandringsryggsäck för resor, utomhusaktiviteter …",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/409188ed.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-10-l-ultral-tt-ryggs-ck-ledig-dagv-ska-f-r-m-n-kvinnor-barn-vattent-lig-vandringsryggs-ck-f-r-resor/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/409188ed.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e023ce0b.jpg",
+          "alt": "Eono by Amazon – 10 l ultralätt ryggsäck ledig dagväska för män kvinnor barn, vattentålig vandringsryggsäck för resor, utomhusaktiviteter …",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e023ce0b.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-10-l-ultral-tt-ryggs-ck-ledig-dagv-ska-f-r-m-n-kvinnor-barn-vattent-lig-vandringsryggs-ck-f-r-resor/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e023ce0b.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07TJD2DZZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07T5MPJ8L",
+      "fetchedAt": "2026-07-10T13:33:38.952Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07t5mpj8l",
+        "handle": "amazonbasics-amazonbasics-tsa-accepted-cable-3-digit-combination-lock-6-pack-black-b07t5mpj8l",
+        "name": "AmazonBasics TSA Accepted Cable 3-Digit Combination Lock, 6-Pack - Black",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 129.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#242124"
+        ],
+        "shortDescription": "Black and Silver finish",
+        "description": "",
+        "specs": [
+          "Black and Silver finish",
+          "TSA approved; secures belongings during travel",
+          "Made of durable Zinc Alloy",
+          "Product Dimensions: 31mm W x 15mm D x 39mm H; Cable Size: 3mm diameter, 120mm length",
+          "3-Digit Combination lock; Includes combination reset instructions"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07T5MPJ8L",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07T5MPJ8L"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07t5mpj8l-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 129.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07T5MPJ8L"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "LOCK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Accessories/Travel Accessories/Luggage Accessories/Luggage Locks"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "3-Digit Combination Lock"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0.54 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "4.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "3.7 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/8161703c.jpg",
+          "alt": "AmazonBasics TSA Accepted Cable 3-Digit Combination Lock, 6-Pack - Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/8161703c.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-tsa-accepted-cable-3-digit-combination-lock-6-pack-black-b07t5mpj8l/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/8161703c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bb/bb24ad35.jpg",
+          "alt": "AmazonBasics TSA Accepted Cable 3-Digit Combination Lock, 6-Pack - Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bb/bb24ad35.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-tsa-accepted-cable-3-digit-combination-lock-6-pack-black-b07t5mpj8l/gallery-1.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bb/bb24ad35.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07T5MPJ8L"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07D7XKJ1S",
+      "fetchedAt": "2026-07-10T13:33:39.013Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07d7xkj1s",
+        "handle": "amazonbasics-amazonbasics-sports-backpack-grey-b07d7xkj1s",
+        "name": "AmazonBasics Sports Backpack Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 93.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#555555"
+        ],
+        "shortDescription": "Sportrugzak met zacht gevoerd laptopvak in het hoofdvak.",
+        "description": "",
+        "specs": [
+          "Sportrugzak met zacht gevoerd laptopvak in het hoofdvak.",
+          "Klein vak voor mobiele telefoon of zonnebril; praktisch vak met verdeling.",
+          "Klein voorvak voor netjes opbergen; 2 waterflessenhouders aan de zijkanten; bodemvak voor schoenen (niet geventileerd).",
+          "Van 100% polyester met slijtvaste bodem; je kunt kiezen uit de kleuren zwart, grafiet, grijs, blauw, marineblauw, rood, roze en neongroen (elk apart verkrijgbaar).",
+          "Sportovní batoh s měkce vypodloženou přihrádkou na laptop v hlavní přihrádce",
+          "Malá přihrádka vpředu na mobil nebo sluneční brýle; praktická přihrádka s rozdělením",
+          "Malá přední přihrádka pro řádné uložení; 2 držáky na láhve na vodu po stranách; přihrádka na boty (nevětrané).",
+          "Ze 100% polyesteru s oděrem odolným proti oděru; barva: elegantní grafitová šedá"
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07D7XKJ1S",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D7XKJ1S"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d7xkj1s-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 93.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D7XKJ1S"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Rucksäcke/Daypacks"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "8.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "18.75 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.31 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7df3a436.jpg",
+          "alt": "AmazonBasics Sports Backpack Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7df3a436.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sports-backpack-grey-b07d7xkj1s/main.webp",
+          "width": 741,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7df3a436.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1ceea188.jpg",
+          "alt": "AmazonBasics Sports Backpack Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1ceea188.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-sports-backpack-grey-b07d7xkj1s/gallery-1.webp",
+          "width": 872,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1ceea188.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D7XKJ1S"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B079LMPPKG",
+      "fetchedAt": "2026-07-10T13:33:39.029Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b079lmppkg",
+        "handle": "amazonbasics-amazonbasics-zaino-da-viaggio-compatto-per-il-fine-settimana-verde-b079lmppkg",
+        "name": "AmazonBasics - Zaino da viaggio compatto, Per il fine settimana, Verde",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 107.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#36454F"
+        ],
+        "shortDescription": "Zaino dal profilo sottile, dotato di schienale ben imbottito e interamente traspirante; ideale per viaggi del fine settimana; elegante color verde",
+        "description": "",
+        "specs": [
+          "Zaino dal profilo sottile, dotato di schienale ben imbottito e interamente traspirante; ideale per viaggi del fine settimana; elegante color verde",
+          "Tasca porta laptop e tasca porta tablet, foderata in pile e ad inserimento superiore, per il trasporto di dispositivi elettronici",
+          "Tasca frontale per riporre i piccoli oggetti e mantenerli ben organizzati e a portata di mano",
+          "Tasca porta bottiglia laterale con cerniera (a scomparsa, per quando non ne hai più bisogno)",
+          "Manico superiore e laterale discreti; pannelli per l’inserimento verticale o orizzontale del manico telescopico della valigia, per maggiore convenienza di trasporto"
+        ],
+        "sourceUrl": "https://www.amazon.it/dp/B079LMPPKG",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B079LMPPKG"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b079lmppkg-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 107.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B079LMPPKG"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie/Zaini/Zaini Casual"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Per il fine settimana"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "8 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "20.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "3.5 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f8f15f0.jpg",
+          "alt": "AmazonBasics - Zaino da viaggio compatto, Per il fine settimana, Verde",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f8f15f0.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-zaino-da-viaggio-compatto-per-il-fine-settimana-verde-b079lmppkg/main.webp",
+          "width": 772,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f8f15f0.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/109bb3fb.jpg",
+          "alt": "AmazonBasics - Zaino da viaggio compatto, Per il fine settimana, Verde",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/109bb3fb.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-zaino-da-viaggio-compatto-per-il-fine-settimana-verde-b079lmppkg/gallery-1.webp",
+          "width": 818,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/109bb3fb.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B079LMPPKG"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ae/dp/B01MY9FJ8U",
+      "fetchedAt": "2026-07-10T13:33:39.100Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b01my9fj8u",
+        "handle": "amazonbasics-amazonbasics-classic-backpack-black-24-pack-b01my9fj8u",
+        "name": "AmazonBasics Classic Backpack - Black, 24-Pack",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 188.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Lightweight, durable backpack featuring adjustable padded shoulder straps and convenient side water bottle pockets",
+        "description": "",
+        "specs": [
+          "Lightweight, durable backpack featuring adjustable padded shoulder straps and convenient side water bottle pockets",
+          "Locker loop at top",
+          "Large main compartment with double-zipper closure and small front pocket with zip closure",
+          "حقيبة ظهر / حقيبة ظهر يومية خفيفة الوزن ولكنها متينة للاستخدام في المدرسة أو النزهات اليومية",
+          "جيب رئيسي بسحاب مزدوج للإغلاق، جيب صغير بسحاب على الجانب الخلفي (داخل الطرد) وجيب مبطن لحفظ اللاب توب",
+          "جيب أمامي بسحّاب لحفظ العناصر الأصغر حجماً وجيب بإغلاق فيلكرو وجيوب لحفظ زجاجات المياه على كلا الجانبين",
+          "أحزمة كتف مبطنة قابلة للتعديل لمزيد من الراحة",
+          "مصنوعة من البوليستر 100%."
+        ],
+        "sourceUrl": "https://www.amazon.ae/dp/B01MY9FJ8U",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B01MY9FJ8U"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b01my9fj8u-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 188.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B01MY9FJ8U"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Luggage & Travel Gear/Backpacks/Casual Daypacks"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "24-Pack"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "0 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d32855df.jpg",
+          "alt": "AmazonBasics Classic Backpack - Black, 24-Pack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d32855df.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-classic-backpack-black-24-pack-b01my9fj8u/main.webp",
+          "width": 815,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d32855df.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97b370d4.jpg",
+          "alt": "AmazonBasics Classic Backpack - Black, 24-Pack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97b370d4.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-classic-backpack-black-24-pack-b01my9fj8u/gallery-1.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97b370d4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B01MY9FJ8U"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07D8XCNY9",
+      "fetchedAt": "2026-07-10T13:33:39.140Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07d8xcny9",
+        "handle": "eono-packing-cube-travel-clothes-bag-set-suitcase-organiser-travel-cube-luggage-organiser-packing-bags-set-hand-luggage-packing-cube-clothes-bags-organising-system-b07d8xcny9",
+        "name": "Packing cube, travel clothes bag set, suitcase organiser travel cube, luggage organiser, packing bags set hand luggage, packing cube clothes bags, organising system",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 322.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#B9B8B5"
+        ],
+        "shortDescription": "Hoge kwaliteit: Gemaakt van kwalitatief hoogwaardige stof met versterkte binnennaden voor meer duurzaamheid.",
+        "description": "Say goodbye to clothes all packed together in your suitcase or backpack. There are 3 different sizes to choose from. You can pack 1 towel, 2 - 3 bras, 1 pair of pyjamas, 2 - 3 T-shirts, 5 pairs of underwear and 2 - 3 pairs of socks in the small packing cube. You can pack 2 jackets or 2 - 3 pairs of jeans in the medium size packing cube. The large cube is suitable for winter clothing, and offers sufficient space for a coat, sweater, hoodie and a pairs of trousers.",
+        "specs": [
+          "Hoge kwaliteit: Gemaakt van kwalitatief hoogwaardige stof met versterkte binnennaden voor meer duurzaamheid.",
+          "Onmisbaar en comfortabel: Bovenkant van netmateriaal voor eenvoudige identificatie van de inhoud en ventilatie. Deze organizers zullen je op vele reizen begeleiden. Geen kapotte ritsen, geen zwakke naden. De bagage-organizers van Eono zijn je onmisbare en betrouwbare reisgenoot.",
+          "Vermijd teveel bagage. Je 6-delige set past probleemloos in de meeste voor handbagage geschikte koffers, reistassen, rugzakken en sporttassen. Een eenvoudige manier om op familievakanties, zakenreizen, kampeertochten, wandeltochten, cruises, vakanties met de caravan maar ook in zadeltassen je bagage te ordenen. Neem een organizer mee als handbagage om het gewicht van je ingecheckte bagage te verminderen.",
+          "Er zijn 3 maten voor verschillende verpakkingssituaties verkrijgbaar. Bespaar ruimte en zorg voor opgeruimde en overzichtelijke bagage.",
+          "6 bagage-organizers: 2x groot (45 x 35 x 10 cm), 2x medium (35 x 25 x 10 cm), 2x klein (35 x 12,5 x 10 cm).",
+          "【Vysoká kvalita】 Kvalitní tašky z robustního a lehkého nylonu s dlouhou životností se zipem a zesílenými švy.",
+          "【 Měkký materiál】 horní strana z super lehkého a odolného ripstop nylonového síťového materiálu pro jednoduché pohled na obsah a dobré větrání pro snadné rozlišení věcí.",
+          "【 Praktické funkce 】 jako rukavice do většiny airline kufrů na ruce, kabelky, batohy a cestovní kufr. Každá taška má praktickou rukojeť popruhu pro samostatnou přepravu."
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07D8XCNY9",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D8XCNY9"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d8xcny9-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 322.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D8XCNY9"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "STORAGE_BAG"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorien/Zubehör/Reise-Zubehör/Kofferorganizer"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "2.85 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "10.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "8.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.10231131 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f31104d.jpg",
+          "alt": "Packing cube, travel clothes bag set, suitcase organiser travel cube, luggage organiser, packing bags set hand luggage, packing cube clothes bags, organising system",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f31104d.jpg",
+          "src": "/images/products/packs-and-bags/eono-packing-cube-travel-clothes-bag-set-suitcase-organiser-travel-cube-luggage-organiser-packing-bags-set-hand-luggage/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f31104d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6d83ea3.jpg",
+          "alt": "Packing cube, travel clothes bag set, suitcase organiser travel cube, luggage organiser, packing bags set hand luggage, packing cube clothes bags, organising system",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6d83ea3.jpg",
+          "src": "/images/products/packs-and-bags/eono-packing-cube-travel-clothes-bag-set-suitcase-organiser-travel-cube-luggage-organiser-packing-bags-set-hand-luggage/gallery-1.webp",
+          "width": 1001,
+          "height": 1001,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6d83ea3.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D8XCNY9"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07D8SGN2L",
+      "fetchedAt": "2026-07-10T13:33:39.176Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07d8sgn2l",
+        "handle": "eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-purple-b07d8sgn2l",
+        "name": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Purple",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 158.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#9A4EAE"
+        ],
+        "shortDescription": "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+        "description": "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+        "specs": [
+          "HIGHT QUALITY: Made of high-quality fabric with finished interior seams to increase durability.",
+          "VALUED &CONVENIENT:Mesh top panel for easy identification of contents, and ventilationThese cubes will go the distance. No broken zippers, no weak stitching. Eono Packing Cubes will become your most valued and reliable travel buddy!",
+          "AVOID OVERWEIGHT CHARGES - Your 6 piece set fits like a glove into most airline carry-on suitcases, tote, weekender, backpacks and duffel bags. Great way to keep organized for FAMILY breaks, BUSINESS travel, BACKPACKING, CAMPING, HIKING, RV, CRUISE holidays & SADDLEBAGS. Take 1 cube with you as a carry-on item to reduce weight on checked-in luggage.",
+          "VARIOUS SIZES-Three sizes can be used for your deifferent packing purpose,save your place ,and make your luggage clean and tidy.",
+          "6 Packing Cubes - 2* Large( 45*35*10cm) 2*Medium (35*25*10cm) 2 *slim (35*12.5*10cm)"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07D8SGN2L",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D8SGN2L"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07d8sgn2l-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 158.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07D8SGN2L"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "STORAGE_BAG"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Accessories/Travel Accessories/Luggage Accessories/Packing Organisers"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Nylon"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "2.85 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "10.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "8.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.10231131 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d81f8764.jpg",
+          "alt": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Purple",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d81f8764.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-purp/main.webp",
+          "width": 1200,
+          "height": 800,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d81f8764.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a693d94f.jpg",
+          "alt": "Eono by Amazon - Packing Cubes Travel Luggage Organizers Suitcase Organizer Packing Organizers, 6 Set (2L+2M+2Slim), Purple",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a693d94f.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-by-amazon-packing-cubes-travel-luggage-organizers-suitcase-organizer-packing-organizers-6-set-2l-2m-2slim-purp/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a693d94f.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07D8SGN2L"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B01AIVT5M4",
+      "fetchedAt": "2026-07-10T13:33:39.870Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b01aivt5m4",
+        "handle": "amazonbasics-amazonbasics-lightweight-packable-hiking-travel-day-pack-backpack-17-5-x-17-5-x-11-5-inches-25-liter-red-b01aivt5m4",
+        "name": "AmazonBasics Lightweight Packable Hiking Travel Day Pack Backpack - 17.5 x 17.5 x 11.5 Inches, 25 Liter, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Packs & Bags",
+        "price": 120.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#BE0032"
+        ],
+        "shortDescription": "안전하게 잠글 수 있도록 양방향 지퍼가 달린 초경량 짐 싸기 좋은 당일치기 여행 가방.",
+        "description": "",
+        "specs": [
+          "안전하게 잠글 수 있도록 양방향 지퍼가 달린 초경량 짐 싸기 좋은 당일치기 여행 가방.",
+          "넉넉한 메인 수납공간, 전면 지퍼 포켓 1 개, 내부 지퍼 포켓, 옆면 메시 포켓 2 개.",
+          "통기성 좋은 스트랩을 조절하여 알맞게 착용하고 온종일 편안하게 사용할 수 있습니다.",
+          "지퍼 포켓에 물건들을 집어넣을 수 있어 공간을 절약하면서 보관할 수 있고 컴팩트하게 휴대할 수 있습니다.",
+          "超轻可折叠背包，容量为 25 升，双向拉链，可安全闭合",
+          "宽敞的主隔层,1 个前拉链口袋,内部拉链口袋和 2 个网眼侧袋",
+          "可调节透气肩带确保合身、舒适一整天",
+          "可以填充在自己的拉链口袋中,节省储存空间,紧凑便携"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B01AIVT5M4",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B01AIVT5M4"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b01aivt5m4-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 120.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B01AIVT5M4"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Backpacks, Bags & Accessories/Backpacking Packs/Hiking Daypacks"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "25l"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "11.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "7.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.35 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e39ef2aa.jpg",
+          "alt": "AmazonBasics Lightweight Packable Hiking Travel Day Pack Backpack - 17.5 x 17.5 x 11.5 Inches, 25 Liter, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e39ef2aa.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-lightweight-packable-hiking-travel-day-pack-backpack-17-5-x-17-5-x-11-5-inches-25-liter-red-b0/main.webp",
+          "width": 788,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e39ef2aa.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/df/df0446e4.jpg",
+          "alt": "AmazonBasics Lightweight Packable Hiking Travel Day Pack Backpack - 17.5 x 17.5 x 11.5 Inches, 25 Liter, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/df/df0446e4.jpg",
+          "src": "/images/products/packs-and-bags/amazonbasics-amazonbasics-lightweight-packable-hiking-travel-day-pack-backpack-17-5-x-17-5-x-11-5-inches-25-liter-red-b0/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/df/df0446e4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B01AIVT5M4"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B07GLK95HP",
+      "fetchedAt": "2026-07-10T13:33:40.786Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "abo-b07glk95hp",
+        "handle": "eono-eono-essentials-waterproof-ultralight-hiking-backpack-with-internal-frame-and-breathable-mesh-back-camo-65-liters-b07glk95hp",
+        "name": "Eono Essentials Waterproof, Ultralight Hiking Backpack with Internal Frame and Breathable Mesh Back (Camo, 65 Liters)",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Packs & Bags",
+        "price": 224.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Con l'accesso della bottiglia d'acqua su entrambi i lati e lo spazio per una vescica di idratazione da 3 litri, questo zaino rende facile rimanere idratati sia che tu stia correndo, in bicicletta o camminando",
+        "description": "Un marchio di lifestyle con la missione di creare una vasta gamma di prodotti tecnologici all'avanguardia, consentendo alle persone di sfruttare al meglio una moltitudine di attività diverse. Riteniamo che i prodotti innovativi debbano essere accessibili, offrendo al contempo un eccellente rapporto qualità-prezzo. E' proprio questo che fa l'essenziale.",
+        "specs": [
+          "Con l'accesso della bottiglia d'acqua su entrambi i lati e lo spazio per una vescica di idratazione da 3 litri, questo zaino rende facile rimanere idratati sia che tu stia correndo, in bicicletta o camminando",
+          "The main compartment offers a generous65L capacity to carry whatever you need when you're out and about, while the range of exterior pockets are perfect as quick access compartments for small accessories",
+          "La cintura anca ti assicura di portare sempre con te il tuo zaino in tutta comodità, raddoppiandolo anche come pratico contenitore per telefoni cellulari e fotocamere",
+          "A soli 1,5 kg, questo pacchetto non ti appesantisce. È realizzato in materiale leggero ma resistente allo strappo e presenta cuciture resistenti e cerniere rinforzate",
+          "Il regalo perfetto per l'avventuriero all'aria aperta nella tua vita: super-funzionale, elegante e l'accessorio ideale per chi ama viaggiare"
+        ],
+        "sourceUrl": "https://www.amazon.it/dp/B07GLK95HP",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07GLK95HP"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07glk95hp-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 224.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07GLK95HP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie/Attività ricreative all'aperto/Camping e outdoor/Zaini e borse/Zaini da hiking"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "24 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "3.302965609284 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6629e8e.jpg",
+          "alt": "Eono Essentials Waterproof, Ultralight Hiking Backpack with Internal Frame and Breathable Mesh Back (Camo, 65 Liters)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6629e8e.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-essentials-waterproof-ultralight-hiking-backpack-with-internal-frame-and-breathable-mesh-back-camo-65-liters-b/main.webp",
+          "width": 1140,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6629e8e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/868da1d6.jpg",
+          "alt": "Eono Essentials Waterproof, Ultralight Hiking Backpack with Internal Frame and Breathable Mesh Back (Camo, 65 Liters)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/868da1d6.jpg",
+          "src": "/images/products/packs-and-bags/eono-eono-essentials-waterproof-ultralight-hiking-backpack-with-internal-frame-and-breathable-mesh-back-camo-65-liters-b/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/868da1d6.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07GLK95HP"
+    }
+  ]
+}

@@ -1,0 +1,2410 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Hike & Explore",
+  "categorySlug": "hike-and-explore",
+  "importedAt": "2026-07-10T13:33:46.762Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07DWD8HZG",
+      "fetchedAt": "2026-07-10T13:33:37.767Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07dwd8hzg",
+        "handle": "find-find-men-s-hiking-style-hi-top-suede-look-trainers-b07dwd8hzg",
+        "name": "find. Men's Hiking Style Hi-Top Suede-Look Trainers",
+        "brand": "find.",
+        "vendor": "find.",
+        "category": "Hike & Explore",
+        "price": 222.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#242124"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07DWD8HZG",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07DWD8HZG"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07dwd8hzg-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 222.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07DWD8HZG"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SHOES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Shoes/Men's Shoes/Fashion & Athletic Trainers/Fashion Trainers"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hi-Top Trainers"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/4631b142.jpg",
+          "alt": "find. Men's Hiking Style Hi-Top Suede-Look Trainers",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/4631b142.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-hiking-style-hi-top-suede-look-trainers-b07dwd8hzg/main.webp",
+          "width": 1224,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/4631b142.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c94b195b.jpg",
+          "alt": "find. Men's Hiking Style Hi-Top Suede-Look Trainers",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c94b195b.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-hiking-style-hi-top-suede-look-trainers-b07dwd8hzg/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c94b195b.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07DWD8HZG"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B0869NJ5R7",
+      "fetchedAt": "2026-07-10T13:33:38.229Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b0869nj5r7",
+        "handle": "centrino-centrino-men-s-s5530-olive-hiking-shoes-6-uk-40-eu-7-us-s5530-01-b0869nj5r7",
+        "name": "Centrino Men's S5530 Olive Hiking Shoes-6 UK (40 EU) (7 US) (S5530-01)",
+        "brand": "Centrino",
+        "vendor": "Centrino",
+        "category": "Hike & Explore",
+        "price": 241.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3B3121"
+        ],
+        "shortDescription": "आउटर मटीरियल: सिंथेटिक",
+        "description": "",
+        "specs": [
+          "आउटर मटीरियल: सिंथेटिक",
+          "क्लोज़र टाइप: स्लिप ऑन",
+          "हील टाइप: कोन हील",
+          "हील्स की ऊंचाई: 2.5 सेंटीमीटर",
+          "टो स्टाइल: पॉइंटेड टो",
+          "वारंटी टाइप: निर्माता",
+          "वारंटी विवरण: 90 दिन",
+          "Outer Material: Synthetic"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B0869NJ5R7",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B0869NJ5R7"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0869nj5r7-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 241.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0869NJ5R7"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SHOES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Shoes/Men's Shoes/Sports & Outdoor Shoes/Trekking & Hiking Footwear"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hiking Shoes"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb6a39b6.jpg",
+          "alt": "Centrino Men's S5530 Olive Hiking Shoes-6 UK (40 EU) (7 US) (S5530-01)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb6a39b6.jpg",
+          "src": "/images/products/hike-and-explore/centrino-centrino-men-s-s5530-olive-hiking-shoes-6-uk-40-eu-7-us-s5530-01-b0869nj5r7/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb6a39b6.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B0869NJ5R7"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B01JGHHFXM",
+      "fetchedAt": "2026-07-10T13:33:38.586Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b01jghhfxm",
+        "handle": "amazonbasics-amazonbasics-pillow-rest-single-size-premium-airbed-with-built-in-air-pump-eu-doble-grey-b01jghhfxm",
+        "name": "AmazonBasics Pillow Rest Single Size Premium Airbed with Built in Air Pump (EU) Doble grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Hike & Explore",
+        "price": 155.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B01JGHHFXM",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B01JGHHFXM"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b01jghhfxm-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 155.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B01JGHHFXM"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "AIR_MATTRESS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Cooking & Dining | /Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Air Beds"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "18.110236202 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "59.842519624 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "79.921259761 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "18.23002444478 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd242cef.jpg",
+          "alt": "AmazonBasics Pillow Rest Single Size Premium Airbed with Built in Air Pump (EU) Doble grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd242cef.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-pillow-rest-single-size-premium-airbed-with-built-in-air-pump-eu-doble-grey-b01jghhfxm/main.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd242cef.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d702a316.jpg",
+          "alt": "AmazonBasics Pillow Rest Single Size Premium Airbed with Built in Air Pump (EU) Doble grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d702a316.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-pillow-rest-single-size-premium-airbed-with-built-in-air-pump-eu-doble-grey-b01jghhfxm/gallery-1.webp",
+          "width": 920,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d702a316.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B01JGHHFXM"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07FL1HYLZ",
+      "fetchedAt": "2026-07-10T13:33:38.805Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07fl1hylz",
+        "handle": "find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-8-5-b07fl1hylz",
+        "name": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 8.5",
+        "brand": "find.",
+        "vendor": "find.",
+        "category": "Hike & Explore",
+        "price": 76.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3E322C"
+        ],
+        "shortDescription": "Designed in Europe - please refer to size chart for specific measurements to achieve the perfect fit",
+        "description": "",
+        "specs": [
+          "Designed in Europe - please refer to size chart for specific measurements to achieve the perfect fit",
+          "An Amazon Brand"
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B07FL1HYLZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FL1HYLZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fl1hylz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 76.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FL1HYLZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BOOT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Men/Shoes/Outdoor/Trekking & Hiking/Shoes | /Categories/Men/Clothing"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Borg Lined Hiker"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg",
+          "alt": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 8.5",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg",
+          "src": "/images/products/hike-and-explore/find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-8-5-b07fl1hylz/main.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg",
+          "alt": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 8.5",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg",
+          "src": "/images/products/hike-and-explore/find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-8-5-b07fl1hylz/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FL1HYLZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07FL1HYLY",
+      "fetchedAt": "2026-07-10T13:33:38.836Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07fl1hyly",
+        "handle": "find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-7-5-b07fl1hyly",
+        "name": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 7.5",
+        "brand": "find.",
+        "vendor": "find.",
+        "category": "Hike & Explore",
+        "price": 76.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3E322C"
+        ],
+        "shortDescription": "Designed in Europe - please refer to size chart for specific measurements to achieve the perfect fit",
+        "description": "",
+        "specs": [
+          "Designed in Europe - please refer to size chart for specific measurements to achieve the perfect fit",
+          "An Amazon Brand"
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B07FL1HYLY",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FL1HYLY"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07fl1hyly-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 76.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07FL1HYLY"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BOOT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Men/Shoes/Outdoor/Trekking & Hiking/Shoes | /Categories/Men/Clothing"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Borg Lined Hiker"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg",
+          "alt": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 7.5",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg",
+          "src": "/images/products/hike-and-explore/find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-7-5-b07fl1hyly/main.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f2dec91.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg",
+          "alt": "Amazon Brand - find. Borg Lined Hiker Low Rise Hiking Shoes, Brown), US 7.5",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg",
+          "src": "/images/products/hike-and-explore/find-amazon-brand-find-borg-lined-hiker-low-rise-hiking-shoes-brown-us-7-5-b07fl1hyly/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e22bacb6.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07FL1HYLY"
+    },
+    {
+      "sourceUrl": "https://www.amazon.es/dp/B07BWJRVSZ",
+      "fetchedAt": "2026-07-10T13:33:39.050Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07bwjrvsz",
+        "handle": "eono-eono-essentials-calcetines-de-senderismo-y-trekking-de-lana-merino-para-hombre-y-mujer-paquete-de-2-uds-tallas-47-50-gris-negro-b07bwjrvsz",
+        "name": "Eono Essentials – Calcetines de senderismo y trekking de lana merino para hombre y mujer (paquete de 2 uds.), tallas 47-50, Gris-Negro",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Hike & Explore",
+        "price": 194.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Calcetines de trekking (2 pares) con una mezcla de fibras de lana merino y acrílico, que además de ser resistentes ofrecen un tacto palpablemente suave, aun en excursiones largas y extenuantes. Son ideales para senderismo, viajes con mochila, escalada y otros deportes al aire libre. La lana merino ayuda a mantener los pies calientes, se seca con rapidez y posee propiedades antibacterianas (hasta más ver, algodón).",
+        "description": "",
+        "specs": [
+          "Calcetines de trekking (2 pares) con una mezcla de fibras de lana merino y acrílico, que además de ser resistentes ofrecen un tacto palpablemente suave, aun en excursiones largas y extenuantes. Son ideales para senderismo, viajes con mochila, escalada y otros deportes al aire libre. La lana merino ayuda a mantener los pies calientes, se seca con rapidez y posee propiedades antibacterianas (hasta más ver, algodón).",
+          "Sus protecciones reforzadas en el talón y los dedos te ayudan a librarte de las molestas ampollas, en especial en la zona del talón, que puede resultar particularmente vulnerable. La costura que no ejerce presión de la parte superior de los dedos reduce el abultamiento y proporciona mayor espacio para que el pie se contonee y se mueva para ofrecer una mayor comodidad durante caminatas largas por sendas serpenteantes.",
+          "Para las zonas de contacto de la parte superior del pie y la espinilla se utilizan almohadillas antipresión, que reducen la presión del calzado y mantienen la transpirabilidad del material. El material amortiguador reduce el impacto de cada paso para hacer de las rutas mochila a cuestas y el senderismo actividades más cómodas y menos fatigantes (y echar una carrera hasta la cima con un amigo será mucho más divertido).",
+          "Encuentra tu talla perfecta: los calcetines de trekking unisex de Eono Essentials están disponibles en 4 tallas diferentes: Reino Unido 3-5/UE 35-38, Reino Unido 6-8/UE 39-42, Reino Unido 9-12/UE 43-46 y Reino Unido 13-16/UE 47-50, y en elegantes tonos negro y gris para combinarlos fácilmente con tus demás prendas para actividades al aire libre.",
+          "Siéntete bien con lo que llevas en los pies: los calcetines de trekking de Eono Essential se fabrican en exclusiva en Europa para garantizar los más altos estándares sociales, materiales y de producción. Fabricados con un 67 % de acrílico, un 20 % de poliamida un 11 % de lana merino y un 2 % de elastano. Fáciles de mantener. Pueden lavarse a máquina."
+        ],
+        "sourceUrl": "https://www.amazon.es/dp/B07BWJRVSZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07BWJRVSZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07bwjrvsz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 194.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "ES"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07BWJRVSZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías | /Categorías/Ocio al aire libre/Ropa/Hombre/Calcetines | /Categorías/Ocio al aire libre/Ropa/Mujer/Calcetines"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "2.75 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3.93 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "10.23 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.3196702799 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/53adb2fe.jpg",
+          "alt": "Eono Essentials – Calcetines de senderismo y trekking de lana merino para hombre y mujer (paquete de 2 uds.), tallas 47-50, Gris-Negro",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/53adb2fe.jpg",
+          "src": "/images/products/hike-and-explore/eono-eono-essentials-calcetines-de-senderismo-y-trekking-de-lana-merino-para-hombre-y-mujer-paquete-de-2-uds-tallas-47-5/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/53adb2fe.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9e5723df.jpg",
+          "alt": "Eono Essentials – Calcetines de senderismo y trekking de lana merino para hombre y mujer (paquete de 2 uds.), tallas 47-50, Gris-Negro",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9e5723df.jpg",
+          "src": "/images/products/hike-and-explore/eono-eono-essentials-calcetines-de-senderismo-y-trekking-de-lana-merino-para-hombre-y-mujer-paquete-de-2-uds-tallas-47-5/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9e5723df.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07BWJRVSZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B0869NKQ44",
+      "fetchedAt": "2026-07-10T13:33:39.096Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b0869nkq44",
+        "handle": "centrino-centrino-men-s-s5532-brown-hiking-shoes-8-uk-42-eu-9-us-s5532-01-b0869nkq44",
+        "name": "Centrino Men's S5532 Brown Hiking Shoes-8 UK (42 EU) (9 US) (S5532-01)",
+        "brand": "Centrino",
+        "vendor": "Centrino",
+        "category": "Hike & Explore",
+        "price": 186.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#6F4E37"
+        ],
+        "shortDescription": "आउटर मटीरियल: सिंथेटिक",
+        "description": "",
+        "specs": [
+          "आउटर मटीरियल: सिंथेटिक",
+          "क्लोज़र टाइप: लेस-अप",
+          "हील टाइप: कोन हील",
+          "हील्स की ऊंचाई: 2.5 सेंटीमीटर",
+          "टो स्टाइल: पॉइंटेड टो",
+          "वारंटी टाइप: निर्माता",
+          "वारंटी विवरण: 90 दिन",
+          "Outer Material: Synthetic"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B0869NKQ44",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B0869NKQ44"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0869nkq44-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 186.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0869NKQ44"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SHOES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Shoes/Men's Shoes/Sports & Outdoor Shoes/Trekking & Hiking Footwear"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Hiking Shoes"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "0 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5044e28.jpg",
+          "alt": "Centrino Men's S5532 Brown Hiking Shoes-8 UK (42 EU) (9 US) (S5532-01)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5044e28.jpg",
+          "src": "/images/products/hike-and-explore/centrino-centrino-men-s-s5532-brown-hiking-shoes-8-uk-42-eu-9-us-s5532-01-b0869nkq44/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5044e28.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b48aa4d.jpg",
+          "alt": "Centrino Men's S5532 Brown Hiking Shoes-8 UK (42 EU) (9 US) (S5532-01)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b48aa4d.jpg",
+          "src": "/images/products/hike-and-explore/centrino-centrino-men-s-s5532-brown-hiking-shoes-8-uk-42-eu-9-us-s5532-01-b0869nkq44/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b48aa4d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B0869NKQ44"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07Y5SLSKB",
+      "fetchedAt": "2026-07-10T13:33:39.261Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07y5slskb",
+        "handle": "sumade-sumade-unisex-lightweight-outdoor-warm-touchscreen-waterproof-windproof-running-driving-cycling-hiking-gloves-black-l-b07y5slskb",
+        "name": "SuMade Unisex Lightweight Outdoor Warm Touchscreen Waterproof Windproof Running Driving Cycling Hiking Gloves (Black, L)",
+        "brand": "SuMade",
+        "vendor": "SuMade",
+        "category": "Hike & Explore",
+        "price": 156.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B07Y5SLSKB",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07Y5SLSKB"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07y5slskb-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 156.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07Y5SLSKB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ACCESSORY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories | /Categories/Sports Apparel/Men/Running/Gloves"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08754671.jpg",
+          "alt": "SuMade Unisex Lightweight Outdoor Warm Touchscreen Waterproof Windproof Running Driving Cycling Hiking Gloves (Black, L)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08754671.jpg",
+          "src": "/images/products/hike-and-explore/sumade-sumade-unisex-lightweight-outdoor-warm-touchscreen-waterproof-windproof-running-driving-cycling-hiking-gloves-bla/main.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08754671.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07Y5SLSKB"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07GN2GG77",
+      "fetchedAt": "2026-07-10T13:33:39.306Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07gn2gg77",
+        "handle": "umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpacking-hiking-camping-traveling-green-b07gn2gg77",
+        "name": "Umi Ultralight Inflatable Camping Pillow, Green",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "Hike & Explore",
+        "price": 247.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "ERGONOMIC DESIGN: Neck and spine support, comfortable healthy fabric,sleeping well and leaving behind all the fatigues",
+        "description": "Inflating Travel Pillows with storage bag (only 4 x 2.6 inches), inflates to 17 x 13 x 5.5 inches, contoured to cradle your head and support your neck. Weighs only 2.8oz (80g), easy to pack into the carry pouch (included), ultralight camp gear perfect for backpacking, hiking, camping and traveling. 80% Polyester, 20% TPU, soft and durable material designed with an ergonomic profile. Slip resist air travel pillow ensures you have a good sleep.",
+        "specs": [
+          "ERGONOMIC DESIGN: Neck and spine support, comfortable healthy fabric,sleeping well and leaving behind all the fatigues",
+          "EASY STORE AND PORTABLE: Lightweight and compact with storage bag,you can bring wherever you are",
+          "QUICK INFLATE AND DEFLATED: Unique two-layer one way valve makes you to inflate in 3-5 breaths. The upper layer valve is for air in only, no air out when inflating",
+          "NONSKID DESIGN: Keep contacting most of the surface and can't move when you are sleeping"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07GN2GG77",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07GN2GG77"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07gn2gg77-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 247.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07GN2GG77"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BODY_POSITIONER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Accessories/Travel Accessories/Travel Pillows"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "17 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/588ac6e1.jpg",
+          "alt": "UMI Inflatable Camping Pillow, Ultralight 80 Gram, Soft Fabric, Ergonomic Design，with Storage Bag Portable for Backpacking, Hiking, Camping, Traveling - Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/588ac6e1.jpg",
+          "src": "/images/products/hike-and-explore/umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpack/main.webp",
+          "width": 1500,
+          "height": 1500,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/588ac6e1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b065772.jpg",
+          "alt": "UMI Inflatable Camping Pillow, Ultralight 80 Gram, Soft Fabric, Ergonomic Design，with Storage Bag Portable for Backpacking, Hiking, Camping, Traveling - Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b065772.jpg",
+          "src": "/images/products/hike-and-explore/umi-umi-inflatable-camping-pillow-ultralight-80-gram-soft-fabric-ergonomic-design-with-storage-bag-portable-for-backpack/gallery-1.webp",
+          "width": 1200,
+          "height": 960,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b065772.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07GN2GG77"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B074ZRX6GK",
+      "fetchedAt": "2026-07-10T13:33:39.322Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b074zrx6gk",
+        "handle": "find-find-men-s-boots-for-hiking-with-lace-up-eyelets-b074zrx6gk",
+        "name": "find. Men's Boots for Hiking with Lace-Up Eyelets",
+        "brand": "find.",
+        "vendor": "find.",
+        "category": "Hike & Explore",
+        "price": 26.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Gum rubber sole",
+        "description": "",
+        "specs": [
+          "Gum rubber sole"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B074ZRX6GK",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B074ZRX6GK"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b074zrx6gk-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 26.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B074ZRX6GK"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SHOES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Shoes/Men's Shoes/Fashion & Athletic Trainers/Sports & Outdoor Shoes/Trekking & Hiking Footwear"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Ankle Boots"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4eba8be.jpg",
+          "alt": "find. Men's Boots for Hiking with Lace-Up Eyelets",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4eba8be.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-boots-for-hiking-with-lace-up-eyelets-b074zrx6gk/main.webp",
+          "width": 1231,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4eba8be.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f33e3c91.jpg",
+          "alt": "find. Men's Boots for Hiking with Lace-Up Eyelets",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f33e3c91.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-boots-for-hiking-with-lace-up-eyelets-b074zrx6gk/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f33e3c91.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B074ZRX6GK"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07PZCJGF6",
+      "fetchedAt": "2026-07-10T13:33:40.160Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07pzcjgf6",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-rain-coat-with-pant-black-large-b07pzcjgf6",
+        "name": "Amazon Brand - Solimo Water Resistant Polyester Rain Coat with Pant, Black, Large",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Hike & Explore",
+        "price": 22.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "ഈടുറ്റതും വാട്ടർ റെസിസ്റ്റന്‍റുമായ 200 GSM പോളിസ്റ്റർ മെറ്റീരിയലിൽ നിന്ന് നിർമ്മിച്ചത്",
+        "description": "",
+        "specs": [
+          "ഈടുറ്റതും വാട്ടർ റെസിസ്റ്റന്‍റുമായ 200 GSM പോളിസ്റ്റർ മെറ്റീരിയലിൽ നിന്ന് നിർമ്മിച്ചത്",
+          "സിപ്പറിനടിയിലുള്ള ഓവർലേ ഫ്ലാപ്പ് വെള്ളം കുരുക്കുന്നത് തടയുന്നു",
+          "മുൻപിലും പുറകിലും പ്രതിഫലിക്കുന്ന വരകൾ കുറഞ്ഞ വെളിച്ചത്തിൽ യാത്ര ചെയ്യുമ്പോൾ സുരക്ഷ ഉറപ്പാക്കുന്നു",
+          "ദൈനംദിന അവശ്യവസ്തുക്കൾ കൊണ്ടുപോകുന്നതിനുള്ള ഫ്രണ്ട് പോക്കറ്റുകൾ",
+          "സുഖപ്രദമായ ഫിറ്റിനായി കൈത്തണ്ടയിലെ ഇലാസ്റ്റിക് എൻക്ലോഷർ",
+          "ലീക്ക് പ്രൂഫ് സ്റ്റിച്ചിംഗ്",
+          "എളുപ്പത്തിൽ സൂക്ഷിക്കാനായി സിപ്പർ ബാഗിനൊപ്പം ലഭ്യമാണ്",
+          "ഹൂഡിന് ചെറിയ ബാക്ക് പൗച്ച് ലഭ്യമാണ്"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07PZCJGF6",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07PZCJGF6"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07pzcjgf6-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 22.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PZCJGF6"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Camping & Hiking/Clothing/Men/Jackets/Waterproof Jackets"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Rain Coat"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c6dfd96.jpg",
+          "alt": "Amazon Brand - Solimo Water Resistant Polyester Rain Coat with Pant, Black, Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c6dfd96.jpg",
+          "src": "/images/products/hike-and-explore/amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-rain-coat-with-pant-black-large-b07pzcjgf6/main.webp",
+          "width": 738,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c6dfd96.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4fa2afe.jpg",
+          "alt": "Amazon Brand - Solimo Water Resistant Polyester Rain Coat with Pant, Black, Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4fa2afe.jpg",
+          "src": "/images/products/hike-and-explore/amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-rain-coat-with-pant-black-large-b07pzcjgf6/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4fa2afe.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07PZCJGF6"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B08CZSXJQZ",
+      "fetchedAt": "2026-07-10T13:33:40.385Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b08czsxjqz",
+        "handle": "dsource-dsource-unisex-copper-athletic-cushion-crew-socks-for-hiking-travel-1-pair-white-large-b08czsxjqz",
+        "name": "Dsource Unisex Copper Athletic Cushion Crew Socks for Hiking Travel 1 Pair White Large",
+        "brand": "Dsource",
+        "vendor": "Dsource",
+        "category": "Hike & Explore",
+        "price": 197.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#f2f0ea"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B08CZSXJQZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B08CZSXJQZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08czsxjqz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 197.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08CZSXJQZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ACCESSORY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e1/e1ef99d7.jpg",
+          "alt": "Dsource Unisex Copper Athletic Cushion Crew Socks for Hiking Travel 1 Pair White Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e1/e1ef99d7.jpg",
+          "src": "/images/products/hike-and-explore/dsource-dsource-unisex-copper-athletic-cushion-crew-socks-for-hiking-travel-1-pair-white-large-b08czsxjqz/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e1/e1ef99d7.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B08CZSXJQZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07Q2VTC3R",
+      "fetchedAt": "2026-07-10T13:33:40.426Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07q2vtc3r",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-poncho-blue-and-red-free-size-b07q2vtc3r",
+        "name": "Amazon Brand - Solimo Water Resistant Polyester Poncho, Blue and Red, Free Size",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Hike & Explore",
+        "price": 33.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a",
+          "#a7342f"
+        ],
+        "shortDescription": "Made from 100 GSM Polyester fabric",
+        "description": "",
+        "specs": [
+          "Made from 100 GSM Polyester fabric",
+          "Light weight",
+          "Easy to wear even over a backpack",
+          "Water-resistant and suitable for outdoor adventures",
+          "Package contents: 1 free size poncho in a combination of red and blue color"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07Q2VTC3R",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07Q2VTC3R"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07q2vtc3r-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 33.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07Q2VTC3R"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Camping & Hiking/Waterproofing & Cleaning"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Rain Coat"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f5f755c.jpg",
+          "alt": "Amazon Brand - Solimo Water Resistant Polyester Poncho, Blue and Red, Free Size",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f5f755c.jpg",
+          "src": "/images/products/hike-and-explore/amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-poncho-blue-and-red-free-size-b07q2vtc3r/gallery-1.webp",
+          "width": 945,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6f5f755c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/acfc851e.jpg",
+          "alt": "Amazon Brand - Solimo Water Resistant Polyester Poncho, Blue and Red, Free Size",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/acfc851e.jpg",
+          "src": "/images/products/hike-and-explore/amazon-brand-solimo-amazon-brand-solimo-water-resistant-polyester-poncho-blue-and-red-free-size-b07q2vtc3r/main.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/acfc851e.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07Q2VTC3R"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B07HNWBT63",
+      "fetchedAt": "2026-07-10T13:33:40.532Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07hnwbt63",
+        "handle": "eono-bastoncini-da-trekking-regolabili-eono-essentials-bastoncini-telescopici-leggeri-antiurto-in-fibra-di-carbonio-da-passeggio-e-da-corsa-con-chiusura-rapida-4-accessori-stagione-terreno-b07hnwbt63",
+        "name": "Bastoncini da trekking regolabili Eono Essentials Bastoncini telescopici, leggeri, antiurto, in fibra di carbonio, da passeggio e da corsa con chiusura rapida, 4 accessori stagione / terreno",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Hike & Explore",
+        "price": 51.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Muoversi più velocemente e più con meno sforzo: Fatto da Shock assorbente, Ultralight Carbon materiale in fibra, che riduce al minimo l'impatto sulle articolazioni e assorbe alcun rumore. Pesi solo 7.9 oz modo si riduce l'affaticamento del braccio che permette di spostare più rapido e andare il miglio supplementare esercitando nel contempo meno energia. Indistruttibile design in grado di resistere il più impegnativo viaggi backpacking.",
+        "description": "Maniglia: EVA Modulo Albero: 80% di carbonio, 3k superficie Tip: Tungsteno palo d'acciaio di estensione: 24.4 '' - 53.14 '' / 62-135cm Peso: 226g x 2 della confezione 1x paio Contenuto Eono bastoncini da trekking 2x Cesti di fango Cesti 2x neve 2x Piedini in gomma",
+        "specs": [
+          "Muoversi più velocemente e più con meno sforzo: Fatto da Shock assorbente, Ultralight Carbon materiale in fibra, che riduce al minimo l'impatto sulle articolazioni e assorbe alcun rumore. Pesi solo 7.9 oz modo si riduce l'affaticamento del braccio che permette di spostare più rapido e andare il miglio supplementare esercitando nel contempo meno energia. Indistruttibile design in grado di resistere il più impegnativo viaggi backpacking.",
+          "UN FORMATO MISURA TUTTI: Quick Lock tecnologia permette all'utente di regolare la lunghezza del Polo rapidamente e facilmente Tenendo saldamente la sua posizione. Perfect Fit per brevi o uomini alti, donne e bambini. Fornisce i benefici per gli anziani e quelli che trasportano il peso extra. Retrattile da 24,4 '' a 53.14 '', il che rende Eono Bastoni Trekking uno dei più versatili e compatti della sua categoria.",
+          "Massimo comfort: Regola Anti-Slip Grip alla mano, assorbe il sudore, e mantenere le mani fresco e asciutto durante le lunghe escursioni distanza. Aria ventilata, imbottita in più, cinturini regolabili forniscono tutti i comfort giorno. Il manicotto espanso esteso ha creste per gestire facilmente tornanti e bruschi cambiamenti di terreno.",
+          "ALL TERRAIN, TUTTE LE CONDIZIONI: Da scalare le montagne di ghiaccio per un facile Urbano Walk, Heavy Duty 4 Accessori stagione e carburo di tungsteno punta sarà non vi deluderà. Gomma termoplastica Consigli Fortemente allegare al Personale in modo che non sarà perso in neve, fango o quando Snagged.",
+          "Aumenta il tuo PIEDE STAMPA! Eono ergonomici Trekking polacchi (Set di 2) vi darà una ragione per aumentare i passaggi da seguire. Aiuta a prevenire infortunio al ginocchio, sostenere il peso supplementare, e camminare comodamente con questi poli trekking. Che tu sia un principiante o un escursionista esperto, questi poli a prezzi accessibili forniscono tanti benefici che non si può perdere! Prendere un paio e colpire i sentieri di oggi!"
+        ],
+        "sourceUrl": "https://www.amazon.it/dp/B07HNWBT63",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07HNWBT63"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07hnwbt63-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 51.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07HNWBT63"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "WALKING_STICK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie/Attività ricreative all'aperto/Camping e outdoor/Bastoncini da trekking"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Fibra di Carbonio"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7458127.jpg",
+          "alt": "Bastoncini da trekking regolabili Eono Essentials Bastoncini telescopici, leggeri, antiurto, in fibra di carbonio, da passeggio e da corsa con chiusura rapida, 4 accessori stagione / terreno",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7458127.jpg",
+          "src": "/images/products/hike-and-explore/eono-bastoncini-da-trekking-regolabili-eono-essentials-bastoncini-telescopici-leggeri-antiurto-in-fibra-di-carbonio-da-p/main.webp",
+          "width": 1000,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7458127.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07HNWBT63"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07XYP4TMM",
+      "fetchedAt": "2026-07-10T13:33:40.568Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07xyp4tmm",
+        "handle": "umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-chocolate-b07xyp4tmm",
+        "name": "UMI Essentials Light Weight Down Feather Throw Sport Blanket,127 * 178cm,Chocolate",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "Hike & Explore",
+        "price": 212.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Size:172×178cm.Presented in a brand new PE bag.",
+        "description": "Our company specializes in down/feather or other material bedding. We currently offer down/feather pillows, quilts or blankets, weighted blankets, etc.",
+        "specs": [
+          "Size:172×178cm.Presented in a brand new PE bag.",
+          "Lightweight Filled with 30% down and 70% down and feather fiber.",
+          "Sewn through baffle box construction prevents down filling from shifting",
+          "For easy cleaning, machine-wash in a large-capacity washer and tumble dry on low (do not bleach)",
+          "We are Amazon Licensed Brand.Tested for harmful substances according to Oeko-Tex Standard 100, down is certified to RDS (Responsible Down Standard)-a leading standard for animal welfare in down and feathers,no live-plucking and really ecological product"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07XYP4TMM",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07XYP4TMM"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07xyp4tmm-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 212.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07XYP4TMM"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HOME"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Blankets"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.984160358 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16bab64a.jpg",
+          "alt": "UMI Essentials Light Weight Down Feather Throw Sport Blanket,127 * 178cm,Chocolate",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16bab64a.jpg",
+          "src": "/images/products/hike-and-explore/umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-chocolate-b07xyp4tmm/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16bab64a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/eeac0bae.jpg",
+          "alt": "UMI Essentials Light Weight Down Feather Throw Sport Blanket,127 * 178cm,Chocolate",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/eeac0bae.jpg",
+          "src": "/images/products/hike-and-explore/umi-umi-essentials-light-weight-down-feather-throw-sport-blanket-127-178cm-chocolate-b07xyp4tmm/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/eeac0bae.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07XYP4TMM"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B08DNY464N",
+      "fetchedAt": "2026-07-10T13:33:40.579Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b08dny464n",
+        "handle": "molemsx-molemsx-face-bandana-ear-loops-face-hiking-scarf-sun-uv-face-balaclava-for-men-women-summer-neck-gaiters-for-dust-wind-cycling-b08dny464n",
+        "name": "Molemsx Face Bandana Ear Loops Face Hiking Scarf Sun UV Face Balaclava for Men Women Summer Neck Gaiters for Dust Wind Cycling",
+        "brand": "Molemsx",
+        "vendor": "Molemsx",
+        "category": "Hike & Explore",
+        "price": 53.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B08DNY464N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08DNY464N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08dny464n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 53.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08DNY464N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HAT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Women/Accessories/Hats & Caps/Balaclavas"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95faf613.jpg",
+          "alt": "Molemsx Face Bandana Ear Loops Face Hiking Scarf Sun UV Face Balaclava for Men Women Summer Neck Gaiters for Dust Wind Cycling",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95faf613.jpg",
+          "src": "/images/products/hike-and-explore/molemsx-molemsx-face-bandana-ear-loops-face-hiking-scarf-sun-uv-face-balaclava-for-men-women-summer-neck-gaiters-for-dus/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95faf613.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/7949e4cf.jpg",
+          "alt": "Molemsx Face Bandana Ear Loops Face Hiking Scarf Sun UV Face Balaclava for Men Women Summer Neck Gaiters for Dust Wind Cycling",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/7949e4cf.jpg",
+          "src": "/images/products/hike-and-explore/molemsx-molemsx-face-bandana-ear-loops-face-hiking-scarf-sun-uv-face-balaclava-for-men-women-summer-neck-gaiters-for-dus/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/7949e4cf.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08DNY464N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.nl/dp/B07CGKCVXP",
+      "fetchedAt": "2026-07-10T13:33:40.759Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07cgkcvxp",
+        "handle": "bottled-joy-bottled-joy-infuser-waterfles-flip-top-bite-valve-bpa-vrije-brede-mond-100-lek-proof-sport-fruit-infuser-flessen-20oz-600ml-wit-b07cgkcvxp",
+        "name": "BOTTLED JOY Infuser Waterfles, Flip-top Bite Valve BPA-vrije brede mond 100% lek Proof Sport Fruit Infuser flessen 20oz 600ml (wit)",
+        "brand": "BOTTLED JOY",
+        "vendor": "BOTTLED JOY",
+        "category": "Hike & Explore",
+        "price": 140.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "BPA-vrij en ftalaatvrij: 100% niet-giftig voedselkwaliteitsmateriaal, FDA goedgekeurd, milieuvriendelijk, veilig om te drinken. Markeringen gemakkelijk meten van zowel ounces en milliliter.",
+        "description": "Productnaam: <br>Materiaal: Tritan <br><br>Producteigenschappen: <br>1e trede: 100% voedselveilig materiaal: Eastan Tritan, het veiligste en gezondste materiaal voor fruitinzet waterfles die 100% BPA-vrij is. 2. Bijgewerkt ontwerp: aan de onderkant openen, vruchten en water toevoegen, aan de onderkant schroeven, deksel ontgrendelen en drinken. Neemt slechts vier stappen in, dan kun je van het water genieten dat je niet nodig hebt om de zeef eruit te nemen om de vruchten te vullen. Houdt elke stap schoon en schoon. 3. Flip-, bijt- en bijtstuk: uitklapbare tuit zorgt voor een snellere stroom dan andere flessen en morst niet (lekvrij). 4. Grote vierkante hoofddouche, 24 x 24 cm, Groot mondontwerp: eenvoudig toe te voegen aan ijs en schoon. 5. Draagbaar en gemakkelijk te dragen: de handgreep met lussen maakt het mogelijk om hem eenvoudig aan een pak te klemmen of comfortabel in de kroon van je vinger te dragen, met slechts een vinger op te pakken (belangrijk als je handen vol zijn). Hij is gemakkelijk te dragen en kan ook aan tassen en wanden worden opgehangen. 6. Gemakkelijk te reinigen en vaatwasserbestendig: alle onderdelen zijn vaatwasserbestendig. 7. Vele toepassingen: hij is groot genoeg (600 ml 20oz) om je water de hele dag door te houden als je in de sportschool, in de praktijk, tijdens het wandelen, yoga, kamperen, lopen, fietsen, joggen, buiten of andere sporten bent. <br><br>Gebruik: <br>Open de onderkant. <br>2. Voeg vruchten toe. <br>3. Voeg water toe. <br>4. Schroef aan de onderkant. <br>5. Deksel ontgrendelen en drinken. <br><br>Omvang van de levering: <br>- <br><br>Opmerking: <br>- <br>- <br>",
+        "specs": [
+          "BPA-vrij en ftalaatvrij: 100% niet-giftig voedselkwaliteitsmateriaal, FDA goedgekeurd, milieuvriendelijk, veilig om te drinken. Markeringen gemakkelijk meten van zowel ounces en milliliter.",
+          "Voeg Fruit toe aan Bottom Design: Minder stappen, schoon en netjes om je drankje te drinken. Open de bodem, voeg fruit en water toe, schroef op de bodem, ontgrendel het deksel en drink. Het duurt slechts vier stappen, dan kunt u genieten van het water. U hoeft de zeef niet uit te nemen om de vruchten te vullen.",
+          "Meer Gebruik: Deze fles kan meer worden gebruikt dan alleen een fruitinfuser waterflessen. Gebruik het om thee, gemengde dranken te maken of verwijder de zeef om een ​​20 oz sportwaterfles te hebben. Voeg kers, olijf, aardbei, Kiwi, Avocado, citroen, bosbessen, komkommer, framboos, watermeloen, gember, grapefruit, meloen of munt toe aan uw drankinfusies.",
+          "Lekvrij en morsbestendig: geschikt voor gebruik in de auto, ergonomische flip-cap, taps toelopende tuit. Lekvrije flipdop en stevig schroefdeksel.",
+          "Eenvoudig vast te houden en mee te nemen: slanke vorm past in de hand en de meeste flessenhouders. Het is super handig met een stevige en sterke hoepel grips. Dankzij de geïntegreerde lusgreep kun je een hoepel eenvoudig vastklemmen of met de boef van een vinger dragen."
+        ],
+        "sourceUrl": "https://www.amazon.nl/dp/B07CGKCVXP",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07CGKCVXP"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07cgkcvxp-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 140.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "NL"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07CGKCVXP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BOTTLE"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorieën/Buitenactiviteiten/Kamperen & hiking/Hydratatie/Heup- & waterflessen"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "9.67 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3.13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "3.13 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618def4f.jpg",
+          "alt": "BOTTLED JOY Infuser Waterfles, Flip-top Bite Valve BPA-vrije brede mond 100% lek Proof Sport Fruit Infuser flessen 20oz 600ml (wit)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618def4f.jpg",
+          "src": "/images/products/hike-and-explore/bottled-joy-bottled-joy-infuser-waterfles-flip-top-bite-valve-bpa-vrije-brede-mond-100-lek-proof-sport-fruit-infuser-fle/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618def4f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/864c4453.jpg",
+          "alt": "BOTTLED JOY Infuser Waterfles, Flip-top Bite Valve BPA-vrije brede mond 100% lek Proof Sport Fruit Infuser flessen 20oz 600ml (wit)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/864c4453.jpg",
+          "src": "/images/products/hike-and-explore/bottled-joy-bottled-joy-infuser-waterfles-flip-top-bite-valve-bpa-vrije-brede-mond-100-lek-proof-sport-fruit-infuser-fle/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/864c4453.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07CGKCVXP"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B08CZCMXZ6",
+      "fetchedAt": "2026-07-10T13:33:40.800Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b08czcmxz6",
+        "handle": "dsource-dsource-unisex-copper-athletic-cushion-crew-socks-for-hiking-travel-1-pair-light-gray-large-b08czcmxz6",
+        "name": "Dsource Unisex Copper Athletic Cushion Crew Socks for Hiking Travel 1 Pair Light Gray Large",
+        "brand": "Dsource",
+        "vendor": "Dsource",
+        "category": "Hike & Explore",
+        "price": 117.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B08CZCMXZ6",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08CZCMXZ6"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08czcmxz6-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 117.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08CZCMXZ6"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ACCESSORY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/057914fa.jpg",
+          "alt": "Dsource Unisex Copper Athletic Cushion Crew Socks for Hiking Travel 1 Pair Light Gray Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/057914fa.jpg",
+          "src": "/images/products/hike-and-explore/dsource-dsource-unisex-copper-athletic-cushion-crew-socks-for-hiking-travel-1-pair-light-gray-large-b08czcmxz6/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/057914fa.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08CZCMXZ6"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B0841Z4Y5F",
+      "fetchedAt": "2026-07-10T13:33:40.811Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b0841z4y5f",
+        "handle": "umi-umi-no-pull-size-adjustable-dog-harness-everyday-wearing-puppies-vest-easy-on-and-off-convenient-for-adventure-outdoor-training-hiking-walking-running-and-sporting-large-b0841z4y5f",
+        "name": "Umi. No Pull Size adjustable Dog Harness everyday wearing Puppies Vest, Easy On and off, Convenient for Adventure, Outdoor training, Hiking, Walking, Running, and Sporting, Large",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "Hike & Explore",
+        "price": 240.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B0841Z4Y5F",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0841Z4Y5F"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0841z4y5f-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 240.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0841Z4Y5F"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "PET_SUPPLIES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Dogs/Collars, Harnesses & Leads/Harnesses/Vest Harnesses"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11208d3c.jpg",
+          "alt": "Umi. No Pull Size adjustable Dog Harness everyday wearing Puppies Vest, Easy On and off, Convenient for Adventure, Outdoor training, Hiking, Walking, Running, and Sporting, Large",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11208d3c.jpg",
+          "src": "/images/products/hike-and-explore/umi-umi-no-pull-size-adjustable-dog-harness-everyday-wearing-puppies-vest-easy-on-and-off-convenient-for-adventure-outdo/main.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11208d3c.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0841Z4Y5F"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B08CZNQ78Y",
+      "fetchedAt": "2026-07-10T13:33:40.868Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b08cznq78y",
+        "handle": "dsource-dsource-unisex-copper-athletic-cushion-no-show-socks-for-hiking-travel-1-pair-dark-gray-medium-b08cznq78y",
+        "name": "Dsource Unisex Copper Athletic Cushion No Show Socks for Hiking Travel 1 Pair Dark Gray Medium",
+        "brand": "Dsource",
+        "vendor": "Dsource",
+        "category": "Hike & Explore",
+        "price": 156.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B08CZNQ78Y",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08CZNQ78Y"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08cznq78y-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 156.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08CZNQ78Y"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ACCESSORY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/65b9c698.jpg",
+          "alt": "Dsource Unisex Copper Athletic Cushion No Show Socks for Hiking Travel 1 Pair Dark Gray Medium",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/65b9c698.jpg",
+          "src": "/images/products/hike-and-explore/dsource-dsource-unisex-copper-athletic-cushion-no-show-socks-for-hiking-travel-1-pair-dark-gray-medium-b08cznq78y/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/65b9c698.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B08CZNQ78Y"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07DWFJP4D",
+      "fetchedAt": "2026-07-10T13:33:40.938Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07dwfjp4d",
+        "handle": "find-find-men-s-hiking-style-grey-9-uk-b07dwfjp4d",
+        "name": "find. Men's Hiking Style, Grey), 9 UK",
+        "brand": "find.",
+        "vendor": "find.",
+        "category": "Hike & Explore",
+        "price": 172.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#5B504F"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B07DWFJP4D",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07DWFJP4D"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07dwfjp4d-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 172.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07DWFJP4D"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SHOES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Men/Clothing | /Categories/Men/Shoes/Fashion Sneakers"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "LloydAW18Dane"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/1392f0e7.jpg",
+          "alt": "find. Men's Hiking Style, Grey), 9 UK",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/1392f0e7.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-hiking-style-grey-9-uk-b07dwfjp4d/main.webp",
+          "width": 1200,
+          "height": 706,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/1392f0e7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9f05717.jpg",
+          "alt": "find. Men's Hiking Style, Grey), 9 UK",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9f05717.jpg",
+          "src": "/images/products/hike-and-explore/find-find-men-s-hiking-style-grey-9-uk-b07dwfjp4d/gallery-1.webp",
+          "width": 923,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9f05717.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07DWFJP4D"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B085Y33SXK",
+      "fetchedAt": "2026-07-10T13:33:41.042Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b085y33sxk",
+        "handle": "eono-eono-by-amazon-camping-inflatable-travel-pillows-for-camping-sleeping-travel-accessories-neck-support-pillow-for-sleeping-on-airplane-hotel-office-and-bed-b085y33sxk",
+        "name": "Eono by Amazon Camping Inflatable Travel Pillows for Camping Sleeping Travel Accessories Neck Support Pillow for Sleeping on Airplane Hotel Office and Bed",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Hike & Explore",
+        "price": 224.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "High Comfort: Designed according to the neck and waist curve, it ensures maximum comfort and provides sufficient support for your head, neck or waist, giving you the U-shaped arc that best suits you.",
+        "description": "<br/>Have you ever experienced camping with your head on a rugged floor? <br/> <br/>Can't sleep without a pillow and can't sleep when traveling? <br/> <br/>Was your arm numb when you slept at noon in the office? <br/> <br/>Have you ever experienced back pain while working or driving?<br/> <br/>If you have the above experience, please consider our small and portable inflatable pillow. <br/> <br/>It is smaller than a can when compressed, and weighs only 1-2 eggs. <br/> <br/>You don't need to take a big pillow to go out when camping or traveling. <br/> <br/>In addition to being a sleeping pillow, it can also be used as a waist pillow to support your waist, so you can work or drive in comfort. <br/> <br/>Although it is an inflatable pillow, it is convenient to use and is not prone to leaks.<br/> <br/>This perfect \"companion\" is essential in your life and work. It is also a great choice for a gift to your family and friends, which will surely delight them.<br/>",
+        "specs": [
+          "High Comfort: Designed according to the neck and waist curve, it ensures maximum comfort and provides sufficient support for your head, neck or waist, giving you the U-shaped arc that best suits you.",
+          "Strong Durability: Polyester fiber material gives the pillow high abrasion resistance, water resistance, elasticity, high shear strength, and recyclability. The inside is treated with TPU coating. And with soft, comfortable and not sweltering surface, it can be used in all seasons.",
+          "Lightweight and Compact: When compressed, it is smaller than a can and weighs only 100grams. Fits easily in a backpack or pocket and takes up little space, making it the best choice for travel.",
+          "Easy to Use: Fully inflated by mouth with only a few blows and can deflate quickly after use. The compound pressure-sealing technology makes the seam tight and leak-proof, giving you high-quality sleep.",
+          "Perfect Living Gear: Suitable for outdoor activities such as camping, traveling, and beaches, giving you the pleasure of enjoying the scenery comfortably. Also suitable as back support in the office to relieve back pain. We will provide a satisfactory service, if you have any questions about the product, please contact us as soon as possible."
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B085Y33SXK",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B085Y33SXK"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b085y33sxk-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 224.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B085Y33SXK"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Camping Pillows"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/eddd1f53.jpg",
+          "alt": "Eono by Amazon Camping Inflatable Travel Pillows for Camping Sleeping Travel Accessories Neck Support Pillow for Sleeping on Airplane Hotel Office and Bed",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/eddd1f53.jpg",
+          "src": "/images/products/hike-and-explore/eono-eono-by-amazon-camping-inflatable-travel-pillows-for-camping-sleeping-travel-accessories-neck-support-pillow-for-sl/main.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/eddd1f53.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B085Y33SXK"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B078H7KPC6",
+      "fetchedAt": "2026-07-10T13:33:41.155Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b078h7kpc6",
+        "handle": "amazonbasics-amazonbasics-portable-camping-chair-b078h7kpc6",
+        "name": "AmazonBasics Portable Camping Chair",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Hike & Explore",
+        "price": 143.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.ca/dp/B078H7KPC6",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B078H7KPC6"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b078h7kpc6-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 143.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B078H7KPC6"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Gear/Camping & Hiking/Camping Furniture/Chairs"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/993390e7.jpg",
+          "alt": "AmazonBasics Portable Camping Chair",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/993390e7.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-portable-camping-chair-b078h7kpc6/main.webp",
+          "width": 1008,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/993390e7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0ace0e60.jpg",
+          "alt": "AmazonBasics Portable Camping Chair",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0ace0e60.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-portable-camping-chair-b078h7kpc6/gallery-1.webp",
+          "width": 1138,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0ace0e60.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B078H7KPC6"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B074YR4LR1",
+      "fetchedAt": "2026-07-10T13:33:41.162Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b074yr4lr1",
+        "handle": "amazonbasics-amazonbasics-extra-large-padded-folding-outdoor-camping-chair-with-bag-38-x-24-x-36-inches-black-b074yr4lr1",
+        "name": "AmazonBasics Extra Large Padded Folding Outdoor Camping Chair with Bag - 38 x 24 x 36 Inches, Black",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Hike & Explore",
+        "price": 221.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Padded camping chair (XL) with fully cushioned seat and back for comfort; sleek black color",
+        "description": "",
+        "specs": [
+          "Padded camping chair (XL) with fully cushioned seat and back for comfort; sleek black color",
+          "Built-in beverage-cooler pouch (hangs from armrest) for up to 4 12-ounce cans",
+          "Integrated cup holder for holding an open beverage; storage pocket for magazines and personal items",
+          "Heavy-duty steel frame provides reliable strength; collapsible, folding design; compact; folds up to fit inside most car trunks",
+          "Carry bag included for easy transport and storage; backed by an AmazonBasics limited 1-year warranty"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B074YR4LR1",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B074YR4LR1"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b074yr4lr1-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 221.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "PrimeNow"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B074YR4LR1"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Camping Furniture/Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Padded, XL"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "36 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "24 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "38 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "8.6 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80df060d.jpg",
+          "alt": "AmazonBasics Extra Large Padded Folding Outdoor Camping Chair with Bag - 38 x 24 x 36 Inches, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80df060d.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-extra-large-padded-folding-outdoor-camping-chair-with-bag-38-x-24-x-36-inches-black-b074yr4lr1/main.webp",
+          "width": 1021,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80df060d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09c38e1d.jpg",
+          "alt": "AmazonBasics Extra Large Padded Folding Outdoor Camping Chair with Bag - 38 x 24 x 36 Inches, Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09c38e1d.jpg",
+          "src": "/images/products/hike-and-explore/amazonbasics-amazonbasics-extra-large-padded-folding-outdoor-camping-chair-with-bag-38-x-24-x-36-inches-black-b074yr4lr1/gallery-1.webp",
+          "width": 1919,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09c38e1d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B074YR4LR1"
+    },
+    {
+      "sourceUrl": "https://www.amazon.nl/dp/B07TJDR216",
+      "fetchedAt": "2026-07-10T13:33:41.350Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "abo-b07tjdr216",
+        "handle": "eono-10l-ultra-lichtgewicht-rugzak-casual-daypack-voor-mannen-vrouwen-kinderen-waterbestendig-trekking-rugzak-voor-reizen-outdoor-activiteiten-b07tjdr216",
+        "name": "10L Ultra Lichtgewicht Rugzak Casual Daypack voor Mannen Vrouwen Kinderen, Waterbestendig Trekking Rugzak voor Reizen, Outdoor Activiteiten",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Hike & Explore",
+        "price": 29.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "10L Casual Daypack voor school, dagelijks reizen",
+        "description": "Eono Essentials Casual rugzak, 20 liter <br>Begin je zonnige levensstijl en geniet van het plezier van het leven met deze fantastische dagrugzak. <br>Combineer hoogwaardige materialen met trendy en innovatieve elementen, alle stijlen zijn ontwikkeld om aan je behoeften te voldoen en laten je er uniek uitzien en voelen. Elk product van het merk EONO wordt met veel liefde en passie vervaardigd. Onze genegenheid voor het leven en de omgeving inspireert ons op het avontuur van EONO.",
+        "specs": [
+          "10L Casual Daypack voor school, dagelijks reizen",
+          "Lichtgewicht en toch grote capaciteit",
+          "Duurzame ritsen",
+          "Zachte en verstelbare gevoerde schouderbanden voor demping",
+          "100% polyester."
+        ],
+        "sourceUrl": "https://www.amazon.nl/dp/B07TJDR216",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07TJDR216"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07tjdr216-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 29.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "NL"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07TJDR216"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BACKPACK"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorieën"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "10 liter kleine rugzak Casual Daypack"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "13.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "0.440924524 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc52370f.jpg",
+          "alt": "10L Ultra Lichtgewicht Rugzak Casual Daypack voor Mannen Vrouwen Kinderen, Waterbestendig Trekking Rugzak voor Reizen, Outdoor Activiteiten",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc52370f.jpg",
+          "src": "/images/products/hike-and-explore/eono-10l-ultra-lichtgewicht-rugzak-casual-daypack-voor-mannen-vrouwen-kinderen-waterbestendig-trekking-rugzak-voor-reize/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc52370f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/348ae118.jpg",
+          "alt": "10L Ultra Lichtgewicht Rugzak Casual Daypack voor Mannen Vrouwen Kinderen, Waterbestendig Trekking Rugzak voor Reizen, Outdoor Activiteiten",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/348ae118.jpg",
+          "src": "/images/products/hike-and-explore/eono-10l-ultra-lichtgewicht-rugzak-casual-daypack-voor-mannen-vrouwen-kinderen-waterbestendig-trekking-rugzak-voor-reize/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/348ae118.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07TJDR216"
+    }
+  ]
+}

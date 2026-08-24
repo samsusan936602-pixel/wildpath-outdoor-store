@@ -1,16 +1,19 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AddToCartButton } from "@/components/add-to-cart-button";
-import { SiteHeader } from "@/components/site-header";
 import { CartDrawer } from "@/components/cart-drawer";
+import { ProductGallery } from "@/components/product-gallery";
+import { ProductPurchasePanel } from "@/components/product-purchase-panel";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { findProductByHandle, formatPrice, products } from "@/lib/catalog";
+import { getEnglishShopperSpecifications } from "@/lib/customer-copy";
 import {
-  findProductByHandle,
-  formatPrice,
-  getProductPrice,
-  getProductVendor,
-  products
-} from "@/lib/catalog";
+  getExternalProductLinks,
+  getProductGalleryImages,
+  getShopperSpecificationGroups,
+  getShopperSummary,
+  getShopperTitle
+} from "@/lib/product-detail";
 
 export function generateStaticParams() {
   return products.map((product) => ({ handle: product.handle }));
@@ -24,99 +27,77 @@ export default async function ProductPage({
   const { handle } = await params;
   const product = findProductByHandle(handle);
 
-  if (!product) {
-    notFound();
-  }
+  if (!product) notFound();
 
-  const images = [...product.images].sort((a, b) =>
-    a.role === "main" ? -1 : b.role === "main" ? 1 : 0
+  const galleryImages = getProductGalleryImages(product);
+  const shopperTitle = getShopperTitle(product);
+  const shopperSummary = getShopperSummary(product);
+  const specificationGroups = getShopperSpecificationGroups(
+    getEnglishShopperSpecifications(product)
   );
-  const mainImage = images[0];
-  const specificationGroups = product.specifications.reduce<
-    Record<string, typeof product.specifications>
-  >((groups, spec) => {
-    groups[spec.group] = [...(groups[spec.group] ?? []), spec];
-    return groups;
-  }, {});
-  const sourceIsExternal = /^https?:\/\//.test(product.sourceUrl);
+  const productLinks = getExternalProductLinks(product);
+  const initialPrice = product.variants[0]?.price ?? product.price;
 
   return (
     <main className="page-shell">
       <SiteHeader solid />
-      <section className="gear-section" style={{ paddingTop: 140 }}>
+      <section className="gear-section product-detail-section">
         <div className="container product-detail-layout">
-          <div className="product-gallery">
-            <div className="product-hero-media">
-              <Image
-                src={mainImage.src}
-                alt={mainImage.alt}
-                width={mainImage.width}
-                height={mainImage.height}
-                priority
-              />
-            </div>
-            {images.length > 1 ? (
-              <div className="product-thumbs" aria-label="Product gallery">
-                {images.slice(1).map((image) => (
-                  <div className="product-thumb" key={image.src}>
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                    />
-                  </div>
+          <header className="product-summary">
+            <p className="product-context">
+              <span>{product.category}</span>
+            </p>
+            <h1 className="section-heading">{shopperTitle}</h1>
+            {shopperSummary ? <p className="product-summary-copy">{shopperSummary}</p> : null}
+            <p className="price product-summary-price">{formatPrice(initialPrice)}</p>
+          </header>
+
+          <ProductGallery images={galleryImages} productName={product.name} />
+
+          <div className="product-commerce">
+            <ProductPurchasePanel product={product} />
+          </div>
+
+          {specificationGroups.length ? (
+            <section className="product-specifications" aria-labelledby="product-specifications-title">
+              <h2 id="product-specifications-title">Specifications</h2>
+              <div className="specification-list">
+                {specificationGroups.map(({ group, specifications }) => (
+                  <section className="specification-group" key={group}>
+                    <h3>{group}</h3>
+                    <dl>
+                      {specifications.map((specification) => (
+                        <div className="specification-row" key={`${group}-${specification.name}`}>
+                          <dt>{specification.name}</dt>
+                          <dd>{specification.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </section>
                 ))}
               </div>
-            ) : null}
-          </div>
-          <div className="product-detail-panel">
-            <div className="vendor">{getProductVendor(product)}</div>
-            <h1 className="section-heading">{product.name}</h1>
-            <p className="muted">{product.shortDescription}</p>
-            <p className="price">{formatPrice(getProductPrice(product))}</p>
-            <AddToCartButton productId={product.id} />
-            <div className="variant-list" aria-label="Product variants">
-              {product.variants.map((variant) => (
-                <div className="variant-row" key={variant.id}>
-                  <strong>{variant.title}</strong>
-                  <span>{formatPrice(variant.price)}</span>
-                  <span>
-                    {variant.missingSku
-                      ? "SKU unavailable from source"
-                      : `SKU ${variant.sku}`}
-                  </span>
-                </div>
-              ))}
-            </div>
-            <div className="specification-list">
-              {Object.entries(specificationGroups).map(([group, specs]) => (
-                <section className="specification-group" key={group}>
-                  <h2>{group}</h2>
-                  <dl>
-                    {specs.map((spec) => (
-                      <div className="specification-row" key={`${group}-${spec.name}`}>
-                        <dt>{spec.name}</dt>
-                        <dd>{spec.value}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </section>
-              ))}
-            </div>
-            {sourceIsExternal ? (
+            </section>
+          ) : null}
+
+          {productLinks.length ? (
+            <section className="product-information" aria-labelledby="product-information-title">
+              <h2 id="product-information-title">Product information</h2>
               <div className="source-trace">
-                <a href={product.sourceUrl} rel="noreferrer" target="_blank">
-                  View original product source
-                </a>
+                {productLinks.map((link) => (
+                  <a href={link.href} rel="noreferrer" target="_blank" key={link.href}>
+                    {link.label}
+                  </a>
+                ))}
               </div>
-            ) : null}
-            <Link className="button button-dark" href="/#gear">
-              Back to gear
-            </Link>
-          </div>
+            </section>
+          ) : null}
+
+          <Link className="button button-dark product-back-link" href="/collections/" prefetch={false}>
+            Back to gear
+          </Link>
         </div>
       </section>
+      <SiteFooter />
       <CartDrawer />
     </main>
   );

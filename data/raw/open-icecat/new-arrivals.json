@@ -1,0 +1,121 @@
+{
+  "sourceId": "open-icecat",
+  "category": "New Arrivals",
+  "categorySlug": "new-arrivals",
+  "importedAt": "2026-07-10T13:31:33.024Z",
+  "records": [
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/33164571.xml",
+      "fetchedAt": "2026-07-10T13:31:31.510Z",
+      "category": "New Arrivals",
+      "rawProduct": {
+        "id": "icecat-33164571",
+        "handle": "hama-hama-mini-camping-laterne-33164571",
+        "name": "Hama Mini Camping Laterne",
+        "brand": "Hama",
+        "vendor": "Hama",
+        "category": "New Arrivals",
+        "price": 277.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/33164571.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-33164571-00136264",
+          "sku": "00136264",
+          "title": "Default (00136264)",
+          "optionValues": {},
+          "price": 277.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Design",
+          "name": "Product colour",
+          "value": "Black, Green, White"
+        },
+        {
+          "group": "Features",
+          "name": "Lamp type",
+          "value": "LED"
+        },
+        {
+          "group": "Features",
+          "name": "Light colour",
+          "value": "White"
+        },
+        {
+          "group": "Features",
+          "name": "On/off switch",
+          "value": "Yes"
+        },
+        {
+          "group": "Power",
+          "name": "Battery type",
+          "value": "AAA"
+        },
+        {
+          "group": "Power",
+          "name": "Number of batteries supported",
+          "value": "3"
+        },
+        {
+          "group": "Operational conditions",
+          "name": "Operating temperature (T-T)",
+          "value": "-20 - 50 °C"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "65 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "65 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "37 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "87 g"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/33164571_1823730886.jpg",
+          "alt": "Hama Mini Camping Laterne",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/33164571_1823730886.jpg",
+          "src": "/images/products/new-arrivals/hama-hama-mini-camping-laterne-33164571/main.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/33164571_1823730886.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/33164571_4305587664.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/33164571_4305587664.jpg",
+          "src": "/images/products/new-arrivals/hama-hama-mini-camping-laterne-33164571/gallery-1.webp",
+          "width": 1100,
+          "height": 1100,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/33164571_4305587664.jpg"
+        }
+      ]
+    }
+  ]
+}

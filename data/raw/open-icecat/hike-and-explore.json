@@ -1,0 +1,294 @@
+{
+  "sourceId": "open-icecat",
+  "category": "Hike & Explore",
+  "categorySlug": "hike-and-explore",
+  "importedAt": "2026-07-10T13:31:33.061Z",
+  "records": [
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89714825.xml",
+      "fetchedAt": "2026-07-10T13:31:26.974Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "icecat-89714825",
+        "handle": "geomag-geomag-mechanics-motion-re-compass-neodymium-magnet-toy-89714825",
+        "name": "Geomag Mechanics Motion RE Compass Neodymium magnet toy",
+        "brand": "Geomag",
+        "vendor": "Geomag",
+        "category": "Hike & Explore",
+        "price": 87.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/89714825.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-89714825-gm766",
+          "sku": "GM766",
+          "title": "Default (GM766)",
+          "optionValues": {},
+          "price": 87.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Features",
+          "name": "Product type",
+          "value": "Neodymium magnet toy"
+        },
+        {
+          "group": "Features",
+          "name": "Product colour",
+          "value": "Multicolour"
+        },
+        {
+          "group": "Features",
+          "name": "Suggested gender",
+          "value": "Boy/Girl"
+        },
+        {
+          "group": "Features",
+          "name": "Recommended age (min)",
+          "value": "7 yr(s)"
+        },
+        {
+          "group": "Features",
+          "name": "Magnet",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Certification",
+          "value": "CE"
+        },
+        {
+          "group": "Features",
+          "name": "Country of origin",
+          "value": "Switzerland"
+        },
+        {
+          "group": "Learning & training skills",
+          "name": "Learning & training skills",
+          "value": "Fine motor skills training"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Width",
+          "value": "210 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Depth",
+          "value": "50 mm"
+        },
+        {
+          "group": "Weight & dimensions",
+          "name": "Weight",
+          "value": "158 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "210 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "50 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "170 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "242 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package type",
+          "value": "Box"
+        },
+        {
+          "group": "Supplier features",
+          "name": "Number of pieces",
+          "value": "35 pc(s)"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Master (outer) case width",
+          "value": "360 mm"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Master (outer) case length",
+          "value": "237 mm"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Master (outer) case height",
+          "value": "228 mm"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Master (outer) case net weight",
+          "value": "2.5 kg"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Products per pallet",
+          "value": "480 pc(s)"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Customs product code (TARIC)",
+          "value": "95030099"
+        },
+        {
+          "group": "Logistics data",
+          "name": "Harmonized System (HS) code",
+          "value": "9503003500"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/89714825_9446738197.jpg",
+          "alt": "Geomag Mechanics Motion RE Compass Neodymium magnet toy",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89714825_9446738197.jpg",
+          "src": "/images/products/hike-and-explore/geomag-geomag-mechanics-motion-re-compass-neodymium-magnet-toy-89714825/main.webp",
+          "width": 1000,
+          "height": 1066,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89714825_9446738197.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/89714825_3428253365.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/89714825_3428253365.jpg",
+          "src": "/images/products/hike-and-explore/geomag-geomag-mechanics-motion-re-compass-neodymium-magnet-toy-89714825/gallery-1.webp",
+          "width": 1000,
+          "height": 809,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/89714825_3428253365.jpg"
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/67806962.xml",
+      "fetchedAt": "2026-07-10T13:31:29.679Z",
+      "category": "Hike & Explore",
+      "rawProduct": {
+        "id": "icecat-67806962",
+        "handle": "geomag-geomag-mechanics-compass-35-neodymium-magnet-toy-67806962",
+        "name": "Geomag Mechanics Compass 35 Neodymium magnet toy",
+        "brand": "Geomag",
+        "vendor": "Geomag",
+        "category": "Hike & Explore",
+        "price": 219.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Mechanics Magnetic Motion, 35 pieces, 7+ years",
+        "description": "Mechanics Magnetic Motion, 35 pieces, 7+ years",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/67806962.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-67806962-gm770",
+          "sku": "GM770",
+          "title": "Default (GM770)",
+          "optionValues": {},
+          "price": 219.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Features",
+          "name": "Product type",
+          "value": "Neodymium magnet toy"
+        },
+        {
+          "group": "Features",
+          "name": "Product colour",
+          "value": "Blue, Orange, Red, Silver"
+        },
+        {
+          "group": "Features",
+          "name": "Recommended age (min)",
+          "value": "7 yr(s)"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package width",
+          "value": "210 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package depth",
+          "value": "50 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package height",
+          "value": "170 mm"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package weight",
+          "value": "240 g"
+        },
+        {
+          "group": "Packaging data",
+          "name": "Package type",
+          "value": "Box"
+        },
+        {
+          "group": "Packaging content",
+          "name": "Quantity per pack",
+          "value": "1 pc(s)"
+        },
+        {
+          "group": "Supplier features",
+          "name": "Number of pieces",
+          "value": "35 pc(s)"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/67806962_5285253288.jpg",
+          "alt": "Geomag Mechanics Compass 35 Neodymium magnet toy",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/67806962_5285253288.jpg",
+          "src": "/images/products/hike-and-explore/geomag-geomag-mechanics-compass-35-neodymium-magnet-toy-67806962/main.webp",
+          "width": 1125,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/67806962_5285253288.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/67806962_9025009833.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/67806962_9025009833.jpg",
+          "src": "/images/products/hike-and-explore/geomag-geomag-mechanics-compass-35-neodymium-magnet-toy-67806962/gallery-1.webp",
+          "width": 1190,
+          "height": 1200,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/67806962_9025009833.jpg"
+        }
+      ]
+    }
+  ]
+}

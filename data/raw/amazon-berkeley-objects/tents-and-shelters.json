@@ -1,0 +1,2850 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Tents & Shelters",
+  "categorySlug": "tents-and-shelters",
+  "importedAt": "2026-07-10T13:33:46.737Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YM1FJ1M",
+      "fetchedAt": "2026-07-10T13:33:37.937Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ym1fj1m",
+        "handle": "amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-white-b07ym1fj1m",
+        "name": "Amazon Basics 8 x 8 ft One-Push Pop-Up Canopy, White",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 467.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#f2f0ea"
+        ],
+        "shortDescription": "원 푸시 팝업 슬랜트 레그 캐노피 (화이트); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+        "description": "",
+        "specs": [
+          "원 푸시 팝업 슬랜트 레그 캐노피 (화이트); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 150D 패브릭 소재로 만들어졌으며 실버 코팅이 되어 있습니다. 아래 PU 코팅은 자외선 차단을 제공합니다; 테이프 스티칭 및 열봉 솔기는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트 및 크로스 튜브가 있는 튼튼한 회색 스틸 풋 튜브. 지붕 튜브에는 각 교차 조인트에 플라스틱 커버가 포함되어 있어 매끄러운 접이식 및 향상된 바람 보호 기능을 제공합니다.",
+          "독립형 구조를 바닥에 부착하기 위한 4개의 가이 로프와 8개의 페그가 포함되어 있습니다. 또한 쉽게 운반할 수 있는 탈착식 바퀴가 있는 600x300d 휴대용 가방이 포함되어 있어 휴대가 간편하고 컴팩트한 보관이 가능합니다.",
+          "상단은 2.4 x 2.4 m, 하단은 3 x 3 m 입니다. 덤프를 피하려면 제공된 페그나 샌드백을 사용하여 제품을 바닥에 고정하십시오.",
+          "一键式弹出式倾斜腿篷（白色）；采用独特的单推机制，一分钟即可安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+          "顶篷顶由 CPAI-84 阻燃 150D 织物材料制成，带银色涂层；PU 涂层提供紫外线防护；压胶缝合和热封接缝提供防水保护",
+          "坚固灰色钢脚管，带有耐用的 PA 脚和十字管；屋顶管每个交叉关节上都有一个塑料盖，以确保平稳折叠并增强防风性"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YM1FJ1M",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07YM1FJ1M"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ym1fj1m-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 467.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YM1FJ1M"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "One-Push Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "34.5 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b1776988.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b1776988.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-white-b07ym1fj1m/main.webp",
+          "width": 1500,
+          "height": 1501,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b1776988.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4d51a446.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4d51a446.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-white-b07ym1fj1m/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4d51a446.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07YM1FJ1M"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07H25TPQ8",
+      "fetchedAt": "2026-07-10T13:33:38.088Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07h25tpq8",
+        "handle": "umi-umi-essentials-folding-gazebo-3-x-3-m-100-waterproof-garden-tent-party-tent-with-carry-bag-b07h25tpq8",
+        "name": "Umi Essentials 3 x 3 m Waterproof Folding Gazebo",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "Tents & Shelters",
+        "price": 208.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07H25TPQ8",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07H25TPQ8"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07h25tpq8-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 208.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07H25TPQ8"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ABIS_LAWN_AND_GARDEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Garden & Outdoors/Categories/Garden Furniture & Accessories/Parasols, Canopies & Shade/Shelters & Gazebos"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg",
+          "alt": "Umi. Essentials Folding Gazebo 3 x 3 m 100% Waterproof Garden Tent Party Tent with Carry Bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg",
+          "src": "/images/products/tents-and-shelters/umi-umi-essentials-folding-gazebo-3-x-3-m-100-waterproof-garden-tent-party-tent-with-carry-bag-b07h25tpq8/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07H25TPQ8"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YM19Q9K",
+      "fetchedAt": "2026-07-10T13:33:38.315Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ym19q9k",
+        "handle": "amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-red-b07ym19q9k",
+        "name": "Amazon Basics 8 x 8 ft One-Push Pop-Up Canopy, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 327.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "一键式弹出式倾斜腿篷（红色）；采用独特的一键式机制，一分钟即可安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+        "description": "",
+        "specs": [
+          "一键式弹出式倾斜腿篷（红色）；采用独特的一键式机制，一分钟即可安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+          "顶篷顶由 CPAI-84 阻燃 150D 织物材料制成，带银色涂层；PU 涂层提供紫外线防护；压胶缝合和热封接缝提供防水保护",
+          "坚固灰色钢脚管，带有耐用的 PA 脚和十字管；屋顶管每个交叉关节上都有一个塑料盖，以确保平稳折叠并增强防风性",
+          "包括 4 个木绳和 8 个木桩，用于将独立结构固定在地面上；还包括一个色彩匹配的 600x300d 手提袋，带可拆卸轮子，便于运输和紧凑存储",
+          "上部尺寸为 8 x 8 英尺，底部尺寸为 9.7 x 9.7 英尺。 为了避免倾倒，使用提供的钉子或沙袋将产品固定在地面",
+          "원 푸시 팝업 슬랜트 레그 캐노피 (레드); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 150D 패브릭 소재로 만들어졌으며 실버 코팅이 되어 있습니다. 아래 PU 코팅은 자외선 차단을 제공합니다; 테이프 스티칭 및 열봉 솔기는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트 및 크로스 튜브가 있는 튼튼한 회색 스틸 풋 튜브. 지붕 튜브에는 각 교차 조인트에 플라스틱 커버가 포함되어 있어 매끄러운 접이식 및 향상된 바람 보호 기능을 제공합니다."
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YM19Q9K",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07YM19Q9K"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ym19q9k-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 327.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YM19Q9K"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "One-Push Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "34.5 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-red-b07ym19q9k/main.webp",
+          "width": 1500,
+          "height": 1501,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f333ef0f.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f333ef0f.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-red-b07ym19q9k/gallery-1.webp",
+          "width": 1505,
+          "height": 1505,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f333ef0f.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07YM19Q9K"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B076N5V6LN",
+      "fetchedAt": "2026-07-10T13:33:38.860Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b076n5v6ln",
+        "handle": "amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-foot-grey-b076n5v6ln",
+        "name": "Amazon Basics 10 x 10 ft Pop-Up Canopy, Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 353.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "99% UV POTECTION",
+        "description": "",
+        "specs": [
+          "99% UV POTECTION",
+          "300D(130G/M2) polyester WITH SILVER",
+          "300X 600D polyester carry bag with wheel",
+          "99 % de protection UV.",
+          "Polyester 300D (130G/M2) avec argent.",
+          "Sac de transport en polyester 300 x 600D avec roue."
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B076N5V6LN",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B076N5V6LN"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076n5v6ln-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 353.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076N5V6LN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Umbrellas, Canopies & Shade/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Enhanced Durability"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "96.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "40.7 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cfc7b0fd.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent, 10 x 10 Foot, Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cfc7b0fd.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-foot-grey-b076n5v6ln/main.webp",
+          "width": 1600,
+          "height": 1300,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cfc7b0fd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25560bf0.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent, 10 x 10 Foot, Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25560bf0.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-foot-grey-b076n5v6ln/gallery-1.webp",
+          "width": 940,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25560bf0.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B076N5V6LN"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YM1CZMS",
+      "fetchedAt": "2026-07-10T13:33:38.895Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ym1czms",
+        "handle": "amazonbasics-amazonbasics-outdoor-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ym1czms",
+        "name": "Amazon Basics 9 x 9 ft Pop-Up Canopy, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 412.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "클래식 팝업 비스듬한 캐노피(레드); 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+        "description": "",
+        "specs": [
+          "클래식 팝업 비스듬한 캐노피(레드); 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 150D 패브릭 소재로 만들어졌으며 실버 코팅이 되어 있습니다. PU 코팅은 자외선 차단 기능을 제공합니다. 테이프 스티치와 열 밀봉 이음새는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트와 크로스 튜브가 있는 튼튼한 회색 스틸 피트 튜브. 루프 튜브에는 각 교차 조인트에 플라스틱 커버가 있어 부드럽게 접히고 향상된 바람 보호 기능을 제공합니다.",
+          "독립형 구조를 바닥에 부착하기 위한 4개의 가이 로프와 8개의 페그가 포함되어 있습니다. 또한 탈착식 바퀴가 달린 컬러 매칭 600x300d 휴대용 가방이 포함되어 있어 운반이 쉽고 컴팩트한 보관을 제공합니다.",
+          "상단은 2.7 x 2.7 m, 하단은 3.5 x 3.5 m입니다. 덤핑을 피하려면 제공된 못이나 샌드백을 사용하여 제품을 땅에 고정하십시오.",
+          "经典的弹出式倾斜顶篷(红色);非常适合家庭聚会、体育赛事、野餐和其他户外聚会",
+          "顶篷采用 CPAI-84 阻燃 150D 织物材料制成,银涂层;下方的 PU 涂层提供紫外线防护;压胶缝合和热封接缝提供防水保护",
+          "坚固的灰色钢脚管,配有耐用的 PA 脚和交叉管;顶管每个交叉关节上都包括塑料盖,以确保平滑折叠和增强防风保护"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YM1CZMS",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07YM1CZMS"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ym1czms-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 412.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YM1CZMS"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Classic Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "34.1 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c6052b7.jpg",
+          "alt": "AmazonBasics Outdoor Pop Up Canopy, 9ft x 9ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c6052b7.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ym1czms/main.webp",
+          "width": 1500,
+          "height": 1500,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c6052b7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/baffabf0.jpg",
+          "alt": "AmazonBasics Outdoor Pop Up Canopy, 9ft x 9ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/baffabf0.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ym1czms/gallery-1.webp",
+          "width": 1408,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/baffabf0.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07YM1CZMS"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B076N6P8HC",
+      "fetchedAt": "2026-07-10T13:33:39.265Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b076n6p8hc",
+        "handle": "amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-blue-b076n6p8hc",
+        "name": "AmazonBasics Pop-Up Canopy Tent - 10' x 10', Blue",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 155.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a"
+        ],
+        "shortDescription": "隔离99% 紫外线 potection",
+        "description": "",
+        "specs": [
+          "隔离99% 紫外线 potection",
+          "300d ( 130克 / 平方米 ) 涤纶带银色",
+          "300 X 600d 涤纶带有轮的手提袋",
+          "Protección ultravioleta del 99% potection",
+          "Poliéster 300d (130g/m2) con plata",
+          "Bolsa de transporte con ruedas de poliéster 300 x 600d.",
+          "99% dos raios UV potection",
+          "300d (130 g/m2) poliéster com prata"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B076N6P8HC",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B076N6P8HC"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b076n6p8hc-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 155.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B076N6P8HC"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "100% Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Enhanced Durability"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "96.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118.1 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "40.7 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8fa630ff.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent - 10' x 10', Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8fa630ff.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-blue-b076n6p8hc/main.webp",
+          "width": 1600,
+          "height": 1300,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8fa630ff.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/44/44d36075.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent - 10' x 10', Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/44/44d36075.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-10-x-10-blue-b076n6p8hc/gallery-1.webp",
+          "width": 715,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/44/44d36075.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B076N6P8HC"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B08DGB533F",
+      "fetchedAt": "2026-07-10T13:33:39.436Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b08dgb533f",
+        "handle": "amazonbasics-amazoncommercial-10x10-heavy-duty-pop-up-canopy-tent-commercial-instant-shelter-with-4pcs-removable-sidewalls-4pcs-sandbag-weight-wheeled-carry-bag-white-b08dgb533f",
+        "name": "AmazonCommercial 10x10 Heavy Duty Pop-Up Canopy Tent, Commercial Instant Shelter with 4pcs Removable Sidewalls, 4pcs Sandbag Weight, Wheeled Carry Bag, White",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 320.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#f2f0ea"
+        ],
+        "shortDescription": "10 x 10 foot heavy-duty pop-up canopy tent with removable sidewalls for outdoor events, food service, rain shelter, and more",
+        "description": "",
+        "specs": [
+          "10 x 10 foot heavy-duty pop-up canopy tent with removable sidewalls for outdoor events, food service, rain shelter, and more",
+          "Provides UV and rain protection with waterproof, polyurethane-coated, 500 denier polyester canopy and sidewall fabric",
+          "Reinforced stitch seams offer advanced durability, longevity, and sealed leakage protection",
+          "Sturdy metal frame with interlocked, folding components for quick and easy set up/take down with 1-2 people",
+          "Includes sand bag weights, straps with plastic button closure, and guy ropes for ground tethering",
+          "Carrying bag with detachable wheels for convenient transport and storage"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B08DGB533F",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08DGB533F"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08dgb533f-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 320.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08DGB533F"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "10x10 Heavy Duty Pop-Up Canopy with Removable Sidewalls"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "57.2 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/3595924e.jpg",
+          "alt": "AmazonCommercial 10x10 Heavy Duty Pop-Up Canopy Tent, Commercial Instant Shelter with 4pcs Removable Sidewalls, 4pcs Sandbag Weight, Wheeled Carry Bag, White",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/3595924e.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazoncommercial-10x10-heavy-duty-pop-up-canopy-tent-commercial-instant-shelter-with-4pcs-removable-sidewal/main.webp",
+          "width": 1500,
+          "height": 1500,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/3595924e.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08DGB533F"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YLZRWKX",
+      "fetchedAt": "2026-07-10T13:33:39.616Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ylzrwkx",
+        "handle": "amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-10ft-x-10ft-with-wheeled-carry-4-pk-weight-bag-blue-b07ylzrwkx",
+        "name": "AmazonBasics Outdoor One-push Pop Up Canopy, 10ft x 10ft with Wheeled Carry, 4-pk weight bag, Blue",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 472.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a"
+        ],
+        "shortDescription": "원 푸시 팝업 슬랜트 레그 캐노피 (블루); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+        "description": "",
+        "specs": [
+          "원 푸시 팝업 슬랜트 레그 캐노피 (블루); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 300D 원단 소재로 만들어졌으며 은 코팅이 되어 있습니다. 아래 PU 코팅은 자외선 차단을 제공합니다; 테이프 스티칭 및 열봉 솔기는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트 및 크로스 튜브가 있는 튼튼한 회색 스틸 풋 튜브. 지붕 튜브에는 각 교차 조인트에 플라스틱 커버가 포함되어 있어 매끄러운 접이식 및 향상된 바람 보호 기능을 제공합니다.",
+          "독립형 구조를 땅에 부착하기 위한 4개의 가이 로프와 8개의 페그가 포함되어 있습니다. 또한 안정성을 더하기 위한 4개의 튼튼한 중량 백과 쉽게 운반할 수 있는 탈착식 바퀴가 있는 600x300d 휴대용 가방이 포함되어 있습니다.",
+          "상단과 하단의 치수는 3 x 3 m입니다. 덤프를 피하려면 제공된 페그나 샌드백을 사용하여 제품을 바닥에 고정하십시오.",
+          "一键式弹出式倾斜腿篷（蓝色）；采用独特的一键式机械设计，可在一分钟内安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+          "顶篷顶由 CPAI-84 阻燃 300D 织物材料制成，带银色涂层；PU 涂层提供紫外线防护；压胶缝合和热封接缝提供防水保护",
+          "坚固灰色钢脚管，带有耐用的 PA 脚和十字管；屋顶管每个交叉关节上都有一个塑料盖，以确保平稳折叠并增强防风性"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YLZRWKX",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07YLZRWKX"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ylzrwkx-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 472.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YLZRWKX"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "One-Push Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "42.5 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1a4e50d.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 10ft x 10ft with Wheeled Carry, 4-pk weight bag, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1a4e50d.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-10ft-x-10ft-with-wheeled-carry-4-pk-weight-bag-blue-b07ylzrwkx/main.webp",
+          "width": 1500,
+          "height": 1501,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1a4e50d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b8a1445.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 10ft x 10ft with Wheeled Carry, 4-pk weight bag, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b8a1445.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-10ft-x-10ft-with-wheeled-carry-4-pk-weight-bag-blue-b07ylzrwkx/gallery-1.webp",
+          "width": 1600,
+          "height": 1056,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b8a1445.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07YLZRWKX"
+    },
+    {
+      "sourceUrl": "https://www.amazon.es/dp/B081ZJGX24",
+      "fetchedAt": "2026-07-10T13:33:39.758Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b081zjgx24",
+        "handle": "amazonbasics-amazonbasics-3x3m-pop-up-gazebo-green-with-wheeled-carry-bag-b081zjgx24",
+        "name": "Amazonbasics 3x3M pop up gazebo, Green, with wheeled Carry bag",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 333.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "An Amazon Brand",
+        "description": "",
+        "specs": [
+          "An Amazon Brand",
+          "Content coming soon",
+          "Amazonbasics 3x3M pop up gazebo, Green, with wheeled Carry bag",
+          "Anel da Amazon Brand",
+          "Content coming soon",
+          "Amazonbasics 3 x 3 m pop up gazebo, Green, with wheeled Carry bag"
+        ],
+        "sourceUrl": "https://www.amazon.es/dp/B081ZJGX24",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B081ZJGX24"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b081zjgx24-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 333.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "ES"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B081ZJGX24"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías/Muebles y accesorios de jardín/Sombrillas, marquesinas y toldos/Carpas y cenadores"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "115 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "118 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "25.6 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a3f280b.jpg",
+          "alt": "Amazonbasics 3x3M pop up gazebo, Green, with wheeled Carry bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a3f280b.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-3x3m-pop-up-gazebo-green-with-wheeled-carry-bag-b081zjgx24/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a3f280b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0e866d9.jpg",
+          "alt": "Amazonbasics 3x3M pop up gazebo, Green, with wheeled Carry bag",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0e866d9.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-3x3m-pop-up-gazebo-green-with-wheeled-carry-bag-b081zjgx24/gallery-1.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0e866d9.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B081ZJGX24"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B001BSJO4S",
+      "fetchedAt": "2026-07-10T13:33:40.279Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b001bsjo4s",
+        "handle": "strathwood-by-amazon-com-strathwood-folding-canopy-chair-green-with-silver-frame-b001bsjo4s",
+        "name": "Strathwood Folding Canopy Chair, Green with Silver Frame",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "Tents & Shelters",
+        "price": 373.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "折叠遮阳蓬椅子是同类中的设计效率",
+        "description": "",
+        "specs": [
+          "折叠遮阳蓬椅子是同类中的设计效率",
+          "轻盈粉末涂层钢框架非常坚固耐用的600 Denier PVC 底座各种颜色可选",
+          "提手便携箱内 cm 展开成为一个头顶 canopy 屏蔽从 Sun 或喷洒",
+          "关闭长10.16 cm 宽 x 33.02 cm 高",
+          "高 x 2.87 cm 宽 x 43.18 cm 长49.53 cm 打开英寸重4.3 kilogram",
+          "Silla de dosel plegable es el último en diseño eficiencia",
+          "Ligero asiento de acero pulverizado; Muy resistente 600 denier PVC; Amplia variedad de colores disponible",
+          "Práctica funda de transporte con asas se despliega para convertirse en un toldo superior blindaje de sol o Sprinkles"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B001BSJO4S",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B001BSJO4S"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b001bsjo4s-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 373.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B001BSJO4S"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Patio Seating/Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Steel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "9.46 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b415b121.jpg",
+          "alt": "Strathwood Folding Canopy Chair, Green with Silver Frame",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b415b121.jpg",
+          "src": "/images/products/tents-and-shelters/strathwood-by-amazon-com-strathwood-folding-canopy-chair-green-with-silver-frame-b001bsjo4s/main.webp",
+          "width": 1091,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b415b121.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2d56d53.jpg",
+          "alt": "Strathwood Folding Canopy Chair, Green with Silver Frame",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2d56d53.jpg",
+          "src": "/images/products/tents-and-shelters/strathwood-by-amazon-com-strathwood-folding-canopy-chair-green-with-silver-frame-b001bsjo4s/gallery-1.webp",
+          "width": 1125,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2d56d53.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B001BSJO4S"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B0145R4DTC",
+      "fetchedAt": "2026-07-10T13:33:40.333Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b0145r4dtc",
+        "handle": "amazonbasics-amazonbasics-pop-up-canopy-tent-with-sidewalls-10-x-10-ft-b0145r4dtc",
+        "name": "AmazonBasics Pop-Up Canopy Tent with Sidewalls - 10 x 10 ft",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 194.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Steel frame pop-up canopy with removable sidewalls and a cathedral style roof for maximum headroom",
+        "description": "",
+        "specs": [
+          "Steel frame pop-up canopy with removable sidewalls and a cathedral style roof for maximum headroom",
+          "Angled leg design provides 96 square feet of shade",
+          "Top provides 99% UV protection from the sun's harmful rays",
+          "Wheeled bag for easy transport",
+          "Sturdy, high grade steel frame with white powder coat finish to prevent chipping, peeling, rust and corrosion",
+          "Ideal for commercial or recreational use, such as outdoor events, camping, picnics, parties, and sporting events"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B0145R4DTC",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B0145R4DTC"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0145r4dtc-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 194.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0145R4DTC"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Camping Shelters/Beach & Sun Shelters | /Home & Garden/Garden & Outdoors/Categories/Garden Furniture & Accessories/Parasols, Canopies & Shade"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Metal"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "8.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "10 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "10 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12db58bd.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent with Sidewalls - 10 x 10 ft",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12db58bd.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-with-sidewalls-10-x-10-ft-b0145r4dtc/main.webp",
+          "width": 1600,
+          "height": 1111,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12db58bd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec71fe2d.jpg",
+          "alt": "AmazonBasics Pop-Up Canopy Tent with Sidewalls - 10 x 10 ft",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec71fe2d.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-pop-up-canopy-tent-with-sidewalls-10-x-10-ft-b0145r4dtc/gallery-1.webp",
+          "width": 1600,
+          "height": 1104,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec71fe2d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B0145R4DTC"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07XVVQSHF",
+      "fetchedAt": "2026-07-10T13:33:40.454Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07xvvqshf",
+        "handle": "amazonbasics-amazonbasics-outdoor-patio-garden-pop-up-gazebo-with-mosquito-net-beige-and-khaki-b07xvvqshf",
+        "name": "AmazonBasics Outdoor Patio Garden Pop Up Gazebo with Mosquito Net - Beige and Khaki",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 472.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "弹出式可折叠凉亭，适合户外聚会、派对、野餐等活动；包括便于运输和存放的盒子",
+        "description": "",
+        "specs": [
+          "弹出式可折叠凉亭，适合户外聚会、派对、野餐等活动；包括便于运输和存放的盒子",
+          "防风雨 100% 涤纶遮阳篷，防晒防雨",
+          "防锈粉末涂层钢框架提供支撑和稳定性；不适用于大风和恶劣的天气条件。",
+          "结实耐用的蚊帐可以系在背部或垂下，防止蚊虫进入",
+          "易于清洁和组装，附带说明书和必要的硬件组件；建议用附带的绳子和接地桩牢固地固定在地面上。",
+          "尺寸：129.92 长 x 129.92 宽 x 117.32 高 英寸",
+          "야외 모임, 파티, 피크닉 등을 위한 팝업, 접이식 정원. 쉽게 운반하고 보관할 수 있는 케이스가 포함되어 있습니다.",
+          "내후성 100% 폴리에스터 캐노피로 햇빛과 비로부터 보호합니다."
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07XVVQSHF",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07XVVQSHF"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07xvvqshf-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 472.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07XVVQSHF"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Gazebos"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Pop Up Gazebo"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "111 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "130 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "130 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4340309.jpg",
+          "alt": "AmazonBasics Outdoor Patio Garden Pop Up Gazebo with Mosquito Net - Beige and Khaki",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4340309.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-patio-garden-pop-up-gazebo-with-mosquito-net-beige-and-khaki-b07xvvqshf/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4340309.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8c92e50.jpg",
+          "alt": "AmazonBasics Outdoor Patio Garden Pop Up Gazebo with Mosquito Net - Beige and Khaki",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8c92e50.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-patio-garden-pop-up-gazebo-with-mosquito-net-beige-and-khaki-b07xvvqshf/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8c92e50.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_2.json.gz#B07XVVQSHF"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YLZJC9X",
+      "fetchedAt": "2026-07-10T13:33:40.538Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ylzjc9x",
+        "handle": "amazonbasics-amazonbasics-outdoor-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-blue-b07ylzjc9x",
+        "name": "AmazonBasics Outdoor Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, Blue",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 425.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#295c8a"
+        ],
+        "shortDescription": "经典的弹出式倾斜顶篷(蓝色);非常适合家庭聚会、体育赛事、野餐和其他户外聚会",
+        "description": "",
+        "specs": [
+          "经典的弹出式倾斜顶篷(蓝色);非常适合家庭聚会、体育赛事、野餐和其他户外聚会",
+          "顶篷采用 CPAI-84 阻燃 150D 织物材料制成,银涂层;下方的 PU 涂层提供紫外线防护;压胶缝合和热封接缝提供防水保护",
+          "坚固的灰色钢脚管,配有耐用的 PA 脚和交叉管;顶管每个交叉关节上都包括塑料盖,以确保平滑折叠和增强防风保护",
+          "包括 4 条拉绳和 8 个钉子,用于将独立式结构固定在地面上;还包括一个颜色匹配的600x300d 手提袋,带有可拆卸的轮子,方便运输和紧凑存放",
+          "顶部尺寸为 8 x 8 英尺,底部尺寸为 10 x 10 英尺。 为了避免倾倒,请使用提供的钉子或沙袋将产品固定在地面上。",
+          "클래식 팝업 비스듬한 캐노피(블루); 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 150D 패브릭 소재로 만들어졌으며 실버 코팅이 되어 있습니다. PU 코팅은 자외선 차단 기능을 제공합니다. 테이프 스티치와 열 밀봉 이음새는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트와 크로스 튜브가 있는 튼튼한 회색 스틸 피트 튜브. 루프 튜브에는 각 교차 조인트에 플라스틱 커버가 있어 부드럽게 접히고 향상된 바람 보호 기능을 제공합니다."
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YLZJC9X",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07YLZJC9X"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ylzjc9x-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 425.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YLZJC9X"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Classic Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "112.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "32.3 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db1d2342.jpg",
+          "alt": "AmazonBasics Outdoor Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db1d2342.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-blue-b07ylzjc9x/main.webp",
+          "width": 1500,
+          "height": 1500,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db1d2342.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/05d8bff1.jpg",
+          "alt": "AmazonBasics Outdoor Pop Up Canopy, 8ft x 8ft Top Slant Leg with Wheeled Carry, Blue",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/05d8bff1.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-pop-up-canopy-8ft-x-8ft-top-slant-leg-with-wheeled-carry-blue-b07ylzjc9x/gallery-1.webp",
+          "width": 827,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/05d8bff1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07YLZJC9X"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B0821MSFDX",
+      "fetchedAt": "2026-07-10T13:33:40.649Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b0821msfdx",
+        "handle": "amazonbasics-amazonbasics-3x3m-heavy-duty-pop-up-gazebo-b0821msfdx",
+        "name": "Amazonbasics 3x3M heavy duty pop up gazebo",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 261.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B0821MSFDX",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0821MSFDX"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0821msfdx-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 261.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0821MSFDX"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "OUTDOOR_LIVING"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Garden & Outdoors/Categories/Garden Furniture & Accessories/Parasols, Canopies & Shade/Shelters & Gazebos"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/099b9552.jpg",
+          "alt": "Amazonbasics 3x3M heavy duty pop up gazebo",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/099b9552.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-3x3m-heavy-duty-pop-up-gazebo-b0821msfdx/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/099b9552.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/969f15bc.jpg",
+          "alt": "Amazonbasics 3x3M heavy duty pop up gazebo",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/969f15bc.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-3x3m-heavy-duty-pop-up-gazebo-b0821msfdx/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/969f15bc.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B0821MSFDX"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07YLYRWJH",
+      "fetchedAt": "2026-07-10T13:33:40.726Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07ylyrwjh",
+        "handle": "amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ylyrwjh",
+        "name": "AmazonBasics Outdoor One-push Pop Up Canopy, 9ft x 9ft Top Slant Leg with Wheeled Carry, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 217.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "一键式弹出式倾斜腿篷（红色）；采用独特的一键式机械设计，可在一分钟内安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+        "description": "",
+        "specs": [
+          "一键式弹出式倾斜腿篷（红色）；采用独特的一键式机械设计，可在一分钟内安装/拆卸顶篷；非常适合家庭聚会、体育活动、野餐和其他户外聚会",
+          "顶篷顶由 CPAI-84 阻燃 150D 织物材料制成，带银色涂层；PU 涂层提供紫外线防护；压胶缝合和热封接缝提供防水保护",
+          "坚固灰色钢脚管，带有耐用的 PA 脚和十字管；屋顶管每个交叉关节上都有一个塑料盖，以确保平稳折叠并增强防风性",
+          "包括 4 个木绳和 8 个木桩，用于将独立结构固定在地面上；还包括一个色彩匹配的 600x300d 手提袋，带可拆卸轮子，便于运输和紧凑存储",
+          "顶部尺寸为 9 x 9 英尺，底部尺寸为 11.5 x 11.5 英尺。 为了避免倾倒，使用提供的钉子或沙袋将产品固定在地面",
+          "원 푸시 팝업 슬랜트 레그 캐노피 (레드); 독특한 원 푸시 메커니즘으로 1분 이내에 캐노피를 설치/제거할 수 있습니다. 가족 모임, 스포츠 이벤트, 피크닉 및 기타 야외 모임에 이상적입니다.",
+          "캐노피 지붕은 CPAI-84 염증 지연 150D 패브릭 소재로 만들어졌으며 실버 코팅이 되어 있습니다. 아래 PU 코팅은 자외선 차단을 제공합니다; 테이프 스티칭 및 열봉 솔기는 방수 보호 기능을 제공합니다.",
+          "내구성이 뛰어난 PA 피트 및 크로스 튜브가 있는 튼튼한 회색 스틸 풋 튜브. 지붕 튜브에는 각 교차 조인트에 플라스틱 커버가 포함되어 있어 매끄러운 접이식 및 향상된 바람 보호 기능을 제공합니다."
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07YLYRWJH",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07YLYRWJH"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07ylyrwjh-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 217.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YLYRWJH"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Canopies, Gazebos & Pergolas/Canopies"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "One-Push Pop Up"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "141.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "36.3 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 9ft x 9ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ylyrwjh/main.webp",
+          "width": 1500,
+          "height": 1501,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eacdc486.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9bdb3d46.jpg",
+          "alt": "AmazonBasics Outdoor One-push Pop Up Canopy, 9ft x 9ft Top Slant Leg with Wheeled Carry, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9bdb3d46.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-one-push-pop-up-canopy-9ft-x-9ft-top-slant-leg-with-wheeled-carry-red-b07ylyrwjh/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9bdb3d46.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07YLYRWJH"
+    },
+    {
+      "sourceUrl": "https://www.amazon.it/dp/B07H2812HY",
+      "fetchedAt": "2026-07-10T13:33:41.005Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07h2812hy",
+        "handle": "umi-umi-essentials-gazebo-pieghevole-3-x-3-m-gazebo-pieghevole-tenda-100-impermeabile-da-giardino-tenda-tendone-per-feste-con-borsa-per-il-trasporto-b07h2812hy",
+        "name": "Umi. Essentials Gazebo Pieghevole 3 x 3 m Gazebo Pieghevole Tenda 100% impermeabile da giardino tenda tendone per feste con borsa per il trasporto",
+        "brand": "Umi",
+        "vendor": "Umi",
+        "category": "Tents & Shelters",
+        "price": 569.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.it/dp/B07H2812HY",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07H2812HY"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07h2812hy-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 569.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07H2812HY"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "ABIS_LAWN_AND_GARDEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorie/Arredamento da giardino e accessori/Ombrelloni, tende e tettucci parasole/Tende per eventi e tendoni"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg",
+          "alt": "Umi. Essentials Gazebo Pieghevole 3 x 3 m Gazebo Pieghevole Tenda 100% impermeabile da giardino tenda tendone per feste con borsa per il trasporto",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg",
+          "src": "/images/products/tents-and-shelters/umi-umi-essentials-gazebo-pieghevole-3-x-3-m-gazebo-pieghevole-tenda-100-impermeabile-da-giardino-tenda-tendone-per-fest/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf65b072.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07H2812HY"
+    },
+    {
+      "sourceUrl": "https://www.amazon.es/dp/B07DC554ZZ",
+      "fetchedAt": "2026-07-10T13:33:41.189Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07dc554zz",
+        "handle": "eono-eono-umi-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-two-person-sleeping-bag-32f-lightweight-and-compack-b07dc554zz",
+        "name": "Eono UMI. Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Tents & Shelters",
+        "price": 218.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.es/dp/B07DC554ZZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07DC554ZZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07dc554zz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 218.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "ES"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07DC554ZZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "HOME_BED_AND_BATH"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías/Ocio al aire libre/Acampada y senderismo/Dormir de acampada/Sacos de dormir/Saco de dormir momia"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "16.93 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "5.51 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "16.93 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/9599e144.jpg",
+          "alt": "Eono UMI. Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/9599e144.jpg",
+          "src": "/images/products/tents-and-shelters/eono-eono-umi-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-two-person-sleeping-b/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/9599e144.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/0982239f.jpg",
+          "alt": "Eono UMI. Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/0982239f.jpg",
+          "src": "/images/products/tents-and-shelters/eono-eono-umi-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-two-person-sleeping-b/gallery-1.webp",
+          "width": 1200,
+          "height": 1172,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/0982239f.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_3.json.gz#B07DC554ZZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.es/dp/B07HN1FTHQ",
+      "fetchedAt": "2026-07-10T13:33:41.520Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07hn1fthq",
+        "handle": "amazonbasics-amazonbasics-balanc-n-plegable-con-toldo-azul-b07hn1fthq",
+        "name": "AmazonBasics – Balancín plegable con toldo, Azul",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 505.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3D374D"
+        ],
+        "shortDescription": "Balancín plegable para porches, patios o para llevar de viaje",
+        "description": "",
+        "specs": [
+          "Balancín plegable para porches, patios o para llevar de viaje",
+          "Se abate fácilmente para guardarlo o trasladarlo",
+          "Asiento ergonómico de malla de nailon con cordones elásticos que permiten apoyar la columna vertebral",
+          "Resistente armazón de acero con pintura electrostática y reposabrazos",
+          "Llévalo contigo de viaje o utilízalo en el porche o el patio de casa",
+          "Incluye reposacabezas acolchado y toldo retráctil",
+          "Balança dobrável para varandas, pátios ou para viagens",
+          "Abate facilmente para armazenamento ou transferência"
+        ],
+        "sourceUrl": "https://www.amazon.es/dp/B07HN1FTHQ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07HN1FTHQ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07hn1fthq-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 505.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "ES"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07HN1FTHQ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categorías/Muebles y accesorios de jardín/Sillas/Mecedoras"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Metal"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Foldable Rocking Chair with Canopy"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "24.9 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "38.58 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "37.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "18.3 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec59a388.jpg",
+          "alt": "AmazonBasics – Balancín plegable con toldo, Azul",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec59a388.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-balanc-n-plegable-con-toldo-azul-b07hn1fthq/main.webp",
+          "width": 734,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec59a388.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6d8fbbe.jpg",
+          "alt": "AmazonBasics – Balancín plegable con toldo, Azul",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6d8fbbe.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-balanc-n-plegable-con-toldo-azul-b07hn1fthq/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6d8fbbe.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07HN1FTHQ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.sa/dp/B077Y8DLSN",
+      "fetchedAt": "2026-07-10T13:33:41.692Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b077y8dlsn",
+        "handle": "amazonbasics-amazonbasics-4-person-dome-camping-tent-with-rainfly-9-x-7-x-4-feet-orange-and-grey-b077y8dlsn",
+        "name": "AmazonBasics 4-Person Dome Camping Tent With Rainfly - 9 x 7 x 4 Feet, Orange And Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 364.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Dome-style, free-standing tent accommodates up to 4 people; works well for 3-season camping",
+        "description": "",
+        "specs": [
+          "Dome-style, free-standing tent accommodates up to 4 people; works well for 3-season camping",
+          "Durable and water resistant with coated-polyester fabric and welded 1000D-polyethylene tub-style floor with inverted seams",
+          "Removable rainfly; back window and cool-air port for fresh airflow; interior mesh storage pocket",
+          "Shock-corded poles and snag-free continuous pole sleeves for smooth setup; storage bag for tent, poles, and stakes",
+          "Measures 9 by 7 feet (LxW) with 48-inch center height for room to move around; backed by an AmazonBasics 1-year limited warranty"
+        ],
+        "sourceUrl": "https://www.amazon.sa/dp/B077Y8DLSN",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B077Y8DLSN"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b077y8dlsn-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 364.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "SA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B077Y8DLSN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "TENT"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Tents, Shelters & Accessories/Tents & Shelters/Tents"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "polyester"
+        },
+        {
+          "group": "Material",
+          "name": "Fabric",
+          "value": "Polyester"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "4-person"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "48 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "84 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "108 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "8.6 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4bf5895e.jpg",
+          "alt": "AmazonBasics 4-Person Dome Camping Tent With Rainfly - 9 x 7 x 4 Feet, Orange And Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4bf5895e.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-4-person-dome-camping-tent-with-rainfly-9-x-7-x-4-feet-orange-and-grey-b077y8dlsn/main.webp",
+          "width": 1415,
+          "height": 700,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4bf5895e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e99e6ed4.jpg",
+          "alt": "AmazonBasics 4-Person Dome Camping Tent With Rainfly - 9 x 7 x 4 Feet, Orange And Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e99e6ed4.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-4-person-dome-camping-tent-with-rainfly-9-x-7-x-4-feet-orange-and-grey-b077y8dlsn/gallery-1.webp",
+          "width": 1200,
+          "height": 704,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e99e6ed4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B077Y8DLSN"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07XVTSCYL",
+      "fetchedAt": "2026-07-10T13:33:41.923Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07xvtscyl",
+        "handle": "amazonbasics-amazonbasics-outdoor-patio-grill-gazebo-with-led-lights-for-barbecue-beige-and-khaki-b07xvtscyl",
+        "name": "AmazonBasics Outdoor Patio Grill Gazebo with LED Lights for Barbecue - Beige and Khaki",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 335.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.in/dp/B07XVTSCYL",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07XVTSCYL"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07xvtscyl-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 335.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07XVTSCYL"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "FREESTANDING_SHELTER"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Furniture/Garden & Outdoor Furniture/Patio Umbrellas, Canopies & Shade/Gazebos"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "LED Light Gazebo"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "100 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "59.84 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "96 inches"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c14c2d9.jpg",
+          "alt": "AmazonBasics Outdoor Patio Grill Gazebo with LED Lights for Barbecue - Beige and Khaki",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c14c2d9.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-patio-grill-gazebo-with-led-lights-for-barbecue-beige-and-khaki-b07xvtscyl/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c14c2d9.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f800da04.jpg",
+          "alt": "AmazonBasics Outdoor Patio Grill Gazebo with LED Lights for Barbecue - Beige and Khaki",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f800da04.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-outdoor-patio-grill-gazebo-with-led-lights-for-barbecue-beige-and-khaki-b07xvtscyl/gallery-1.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f800da04.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07XVTSCYL"
+    },
+    {
+      "sourceUrl": "https://www.amazon.de/dp/B07YF41L41",
+      "fetchedAt": "2026-07-10T13:33:42.190Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07yf41l41",
+        "handle": "amazoncommercial-amazoncommercial-multi-purpose-waterproof-poly-tarp-cover-silver-coloured-black-b07yf41l41",
+        "name": "AmazonCommercial multi-purpose waterproof poly tarp cover, silver-coloured/black",
+        "brand": "AmazonCommercial",
+        "vendor": "AmazonCommercial",
+        "category": "Tents & Shelters",
+        "price": 414.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f",
+          "#a7342f",
+          "#b8b8b8"
+        ],
+        "shortDescription": "Multifunkční, vodotěsná plachta na ochranu krytů, opravy a více. 9 x 15 m, 0,4 mm silné, stříbrné/černé, 1 kus",
+        "description": "",
+        "specs": [
+          "Multifunkční, vodotěsná plachta na ochranu krytů, opravy a více. 9 x 15 m, 0,4 mm silné, stříbrné/černé, 1 kus",
+          "Ideální pro stavby, střešní nebo malířské práce, k zakrytí vozidel/zařízení a jako ochrana proti povětrnostním vlivům",
+          "S oboustrannou vrstvou laminovanou polyetylenem a švy s tepelně uzavřenými švy pro voděodolnou životnost",
+          "S integrovanými, 1,3 cm velkými kovovými oky 0,9 m. Lano v lemu",
+          "Odolné proti plísním a lze ji prát",
+          "Korumak, örtmek, düzeltmek ve daha fazlası için çok işlevli, suya dayanıklı branda. 9 x 15 m, 0,4 mm kalınlığında, gümüş rengi/siyah, 1 adet.",
+          "İnşaat, çatı veya boyama, araç/cihazların örtülmesi ve hava şartlarına karşı koruma olarak idealdir.",
+          "Çift taraflı, polietilen kaplamalı ve su geçirmez uzun ömürlü olması için ısı mühürlü dikişler."
+        ],
+        "sourceUrl": "https://www.amazon.de/dp/B07YF41L41",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07YF41L41"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07yf41l41-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 414.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "DE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07YF41L41"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "JANITORIAL_SUPPLY"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Produkte/Eisenwaren/Planen & Spanngurte/Planen"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "9 x 15 m"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "15.76 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "18.91 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "26.78 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "78.13 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f42aa70f.jpg",
+          "alt": "AmazonCommercial multi-purpose waterproof poly tarp cover, silver-coloured/black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f42aa70f.jpg",
+          "src": "/images/products/tents-and-shelters/amazoncommercial-amazoncommercial-multi-purpose-waterproof-poly-tarp-cover-silver-coloured-black-b07yf41l41/main.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f42aa70f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bee243d.jpg",
+          "alt": "AmazonCommercial multi-purpose waterproof poly tarp cover, silver-coloured/black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bee243d.jpg",
+          "src": "/images/products/tents-and-shelters/amazoncommercial-amazoncommercial-multi-purpose-waterproof-poly-tarp-cover-silver-coloured-black-b07yf41l41/gallery-1.webp",
+          "width": 1200,
+          "height": 900,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bee243d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07YF41L41"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07SK9MFM7",
+      "fetchedAt": "2026-07-10T13:33:42.196Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07sk9mfm7",
+        "handle": "alkove-amazon-brand-alkove-hayes-dining-chair-54-x-61-x-94cm-brown-set-of-2-b07sk9mfm7",
+        "name": "Amazon Brand - Alkove Hayes Dining Chair, 54 x 61 x 94cm, Brown, Set of 2",
+        "brand": "Alkove",
+        "vendor": "Alkove",
+        "category": "Tents & Shelters",
+        "price": 294.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#624E49"
+        ],
+        "shortDescription": "Dimensions: 54 x 61 x 94 cm (L x W x H). Weight: 12 kg",
+        "description": "",
+        "specs": [
+          "Dimensions: 54 x 61 x 94 cm (L x W x H). Weight: 12 kg",
+          "Solid wild oak with durable oiled finish, and modern design",
+          "Upholstered seat with a comfortable backrest",
+          "No assembly required",
+          "Made in Europe and FSC-certified to guarantee environmental and social responsibility",
+          "This item is shipped in 1 box : 81 x 58 x 100 cm (L x W x H), 15 kg",
+          "Free returns for 30 days as per Amazon return policy. 2-year warranty"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07SK9MFM7",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07SK9MFM7"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07sk9mfm7-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 294.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07SK9MFM7"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Furniture/Dining Room Furniture/Dining Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Wild oak and fabric"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Modern"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "29.921259812 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "35.43307083 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "70.86614166 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "231.4853751 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc0d7b2d.jpg",
+          "alt": "Amazon Brand - Alkove Hayes Dining Chair, 54 x 61 x 94cm, Brown, Set of 2",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc0d7b2d.jpg",
+          "src": "/images/products/tents-and-shelters/alkove-amazon-brand-alkove-hayes-dining-chair-54-x-61-x-94cm-brown-set-of-2-b07sk9mfm7/main.webp",
+          "width": 1600,
+          "height": 1600,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc0d7b2d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/776714f1.jpg",
+          "alt": "Amazon Brand - Alkove Hayes Dining Chair, 54 x 61 x 94cm, Brown, Set of 2",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/776714f1.jpg",
+          "src": "/images/products/tents-and-shelters/alkove-amazon-brand-alkove-hayes-dining-chair-54-x-61-x-94cm-brown-set-of-2-b07sk9mfm7/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/776714f1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07SK9MFM7"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B001BSOOJI",
+      "fetchedAt": "2026-07-10T13:33:42.376Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b001bsooji",
+        "handle": "strathwood-by-amazon-com-strathwood-folding-canopy-chair-red-with-silver-frame-b001bsooji",
+        "name": "Strathwood Folding Canopy Chair, Red with Silver Frame",
+        "brand": "Strathwood",
+        "vendor": "Strathwood",
+        "category": "Tents & Shelters",
+        "price": 205.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "Folding canopy chair is the ultimate in design efficiency",
+        "description": "",
+        "specs": [
+          "Folding canopy chair is the ultimate in design efficiency",
+          "Lightweight powder-coated steel frame; very durable 600 Denier PVC seat; wide variety of colors available",
+          "Convenient carrying case with handles unfolds to become an overhead canopy shielding from sun or sprinkles",
+          "Closed measures 36.6 inches long by 7 inches wide by 6.3 inches high",
+          "Opened measures 48.4 inches high by 33.4 inches wide by 34.2 inches long; weighs 9.46 pounds"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B001BSOOJI",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B001BSOOJI"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b001bsooji-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 205.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B001BSOOJI"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Patio Seating/Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Steel"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/18089776.jpg",
+          "alt": "Strathwood Folding Canopy Chair, Red with Silver Frame",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/18089776.jpg",
+          "src": "/images/products/tents-and-shelters/strathwood-by-amazon-com-strathwood-folding-canopy-chair-red-with-silver-frame-b001bsooji/main.webp",
+          "width": 1103,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/18089776.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7fbe20d.jpg",
+          "alt": "Strathwood Folding Canopy Chair, Red with Silver Frame",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7fbe20d.jpg",
+          "src": "/images/products/tents-and-shelters/strathwood-by-amazon-com-strathwood-folding-canopy-chair-red-with-silver-frame-b001bsooji/gallery-1.webp",
+          "width": 1108,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7fbe20d.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B001BSOOJI"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B07GYJ7D4H",
+      "fetchedAt": "2026-07-10T13:33:42.569Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07gyj7d4h",
+        "handle": "eono-amazon-brand-eono-essentials-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-two-person-sleeping-bag-32f-lightweight-and-compack-b07gyj7d4h",
+        "name": "Amazon Brand: Eono Essentials Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+        "brand": "Eono",
+        "vendor": "Eono",
+        "category": "Tents & Shelters",
+        "price": 566.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Huge Sleeping bag: 87\"×59\" ,Larger than queen size bed, wide and roomy for adults or teens or sleeping Pad in ample and comfort",
+        "description": "Huge Sleeping bag: 87\"×59\" ,Larger than queen size bed, wide and roomy for adults or teens or sleeping Pad in ample and comfort Withstands cold weather of up to 32°F, Stay warm and cozy when it's 32°F~50°F; Durable 210T Polyester outer shell, waterproof and wind resistant; Tetron/Cotton inner lining, silky extremely comfy; 300G /M2 3D cotton filling, warm and soft Camping grade polyester fabric, ideal for Camping, Backpacking, Hiking, Tent, Camper in winter and summer, indoor and outdoor use 2 in 1 design: Can be used as 2-Single Sleeping Bags or combine it into one large bag for two person, economical and practical",
+        "specs": [
+          "Huge Sleeping bag: 87\"×59\" ,Larger than queen size bed, wide and roomy for adults or teens or sleeping Pad in ample and comfort",
+          "Withstands cold weather of up to 32°F, Stay warm and cozy when it's 32°F~50°F; Durable 210T Polyester outer shell, waterproof and wind resistant; Tetron/Cotton inner lining, silky extremely comfy; 300G /M2 3D cotton filling, warm and soft",
+          "Camping grade polyester fabric, ideal for Camping, Backpacking, Hiking, Tent, Camper in winter and summer, indoor and outdoor use",
+          "2 in 1 design: Can be used as 2-Single Sleeping Bags or combine it into one large bag for two person, economical and practical"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B07GYJ7D4H",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07GYJ7D4H"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07gyj7d4h-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 566.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07GYJ7D4H"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Outdoor Recreation/Camping & Hiking/Sleeping Gear/Sleeping Bags/Rectangular Sleeping Bags"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "6.31 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12010380.jpg",
+          "alt": "Amazon Brand: Eono Essentials Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12010380.jpg",
+          "src": "/images/products/tents-and-shelters/eono-amazon-brand-eono-essentials-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-t/main.webp",
+          "width": 1000,
+          "height": 1000,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12010380.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e97ca237.jpg",
+          "alt": "Amazon Brand: Eono Essentials Double Sleeping Bag for Camping, Backpacking, Hiking, Tent, Camper Outdoor Queen Size XL Two Person Sleeping Bag 32F, Lightweight and Compack",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e97ca237.jpg",
+          "src": "/images/products/tents-and-shelters/eono-amazon-brand-eono-essentials-double-sleeping-bag-for-camping-backpacking-hiking-tent-camper-outdoor-queen-size-xl-t/gallery-1.webp",
+          "width": 1200,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e97ca237.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_4.json.gz#B07GYJ7D4H"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07V4MH3C5",
+      "fetchedAt": "2026-07-10T13:33:42.672Z",
+      "category": "Tents & Shelters",
+      "rawProduct": {
+        "id": "abo-b07v4mh3c5",
+        "handle": "amazonbasics-amazonbasics-foldable-rocking-chair-with-canopy-red-renewed-b07v4mh3c5",
+        "name": "AmazonBasics Foldable Rocking Chair with Canopy - Red (Renewed)",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Tents & Shelters",
+        "price": 503.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8E2B2F"
+        ],
+        "shortDescription": "Folding rocking chair for porch, patio, or travel",
+        "description": "",
+        "specs": [
+          "Folding rocking chair for porch, patio, or travel",
+          "Easily collapses down for storage or moving",
+          "Ergonomic nylon mesh seat with elastic cording supports your spine",
+          "Durable powder-coated steel frame with arm rests",
+          "Take on the road for travel, or use on your home porch or patio",
+          "Includes padded head rest and retractable sun canopy"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07V4MH3C5",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07V4MH3C5"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07v4mh3c5-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 503.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07V4MH3C5"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CHAIR"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Patio Furniture & Accessories/Patio Seating/Chairs/Rocking Chairs"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Alloy Steel"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "Foldable Rocking Chair with Canopy"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "25.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "38.58 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "37.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "18.3 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c8c72cf.jpg",
+          "alt": "AmazonBasics Foldable Rocking Chair with Canopy - Red (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c8c72cf.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-foldable-rocking-chair-with-canopy-red-renewed-b07v4mh3c5/main.webp",
+          "width": 734,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c8c72cf.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5cedbb93.jpg",
+          "alt": "AmazonBasics Foldable Rocking Chair with Canopy - Red (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5cedbb93.jpg",
+          "src": "/images/products/tents-and-shelters/amazonbasics-amazonbasics-foldable-rocking-chair-with-canopy-red-renewed-b07v4mh3c5/gallery-1.webp",
+          "width": 1164,
+          "height": 1200,
+          "sourceImageUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5cedbb93.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_5.json.gz#B07V4MH3C5"
+    }
+  ]
+}

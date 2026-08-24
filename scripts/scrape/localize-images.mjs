@@ -1,10 +1,19 @@
 import fs from "node:fs/promises";
+import { execFile } from "node:child_process";
+import { randomUUID } from "node:crypto";
 import path from "node:path";
+import { promisify } from "node:util";
 import sharp from "sharp";
+import { writeCatalogImage } from "./image-output.mjs";
+import { createIdSelector, selectSourcesById } from "./source-selection.mjs";
+import { resolveImageInputRoot } from "./candidate-paths.mjs";
 
+const execFileAsync = promisify(execFile);
 const minimumWidth = 700;
 const minimumHeight = 700;
 const minimumBytes = 50000;
+const maxImagesPerProduct = Number.parseInt(process.env.IMAGE_LIMIT_PER_PRODUCT ?? "2", 10);
+const localizationConcurrency = Number.parseInt(process.env.IMAGE_LOCALIZE_CONCURRENCY ?? "4", 10);
 const allowedExtensions = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 const blockedImageTokens = [
   "watermark",
@@ -21,8 +30,13 @@ const blockedImageTokens = [
 
 const root = process.cwd();
 const auditPath = path.join(root, "data", "sources", "source-audit.json");
-const rawRoot = path.join(root, "data", "raw");
+const rawRoot = resolveImageInputRoot({
+  root,
+  configuredRoot: process.env.IMAGE_INPUT_ROOT?.trim(),
+});
 const publicRoot = path.join(root, "public");
+const downloadCacheRoot = path.join(root, "data", "cache", "image-downloads");
+const aboCurationPath = path.join(root, "data", "products", "abo-curation.json");
 
 const readJson = async (filePath) =>
   JSON.parse(await fs.readFile(filePath, "utf8"));
@@ -33,13 +47,65 @@ const slugify = (value) =>
     .toLowerCase()
     .replace(/&/g, "and")
     .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 120)
+    .replace(/-+$/, "");
 
 const firstString = (...values) => {
   for (const value of values) {
     if (typeof value === "string" && value.trim()) return value.trim();
   }
   return "";
+};
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+const sanitizeUrl = (url) => {
+  if (!url) return "";
+  try {
+    const parsed = new URL(url);
+    parsed.searchParams.delete("content_token");
+    parsed.searchParams.delete("api-token");
+    parsed.searchParams.delete("content-token");
+    return parsed.toString();
+  } catch {
+    return "";
+  }
+};
+
+const getDownloadUrl = (imageUrl) => {
+  const parsed = new URL(imageUrl);
+  const contentToken = process.env.ICECAT_CONTENT_TOKEN?.trim();
+  if (
+    contentToken &&
+    parsed.hostname === "images.icecat.biz" &&
+    !parsed.searchParams.has("content_token")
+  ) {
+    parsed.searchParams.set("content_token", contentToken);
+  }
+  return parsed.toString();
+};
+
+const downloadImageWithCurl = async (imageUrl) => {
+  await fs.mkdir(downloadCacheRoot, { recursive: true });
+  const extension = path.extname(new URL(imageUrl).pathname) || ".img";
+  const tempPath = path.join(downloadCacheRoot, `${randomUUID()}${extension}`);
+  try {
+    await execFileAsync("curl.exe", [
+      "-L",
+      "--silent",
+      "--show-error",
+      "--fail",
+      "--max-time",
+      "90",
+      imageUrl,
+      "-o",
+      tempPath,
+    ]);
+    return await fs.readFile(tempPath);
+  } finally {
+    await fs.rm(tempPath, { force: true });
+  }
 };
 
 const getApprovedSources = (audit) =>
@@ -49,12 +115,15 @@ const getApprovedSources = (audit) =>
 
 const getApprovedOrigins = (sources) =>
   new Set(
-    sources.map((source) => {
-      try {
-        return new URL(source.baseUrl).origin;
-      } catch {
-        throw new Error(`Approved source "${source.id}" has invalid baseUrl.`);
-      }
+    sources.flatMap((source) => {
+      const urls = [source.baseUrl, ...(Array.isArray(source.imageOrigins) ? source.imageOrigins : [])];
+      return urls.map((url) => {
+        try {
+          return new URL(url).origin;
+        } catch {
+          throw new Error(`Approved source "${source.id}" has invalid image origin.`);
+        }
+      });
     }),
   );
 
@@ -85,20 +154,41 @@ const assertAllowedImageUrl = (imageUrl, approvedOrigins) => {
 };
 
 const fetchImageBuffer = async (imageUrl) => {
-  const response = await fetch(imageUrl, {
-    headers: { "User-Agent": "WILDPATHCatalogImageLocalizer/1.0" },
-  });
+  let lastError = null;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await fetch(getDownloadUrl(imageUrl), {
+        headers: { "User-Agent": "WILDPATHCatalogImageLocalizer/1.0" },
+        signal: AbortSignal.timeout(25000),
+      });
 
-  if (!response.ok) {
-    throw new Error(`Failed to download image ${imageUrl}: HTTP ${response.status}`);
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+
+      const buffer = Buffer.from(await response.arrayBuffer());
+      if (buffer.byteLength < minimumBytes) {
+        throw new Error(`downloaded image is below ${minimumBytes} bytes`);
+      }
+
+      return buffer;
+    } catch (error) {
+      lastError = error;
+      await sleep(650 * attempt);
+    }
   }
 
-  const buffer = Buffer.from(await response.arrayBuffer());
-  if (buffer.byteLength < minimumBytes) {
-    throw new Error(`Downloaded image is below ${minimumBytes} bytes: ${imageUrl}`);
+  try {
+    const buffer = await downloadImageWithCurl(getDownloadUrl(imageUrl));
+    if (buffer.byteLength < minimumBytes) {
+      throw new Error(`downloaded image is below ${minimumBytes} bytes`);
+    }
+    return buffer;
+  } catch (error) {
+    throw new Error(
+      `Failed to download image ${imageUrl}: ${error?.message ?? lastError?.message ?? "unknown error"}`,
+    );
   }
-
-  return buffer;
 };
 
 const localizeImage = async ({
@@ -130,17 +220,20 @@ const localizeImage = async ({
     );
   }
 
-  const fileName = index === 0 ? "main.webp" : `gallery-${index}.webp`;
-  const outputRelativePath = `/images/products/${categorySlug}/${productHandle}/${fileName}`;
-  const outputPath = path.join(publicRoot, outputRelativePath.replace(/^\//, ""));
-
-  await fs.mkdir(path.dirname(outputPath), { recursive: true });
-  await sharp(buffer)
-    .resize({ width: 1200, height: 1200, fit: "inside", withoutEnlargement: true })
-    .webp({ quality: 86 })
-    .toFile(outputPath);
-
-  const outputMetadata = await sharp(outputPath).metadata();
+  const fileStem = index === 0 ? "main" : `gallery-${index}`;
+  const outputBaseRelativePath = `/images/products/${categorySlug}/${productHandle}/${fileStem}`;
+  const outputBasePath = path.join(
+    publicRoot,
+    outputBaseRelativePath.replace(/^\//, ""),
+  );
+  const output = await writeCatalogImage({
+    buffer,
+    outputBasePath,
+    minimumBytes,
+    minimumDimension: Math.max(minimumWidth, minimumHeight),
+  });
+  const outputRelativePath = `${outputBaseRelativePath}${output.extension}`;
+  const outputMetadata = output.metadata;
 
   return {
     ...image,
@@ -148,16 +241,23 @@ const localizeImage = async ({
     alt: firstString(image.alt, image.title, productName),
     width: outputMetadata.width,
     height: outputMetadata.height,
-    sourceUrl: firstString(image.sourceUrl, sourceUrl, originalSrc),
-    sourceImageUrl: originalSrc,
+    url: sanitizeUrl(originalSrc),
+    sourceUrl: sanitizeUrl(firstString(image.sourceUrl, sourceUrl, originalSrc)),
+    sourceImageUrl: sanitizeUrl(originalSrc),
   };
 };
 
-const localizeRecordImages = async (record, approvedOrigins, fallbackCategory) => {
+const localizeRecordImages = async (record, approvedOrigins, fallbackCategory, curation) => {
   const rawProduct =
     record.rawProduct && typeof record.rawProduct === "object" ? record.rawProduct : {};
   const productHandle = slugify(firstString(rawProduct.handle, rawProduct.slug, rawProduct.id));
-  const categorySlug = slugify(firstString(rawProduct.category, record.category, fallbackCategory));
+  const curatedCategory = firstString(
+    curation?.products?.[rawProduct.id]?.category,
+    rawProduct.category,
+    record.category,
+    fallbackCategory,
+  );
+  const categorySlug = slugify(curatedCategory);
   const productName = firstString(rawProduct.name, rawProduct.title, productHandle);
   const sourceUrl = firstString(record.sourceUrl, rawProduct.sourceUrl);
 
@@ -171,19 +271,27 @@ const localizeRecordImages = async (record, approvedOrigins, fallbackCategory) =
   }
 
   const localizedImages = [];
-  for (const [index, image] of rawImages.entries()) {
-    localizedImages.push(
-      await localizeImage({
-        image,
-        index,
-        approvedOrigins,
-        categorySlug,
-        productHandle,
-        productName,
-        sourceUrl,
-      }),
-    );
+  let lastError = null;
+  for (const image of rawImages.slice(0, maxImagesPerProduct)) {
+    try {
+      localizedImages.push(
+        await localizeImage({
+          image,
+          index: localizedImages.length,
+          approvedOrigins,
+          categorySlug,
+          productHandle,
+          productName,
+          sourceUrl,
+        }),
+      );
+    } catch (error) {
+      lastError = error;
+      console.warn(`Skipped image candidate for ${productHandle}: ${error.message}`);
+    }
   }
+
+  if (localizedImages.length === 0) throw lastError ?? new Error(`Product "${productHandle}" has no usable image candidates.`);
 
   return {
     ...record,
@@ -192,7 +300,17 @@ const localizeRecordImages = async (record, approvedOrigins, fallbackCategory) =
 };
 
 const audit = await readJson(auditPath);
-const approvedSources = getApprovedSources(audit);
+const aboCuration = await readJson(aboCurationPath);
+const excludedAboProductIds = new Set(
+  Object.entries(aboCuration.products ?? {})
+    .filter(([, product]) => product?.qualityStatus === "exclude")
+    .map(([productId]) => productId),
+);
+const approvedSources = selectSourcesById(
+  getApprovedSources(audit),
+  process.env.IMAGE_SOURCE_IDS,
+);
+const shouldProcessProduct = createIdSelector(process.env.IMAGE_PRODUCT_IDS);
 
 if (approvedSources.length === 0) {
   console.error(
@@ -235,14 +353,35 @@ for (const source of approvedSources) {
     }
 
     const localizedRecords = [];
-    for (const record of records) {
-      const localizedRecord = await localizeRecordImages(
-        record,
-        approvedOrigins,
-        payload.category ?? "",
+    for (let index = 0; index < records.length; index += localizationConcurrency) {
+      const batch = records.slice(index, index + localizationConcurrency);
+      const localizedBatch = await Promise.all(
+        batch.map(async (record) => {
+          const productId = firstString(
+            record.rawProduct?.id,
+            record.rawProduct?.handle,
+          );
+          if (!shouldProcessProduct(productId) || excludedAboProductIds.has(productId)) {
+            return { record, localizedImageCount: 0 };
+          }
+          const localizedRecord = await localizeRecordImages(
+            record,
+            approvedOrigins,
+            payload.category ?? "",
+            aboCuration,
+          );
+          console.log(`Localized ${localizedRecord.rawProduct?.handle ?? localizedRecord.rawProduct?.id ?? "product"}`);
+          return {
+            record: localizedRecord,
+            localizedImageCount: localizedRecord.rawImages.length,
+          };
+        }),
       );
-      localizedRecords.push(localizedRecord);
-      localizedCount += localizedRecord.rawImages.length;
+      localizedRecords.push(...localizedBatch.map((result) => result.record));
+      localizedCount += localizedBatch.reduce(
+        (sum, result) => sum + result.localizedImageCount,
+        0,
+      );
     }
 
     const nextPayload = Array.isArray(payload)

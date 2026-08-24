@@ -1,80 +1,39 @@
 import Image from "next/image";
 import {
   ArrowRight,
-  Box,
-  MessageCircle,
-  ShieldCheck,
-  Truck
+  Compass,
+  Database,
+  ShoppingCart,
+  Tags
 } from "lucide-react";
 import { CartDrawer } from "@/components/cart-drawer";
 import { CookieBanner } from "@/components/cookie-banner";
 import { HomeProductShowcase } from "@/components/home-product-showcase";
 import { FadeIn } from "@/components/motion";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { categories, products, trips } from "@/lib/catalog";
 
-const footerColumns = [
-  {
-    title: "Shop",
-    links: [
-      { label: "New Arrivals", href: "/collections/" },
-      { label: "Tents & Shelters", href: "/collections/" },
-      { label: "Packs & Bags", href: "/collections/" },
-      { label: "Camp Kitchen", href: "/collections/" },
-      { label: "Lighting", href: "/collections/" },
-      { label: "Coolers", href: "/collections/" },
-      { label: "Hike & Explore", href: "/collections/" }
-    ]
-  },
-  {
-    title: "Learn",
-    links: [
-      { label: "Journal", href: "/journal/" },
-      { label: "Buying Guides", href: "/journal/" },
-      { label: "Gear Care", href: "/journal/" },
-      { label: "Adventure Stories", href: "/journal/" }
-    ]
-  },
-  {
-    title: "Help",
-    links: [
-      { label: "Contact Us", href: "/#newsletter" },
-      { label: "FAQs", href: "/policies/#terms" },
-      { label: "Order Tracking", href: "/policies/#shipping" },
-      { label: "Returns & Exchanges", href: "/policies/#returns" }
-    ]
-  },
-  {
-    title: "Company",
-    links: [
-      { label: "About Us", href: "/journal/" },
-      { label: "Sustainability", href: "/journal/" },
-      { label: "Careers", href: "/#newsletter" },
-      { label: "Affiliate Program", href: "/#newsletter" }
-    ]
-  }
-];
-
 const trust = [
   {
-    icon: Truck,
-    title: "Free Shipping $75+",
-    copy: "Fast, reliable shipping on all eligible orders."
+    icon: Compass,
+    title: "Curated outdoor gear",
+    copy: `${products.length} sourced products selected for weekends outside.`
   },
   {
-    icon: Box,
-    title: "60-Day Returns",
-    copy: "Not quite right? Send it back within 60 days."
+    icon: ShoppingCart,
+    title: "Build your kit",
+    copy: "Keep your selections organized in one place as you browse."
   },
   {
-    icon: ShieldCheck,
-    title: "Built to Last",
-    copy: "Quality gear backed by warranty support."
+    icon: Tags,
+    title: "Clear pricing",
+    copy: "Consistent prices make it easier to compare every category."
   },
   {
-    icon: MessageCircle,
-    title: "Real People. Real Help.",
-    copy: "Hikers and campers answer your questions."
+    icon: Database,
+    title: "Product provenance",
+    copy: "Source information stays visible on every product page."
   }
 ];
 
@@ -84,7 +43,7 @@ export default function Home() {
   return (
     <main className="page-shell" id="top">
       <SiteHeader />
-      <section className="hero" aria-label="WILDPATH hero">
+      <section className="hero" aria-label="ORSC MAKEYON hero">
         <div className="hero-bg">
           <Image
             src="/images/hero-camp.png"
@@ -180,7 +139,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="trust-strip" aria-label="Store promises">
+      <section className="trust-strip" aria-label="ORSC MAKEYON shopping principles">
         <div className="container trust-grid">
           {trust.map((item) => {
             const Icon = item.icon;
@@ -219,88 +178,33 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="newsletter" id="newsletter" aria-label="Newsletter signup">
+      <section className="newsletter" id="newsletter" aria-label="Email updates">
         <div className="container newsletter-inner">
-          <h2>Get trail-ready inspiration and early access to new gear.</h2>
+          <div>
+            <h2>Stay on the trail</h2>
+            <p className="newsletter-copy">
+              Field notes, thoughtful gear, and fresh ideas for your next
+              weekend outside.
+            </p>
+          </div>
           <form className="newsletter-form">
             <div className="newsletter-row">
               <input
                 className="input"
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Email address"
                 aria-label="Email address"
+                disabled
               />
-              <button className="button button-primary" type="submit">
-                Subscribe
+              <button className="button button-primary" type="submit" disabled>
+                Join the list
               </button>
             </div>
-            <label className="checkbox-line">
-              <input type="checkbox" defaultChecked />
-              <span>
-                Yes, I would like to receive emails from WILDPATH with gear
-                guides, new arrivals, and exclusive offers. I can unsubscribe
-                anytime.
-              </span>
-            </label>
           </form>
         </div>
       </section>
 
-      <footer className="site-footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div>
-              <div className="brand">WILDPATH</div>
-              <p>
-                Thoughtful gear for the trail and the moments that matter.
-              </p>
-            </div>
-            {footerColumns.map((column) => (
-              <div key={column.title}>
-                <h3>{column.title}</h3>
-                {column.links.map((link) => (
-                  <a href={link.href} key={link.label}>
-                    {link.label}
-                  </a>
-                ))}
-              </div>
-            ))}
-          </div>
-          <div className="footer-commerce">
-            <div className="payment-methods" aria-label="Accepted payment methods">
-              <span className="payment-title">Secure payment</span>
-              <div className="payment-rail">
-                <span className="payment-badge visa">Visa</span>
-                <span className="payment-badge mastercard" aria-label="Mastercard">
-                  <span />
-                  <span />
-                </span>
-                <span className="payment-badge amex">Amex</span>
-                <span className="payment-badge paypal">PayPal</span>
-                <span className="payment-badge apple">Apple Pay</span>
-              </div>
-            </div>
-            <div className="footer-region">
-              <span>Country</span>
-              <strong>United States</strong>
-            </div>
-            <a className="privacy-choice" href="/policies/#cookie-policy">
-              Privacy choices
-            </a>
-          </div>
-          <div className="footer-bottom">
-            <span className="footer-links">
-              <a href="/policies/#shipping">Shipping</a>
-              <a href="/policies/#returns">Returns</a>
-              <a href="/policies/#privacy">Privacy</a>
-              <a href="/policies/#terms">Terms</a>
-              <a href="/policies/#accessibility">Accessibility</a>
-              <a href="/policies/#warranty">Warranty</a>
-            </span>
-            <span className="footer-rights">(c) 2026 WILDPATH. All rights reserved.</span>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
       <CartDrawer />
       <CookieBanner />
     </main>

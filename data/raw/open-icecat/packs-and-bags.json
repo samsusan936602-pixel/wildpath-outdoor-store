@@ -1,0 +1,101 @@
+{
+  "sourceId": "open-icecat",
+  "category": "Packs & Bags",
+  "categorySlug": "packs-and-bags",
+  "importedAt": "2026-07-10T13:31:33.043Z",
+  "records": [
+    {
+      "sourceUrl": "https://data.icecat.biz/export/freexml/EN/140387920.xml",
+      "fetchedAt": "2026-07-10T13:31:24.974Z",
+      "category": "Packs & Bags",
+      "rawProduct": {
+        "id": "icecat-140387920",
+        "handle": "nilox-nilox-dry-bag-5l-yellow-black-polyvinyl-chloride-pvc-140387920",
+        "name": "Nilox Dry Bag 5L Yellow, Black Polyvinyl chloride (PVC)",
+        "brand": "Nilox",
+        "vendor": "Nilox",
+        "category": "Packs & Bags",
+        "price": 218.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "5 l, IPX6",
+        "description": "\"Your items are always dry, wherever you go<br><br>The Nilox 5 liter Dry Bag is the ideal solution to protect your personal items during any outdoor activity. Compact, resistant and practical, it is designed to accompany you to the sea, by boat, kayak, SUP or during excursions, without worries<br><br>Made of Tarpaulin PVC, it offers high resistance to water and wear. The roll-top closure guarantees a secure hold, keeping the contents dry even in the presence of intense splashes or pouring rain.<br><br>Thanks to the IPX6 certification, the dry bag is protected against strong water jets, making it perfect for the most dynamic water activities. Plus, it's compatible with all smartphones, allowing you to carry your phone safely along with your other essential items<br><br>With a capacity of 5 liters, it is ideal to carry with you:<br>Smartphone<br>Key<br>Wallet<br>Lightweight towel<br>Small personal accessories<br>The compact format makes it easy to carry and perfect for daily use on the beach or in the water\"",
+        "specs": [],
+        "sourceUrl": "https://data.icecat.biz/export/freexml/EN/140387920.xml"
+      },
+      "rawVariants": [
+        {
+          "id": "icecat-140387920-nxznwtr5l",
+          "sku": "NXZNWTR5L",
+          "title": "Default (NXZNWTR5L)",
+          "optionValues": {},
+          "price": 218.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Features",
+          "name": "Product colour",
+          "value": "Yellow, Black"
+        },
+        {
+          "group": "Features",
+          "name": "Capacity",
+          "value": "5 L"
+        },
+        {
+          "group": "Features",
+          "name": "Material",
+          "value": "Polyvinyl chloride (PVC)"
+        },
+        {
+          "group": "Features",
+          "name": "Coloration",
+          "value": "Monochromatic"
+        },
+        {
+          "group": "Features",
+          "name": "Shoulder strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Adjustable shoulder strap",
+          "value": "Yes"
+        },
+        {
+          "group": "Features",
+          "name": "Waterproof",
+          "value": "Yes"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://images.icecat.biz/img/gallery/3c135649e2306213798c2f6a78da7500aa517cc4.jpg",
+          "alt": "Nilox Dry Bag 5L Yellow, Black Polyvinyl chloride (PVC)",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/3c135649e2306213798c2f6a78da7500aa517cc4.jpg",
+          "src": "/images/products/packs-and-bags/nilox-nilox-dry-bag-5l-yellow-black-polyvinyl-chloride-pvc-140387920/main.webp",
+          "width": 767,
+          "height": 1153,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/3c135649e2306213798c2f6a78da7500aa517cc4.jpg"
+        },
+        {
+          "url": "https://images.icecat.biz/img/gallery/d9a8b744952fa6afeed1f6a160c41122082be4eb.jpg",
+          "alt": "ProductImage",
+          "sourceUrl": "https://images.icecat.biz/img/gallery/d9a8b744952fa6afeed1f6a160c41122082be4eb.jpg",
+          "src": "/images/products/packs-and-bags/nilox-nilox-dry-bag-5l-yellow-black-polyvinyl-chloride-pvc-140387920/gallery-1.webp",
+          "width": 851,
+          "height": 978,
+          "sourceImageUrl": "https://images.icecat.biz/img/gallery/d9a8b744952fa6afeed1f6a160c41122082be4eb.jpg"
+        }
+      ]
+    }
+  ]
+}

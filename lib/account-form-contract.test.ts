@@ -49,3 +49,19 @@ test("account authentication forms guard async transitions and restore recovery 
   assert.match(recover, /passwordRef\.current\?\.focus\(\)/);
   assert.match(recover, /completeHeadingRef\.current\?\.focus\(\)/);
 });
+
+test("password recovery verifies account ownership before showing password fields", () => {
+  const recover = source("../components/recover-form.tsx");
+  const provider = source("../components/customer-provider.tsx");
+
+  assert.match(provider, /checkRecoveryEmail/);
+  assert.match(provider, /hasRegisteredEmail/);
+  assert.match(recover, /checkRecoveryEmail\(email\)/);
+  assert.match(recover, /if \(!result\.ok\)/);
+  assert.match(
+    recover,
+    /if \(!result\.ok\) \{\s*setErrors\(\{ email: result\.message \}\);\s*setStatus\(""\);/
+  );
+  assert.match(recover, /href="\/account\/login\/"/);
+  assert.match(recover, /href="\/account\/register\/"/);
+});

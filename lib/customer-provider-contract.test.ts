@@ -60,6 +60,30 @@ test("customer state mutations guard against stale async data and storage clears
   assert.ok(!support.includes("localStorage"), "support metadata must not use legacy browser storage");
 });
 
+test("password recovery cannot overwrite a newer password record", () => {
+  const provider = readFileSync(
+    new URL("../components/customer-provider.tsx", import.meta.url),
+    "utf8"
+  );
+
+  for (const contract of [
+    "navigator.locks.request",
+    "CUSTOMER_PASSWORDS_KEY",
+    "parseCustomerPasswords",
+    "serializeCustomerPasswords",
+    "parseCustomerData(window.localStorage.getItem(CUSTOMER_DATA_KEY))",
+    "currentAccount.passwordHash !== verifiedAccount.passwordHash",
+    "currentAccount.passwordSalt !== verifiedAccount.passwordSalt"
+  ]) {
+    assert.ok(provider.includes(contract), `missing recovery race guard: ${contract}`);
+  }
+  assert.equal(
+    provider.match(/navigator\.locks\.request/g)?.length,
+    2,
+    "sign-in and recovery must share the password lock"
+  );
+});
+
 test("provider is the related-order ownership boundary before attachment persistence", () => {
   const provider = readFileSync(
     new URL("../components/customer-provider.tsx", import.meta.url),

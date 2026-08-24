@@ -1,0 +1,3433 @@
+{
+  "sourceId": "amazon-berkeley-objects",
+  "category": "Camp Kitchen",
+  "categorySlug": "camp-kitchen",
+  "importedAt": "2026-07-11T17:06:27.291Z",
+  "attribution": "Amazon Berkeley Objects dataset, CC BY 4.0. Credit: Amazon.com and the ABO dataset builders.",
+  "records": [
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B073Q9GT4N",
+      "fetchedAt": "2026-07-11T17:05:32.599Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b073q9gt4n",
+        "handle": "amazonbasics-amazonbasics-pre-seasoned-cast-iron-5-piece-kitchen-cookware-set-pots-and-pans-b073q9gt4n",
+        "name": "AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 33.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "预调味铸铁套装包括一个 10.5 英寸的煎锅、一个 8 英寸的长柄煎锅、一个 10.25 英寸的长柄煎锅和一个 10.25 英寸的带盖荷兰锅；可在 500 华氏度的烤箱中安全使用",
+        "description": "",
+        "specs": [
+          "预调味铸铁套装包括一个 10.5 英寸的煎锅、一个 8 英寸的长柄煎锅、一个 10.25 英寸的长柄煎锅和一个 10.25 英寸的带盖荷兰锅；可在 500 华氏度的烤箱中安全使用",
+          "在炉子或烤箱上移动或取出铸铁厨具时，请务必使用热垫、烤箱手套或隔热垫。",
+          "铸铁可均匀分布和保温；预处理产品不具有防粘功能；仅可手洗",
+          "미리 시즈닝된 주철 세트에는 27cm(10.5인치) 그리들, 20.3cm(8인치) 프라이팬, 뚜껑이 있는 27cm(10.25인치) 더치 오븐이 포함되어 있습니다. 섭씨 500도까지 오븐 사용 가능.",
+          "스토브나 오븐에서 주철 조리기구를 옮기거나 제거하는 동안 항상 핫 패드, 오븐 장갑 또는 냄비 홀더를 사용하십시오.",
+          "균일한 열 분포 및 유지를 위한 주철, 사전 시즈닝된 제품은 논스틱 기능이 없습니다. 손세척만 가능합니다.",
+          "El juego de 5 piezas de utensilios de cocina de hierro fundido viene preconizado y listo para usar; incluye una plancha de 10.5 pulgadas, una habilidad de 8 pulgadas, una habilidad de 10.25 pulgadas y un horno holandés de 10.25 pulgadas con tapa.",
+          "Construcción de hierro fundido de alta resistencia para una retención óptima del calor y un calentamiento completo y uniforme."
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B073Q9GT4N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B073Q9GT4N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b073q9gt4n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 33.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B073Q9GT4N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Cookware Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Cast Iron"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "10.63 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "12.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "14.17 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "22.43 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0a46dcb.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0a46dcb.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1a43252a.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1a43252a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c373c7a8.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c373c7a8.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B073Q9GT4N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07F2P4PRS",
+      "fetchedAt": "2026-07-11T17:05:32.714Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07f2p4prs",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-hard-anodized-concave-roti-tawa-22-5-cm-induction-and-gas-compatible-black-b07f2p4prs",
+        "name": "Amazon Brand - Solimo Hard Anodized Concave/Roti Tawa, 22.5 cm, (Induction and Gas Compatible), Black",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 56.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "हार्ड एनोडाइज्ड सतह: कुकवेयर को सख़्त, लंबे समय तक चलने और धातु की चम्मच के अनुकूल बनाता है.",
+        "description": "",
+        "specs": [
+          "हार्ड एनोडाइज्ड सतह: कुकवेयर को सख़्त, लंबे समय तक चलने और धातु की चम्मच के अनुकूल बनाता है.",
+          "4 mm मोटी हार्ड एनोडाइज्ड एल्यूमीनियम बॉडी - टिकाऊ तवा जो जल्दी और समान रूप से गर्म हो जाता है",
+          "बैकलाइट से बना रिवेटेड हैंडल: कूल टच हैंडल जो समय के साथ ढीले नहीं होते हैं",
+          "इंडक्शन कम्पेटिबल: गैस स्टोव और इंडक्शन कुकटॉप के साथ काम करता है",
+          "नॉन-स्टेनिंग हार्ड एनोडाइज्ड सतह के साथ साफ करने और रखरखाव में आसान",
+          "ऑयल, बटर या घी की सामान्य मात्रा के साथ रोजाना की कुकिंग के लिए आदर्श है",
+          "निर्माण दोष के लिए 2 साल की वारंटी",
+          "पैक में शामिल: 1-पीस सख्त एनोडाइज्ड गहरा तवा (डायमीटर: 22.5 cm, रंग: काला)"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07F2P4PRS",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07F2P4PRS"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07f2p4prs-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 56.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07F2P4PRS"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SAUTE_FRY_PAN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Tawas"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/832670bd.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Concave/Roti Tawa, 22.5 cm, (Induction and Gas Compatible), Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/832670bd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5b96f39.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Concave/Roti Tawa, 22.5 cm, (Induction and Gas Compatible), Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5b96f39.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1127d8c.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Concave/Roti Tawa, 22.5 cm, (Induction and Gas Compatible), Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1127d8c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/472f1ac0.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Concave/Roti Tawa, 22.5 cm, (Induction and Gas Compatible), Black",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/472f1ac0.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07F2P4PRS"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B07B4Y45MD",
+      "fetchedAt": "2026-07-11T17:05:32.916Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07b4y45md",
+        "handle": "amazonbasics-amazonbasics-enameled-cast-iron-covered-casserole-skillet-3-3-quart-green-b07b4y45md",
+        "name": "AmazonBasics Enameled Cast Iron Covered Casserole Skillet, 3.3-Quart, Green",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 143.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#3f6f4e"
+        ],
+        "shortDescription": "Enameled cast-iron cast iron for even heat distribution and retention vitreous enamel finish won’t react to food can be used to marinate, cook, and store food loop side handles for easy transport secure-fitting lid oven-safe to 400 degrees F",
+        "description": "",
+        "specs": [
+          "Enameled cast-iron cast iron for even heat distribution and retention vitreous enamel finish won’t react to food can be used to marinate, cook, and store food loop side handles for easy transport secure-fitting lid oven-safe to 400 degrees F"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B07B4Y45MD",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07B4Y45MD"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07b4y45md-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 143.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07B4Y45MD"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "CASSEROLES"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Cookware/Baking Dishes/Casserole Dishes"
+        },
+        {
+          "group": "Material",
+          "name": "Finish",
+          "value": "Enamel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "12.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.03 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "12.24 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7ad68155.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Casserole Skillet, 3.3-Quart, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7ad68155.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98d0ae6a.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Casserole Skillet, 3.3-Quart, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98d0ae6a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/780056c4.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Casserole Skillet, 3.3-Quart, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/780056c4.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67cc2064.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Casserole Skillet, 3.3-Quart, Green",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67cc2064.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07B4Y45MD"
+    },
+    {
+      "sourceUrl": "https://www.amazon.co.uk/dp/B081413MS8",
+      "fetchedAt": "2026-07-11T17:05:33.599Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b081413ms8",
+        "handle": "amazonbasics-amazonbasics-sx-75qtz-enamelled-cast-iron-dutch-oven-6-9-l-purple-b081413ms8",
+        "name": "AmazonBasics SX-75QTZ Enamelled Cast Iron Dutch Oven - 6.9 l, Purple",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 193.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "6.9 l cast iron dutch oven pot for cooking and baking in the oven or on the stove top; Oven safe up to 204°C",
+        "description": "",
+        "specs": [
+          "6.9 l cast iron dutch oven pot for cooking and baking in the oven or on the stove top; Oven safe up to 204°C",
+          "Smooth enamel finish provides long-lasting durability and non-stick convenience",
+          "Cast iron provides even heat distribution and retention; Hand wash only",
+          "Dual side handles and fitted lid",
+          "Roast meat, bake bread, marinate food, sauté vegetables, prepare soups, stews, casseroles and more"
+        ],
+        "sourceUrl": "https://www.amazon.co.uk/dp/B081413MS8",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B081413MS8"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b081413ms8-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 193.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "GB"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B081413MS8"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Home & Garden/Home & Kitchen/Categories/Cooking & Dining/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "7.56 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "11.81 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "14.4 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "16.29 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/90/90cd9cf3.jpg",
+          "alt": "AmazonBasics SX-75QTZ Enamelled Cast Iron Dutch Oven - 6.9 l , Purple",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/90/90cd9cf3.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7d64d492.jpg",
+          "alt": "AmazonBasics SX-75QTZ Enamelled Cast Iron Dutch Oven - 6.9 l , Purple",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7d64d492.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e817aa56.jpg",
+          "alt": "AmazonBasics SX-75QTZ Enamelled Cast Iron Dutch Oven - 6.9 l , Purple",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e817aa56.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B081413MS8"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P6R7BD4",
+      "fetchedAt": "2026-07-11T17:05:34.035Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p6r7bd4",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-non-stick-kadhai-24cm-granite-finish-5-layer-coating-induction-and-gas-stove-compatible-b07p6r7bd4",
+        "name": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 118.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "100% വിർജിൻ അലുമിനിയം ഫലപ്രദമായ താപ വിതരണം നൽകുന്നു",
+        "description": "",
+        "specs": [
+          "100% വിർജിൻ അലുമിനിയം ഫലപ്രദമായ താപ വിതരണം നൽകുന്നു",
+          "അളവുകൾ- വ്യാസം: 24 cms, ആഴം: 7 cms, കനം: 0.26 cms",
+          "പാക്കേജിൽ അടങ്ങിയിരിക്കുന്നത് - 1 Solimo നോൺ സ്റ്റിക്ക് കടായ്; ശേഷി: 2.5 L",
+          "Perfluorooctanoic ആസിഡ് (PFOA), ലീഡ്-രഹിത ഫുഡ്-ഗ്രേഡ് ഉപരിതലവും ഉപയോഗിക്കാൻ സുരക്ഷിതമാണ്",
+          "എണ്ണയില്ലാതെ ആരോഗ്യകരമായ പാചകത്തിനായി നോൺ-സ്റ്റിക്ക് 5 ലെയർ ഗ്രാനൈറ്റ് കോട്ടിംഗ്",
+          "ഹൈ-എൻഡ് ഇൻഡക്ഷൻ ഫ്രണ്ട്ലി പ്ലേറ്റ് ഉള്ള അധിക കട്ടിയുള്ള ബേസ് ബാലൻസ് നൽകുകയും ചുരുങ്ങുന്നത് തടയുകയും ചെയ്യുന്നു",
+          "ഉയർന്ന താപനില പ്രതിരോധശേഷിയുള്ളതും (HTR) പുറം പ്രതലം ദീർഘകാലം നിലനിൽക്കുന്നതുമാണ്",
+          "8 cm നീളമുള്ള സോഫ്റ്റ്-ടച്ച് ഡിസൈനർ ഫിനിഷ് സൈഡ് ഹാൻഡിലുകൾ ഉറച്ച ഗ്രിപ്പ് വാഗ്ദാനം ചെയ്യുന്നു"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P6R7BD4",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R7BD4"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p6r7bd4-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 118.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P6R7BD4"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/876986ec.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/876986ec.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4ba85791.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4ba85791.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c19af762.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c19af762.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/6354dbad.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/6354dbad.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83aea7d6.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Kadhai (24cm, Granite finish, 5 layer coating, Induction and Gas stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83aea7d6.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R7BD4"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07VGGLDYN",
+      "fetchedAt": "2026-07-11T17:05:34.059Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07vggldyn",
+        "handle": "amazonbasics-amazonbasics-premium-enameled-cast-iron-oval-dutch-oven-6-3-quart-deep-grey-b07vggldyn",
+        "name": "AmazonBasics Premium Enameled Cast Iron Oval Dutch Oven, 6.3-Quart, Deep Grey",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 86.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#8b8f8d"
+        ],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.in/dp/B07VGGLDYN",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07VGGLDYN"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07vggldyn-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 86.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07VGGLDYN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.39 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.05 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.03 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "14.77 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b6397f24.jpg",
+          "alt": "AmazonBasics Premium Enameled Cast Iron Oval Dutch Oven, 6.3-Quart, Deep Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b6397f24.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/96bc0cce.jpg",
+          "alt": "AmazonBasics Premium Enameled Cast Iron Oval Dutch Oven, 6.3-Quart, Deep Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/96bc0cce.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/61debb0a.jpg",
+          "alt": "AmazonBasics Premium Enameled Cast Iron Oval Dutch Oven, 6.3-Quart, Deep Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/61debb0a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee4a8c3c.jpg",
+          "alt": "AmazonBasics Premium Enameled Cast Iron Oval Dutch Oven, 6.3-Quart, Deep Grey",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee4a8c3c.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07VGGLDYN"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07NMKV9DK",
+      "fetchedAt": "2026-07-11T17:05:34.552Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07nmkv9dk",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-premium-stainless-steel-16cm-saucepan-with-lid-b07nmkv9dk",
+        "name": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 188.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "समान / त्वरित गर्मी वितरण के लिए स्टील परतों के बीच एल्यूमीनियम डिस्क तल के साथ 304 स्टेनलेस स्टील से बना",
+        "description": "",
+        "specs": [
+          "समान / त्वरित गर्मी वितरण के लिए स्टील परतों के बीच एल्यूमीनियम डिस्क तल के साथ 304 स्टेनलेस स्टील से बना",
+          "भोजन देखने के लिए स्टीम वेंट के साथ टेम्पर्ड ग्लास का ढक्कन और सील प्रदान करता है",
+          "रंग: तांबा, मटीरियल: स्टेनलेस स्टील",
+          "पैकेज में शामिल: 1 पीस ग्लास ढक्कन और 1 पीस पॉट",
+          "Made from 304 stainless steel with impact-bonded aluminium base for quick and even heat distribution",
+          "Tempered & thermal shock resistant glass lid with steam vent to view food and provides a seal",
+          "Cool-touch handle for a firm grip",
+          "Tested to withstand high temperature of upto 180degree Celsius"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07NMKV9DK",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07NMKV9DK"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07nmkv9dk-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 188.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07NMKV9DK"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Saucepans"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Stainless Steel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.3149606245 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "6.692913379 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "13.4251968367 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.86951998176 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43947df7.jpg",
+          "alt": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43947df7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/21fb4e60.jpg",
+          "alt": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/21fb4e60.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6ef9540f.jpg",
+          "alt": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6ef9540f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d9098f59.jpg",
+          "alt": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d9098f59.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57289b48.jpg",
+          "alt": "Amazon Brand - Solimo Premium Stainless Steel 16cm Saucepan with lid",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57289b48.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07NMKV9DK"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B072WX4NBZ",
+      "fetchedAt": "2026-07-11T17:05:34.731Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b072wx4nbz",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-3-piece-stainless-steel-sauce-pan-set-b072wx4nbz",
+        "name": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 38.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "14cm, 16 cm और 18 cm डायमीटर वाले 3 सॉस पैन का सेट",
+        "description": "",
+        "specs": [
+          "14cm, 16 cm और 18 cm डायमीटर वाले 3 सॉस पैन का सेट",
+          "यह भोजन श्रेणी स्टेनलेस स्टील से बना है.",
+          "0.6mm मोटा सॉसपैन ऊंचे और नीचे तापमान पर एक समान रूप से पकाता है",
+          "केवल गैस स्टोव के साथ इस्तेमाल होने वाला",
+          "कूल टच बेकलाइट हैंडल हीट के प्रति बेहतर रेज़िस्टेंस देता है",
+          "साफ़ करने में आसान.",
+          "पैकेज में शामिल: 1 स्टेनलेस स्टील सॉस पैन (डायमीटर: 14 cm, वॉल्यूम: 1 लीटर), 1 स्टेनलेस स्टील सॉस पैन (डायमीटर: 16 cm, वॉल्यूम: 1.2 लीटर), 1 स्टेनलेस स्टील सॉस पैन (डायमीटर: 18 cm, वॉल्यूम: 1.4 लीटर)",
+          "Set of 3 sauce pans with diameter of 14cm, 16 cm and 18 cm, respectively"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B072WX4NBZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B072WX4NBZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b072wx4nbz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 38.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B072WX4NBZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Saucepans"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Stainless Steel"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "3 Piece"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "2.5463391261 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e9b2eed.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e9b2eed.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/ed262e15.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/ed262e15.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5cf3d97.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5cf3d97.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/cec1ffe2.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/cec1ffe2.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1bd5e8a7.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Stainless Steel Sauce Pan Set",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1bd5e8a7.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B072WX4NBZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B081TGCNF3",
+      "fetchedAt": "2026-07-11T17:05:34.896Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b081tgcnf3",
+        "handle": "amazonbasics-amazonbasics-8-piece-non-stick-cookware-set-without-induction-base-b081tgcnf3",
+        "name": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 96.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "8-piece non-stick cookware set for daily home cooking includes 2 fry pans, 1 saucepan with lid, 2 casserole pans with lids, and a utensil set with soup ladle, slotted turner and serving spoon",
+        "description": "",
+        "specs": [
+          "8-piece non-stick cookware set for daily home cooking includes 2 fry pans, 1 saucepan with lid, 2 casserole pans with lids, and a utensil set with soup ladle, slotted turner and serving spoon",
+          "Aluminium body with non-stick coating offers the ease of cooking and cleaning",
+          "BPA-free and safe to use",
+          "Soft-touch riveted handles to protect your hands from heat transfer",
+          "Spiral bottom helps heat and cook food evenly",
+          "Vented glass lid lets steam escape",
+          "Compatible with gas stove only; Do not use on induction cooktop",
+          "Hand wash only; not dishwasher safe"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B081TGCNF3",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B081TGCNF3"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b081tgcnf3-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 96.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B081TGCNF3"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Tableware/Cutlery & Flatware/Spoons/Serving Spoons"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "8 piece"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/728d125c.jpg",
+          "alt": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/728d125c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3aa5f670.jpg",
+          "alt": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3aa5f670.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a13461f1.jpg",
+          "alt": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a13461f1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fef9fa70.jpg",
+          "alt": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fef9fa70.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83101d9b.jpg",
+          "alt": "AmazonBasics - 8 Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83101d9b.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B081TGCNF3"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P6R6JYP",
+      "fetchedAt": "2026-07-11T17:05:34.948Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p6r6jyp",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-hard-anodized-deep-kadhai-1-litre-b07p6r6jyp",
+        "name": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 35.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Hindalco യിൽ നിന്നുള്ള ഉയർന്ന നിലവാരമുള്ള 100% ഫുഡ് ഗ്രേഡ് വിർജിൻ അലുമിനിയത്തിൽ നിന്ന് നിർമ്മിച്ചത്",
+        "description": "",
+        "specs": [
+          "Hindalco യിൽ നിന്നുള്ള ഉയർന്ന നിലവാരമുള്ള 100% ഫുഡ് ഗ്രേഡ് വിർജിൻ അലുമിനിയത്തിൽ നിന്ന് നിർമ്മിച്ചത്",
+          "18 cm (വ്യാസം) കടായി പച്ചക്കറികൾ, മാംസം, ഗ്രേവി, വഴറ്റൽ, ഡീപ് ഫ്രൈയിംഗ് തുടങ്ങിയവയ്ക്ക് അനുയോജ്യമാണ്",
+          "ഉൽപ്പന്നത്തിൽ ഉയർന്ന നിലവാരമുള്ള ഹാർഡ് അനോഡൈസ്ഡ് കോട്ടിംഗ് (46 മൈക്രോൺ) പോറലിനെ പ്രതിരോധിക്കുകയും ഈടുനിൽക്കുകയും ചെയ്യുന്നു",
+          "ഹെവി ഗേജ് മെറ്റീരിയൽ; വിഷരഹിതവും പുനരുപയോഗിക്കാത്തതും; മികച്ച താപ വിതരണം നൽകുന്നു",
+          "വൃത്തിയാക്കാനും സംഭരിക്കാനും എളുപ്പമാണ്",
+          "ഉയർന്ന നിലവാരമുള്ള ബേക്കലൈറ്റ് ഹാൻഡിൽ കൈകൾക്ക് ചൂട് കൈമാറ്റം തടയുകയും സുഖപ്രദമായ ഗ്രിപ്പും നൽകുകയും ചെയ്യുന്നു",
+          "Made from high quality 100% food grade virgin Aluminium sourced from Hindalco",
+          "18 cm (diameter) Kadhai that is ideal for cooking vegetables, meat, gravies, sauteing, deep frying etc"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P6R6JYP",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6JYP"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p6r6jyp-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 35.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P6R6JYP"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8bec1c4c.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8bec1c4c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c8df5c1.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c8df5c1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/55885929.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/55885929.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a3a00b22.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a3a00b22.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2c62486.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (1 litre)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2c62486.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6JYP"
+    },
+    {
+      "sourceUrl": "https://www.amazon.se/dp/B07Y6TRH27",
+      "fetchedAt": "2026-07-11T17:05:35.195Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07y6trh27",
+        "handle": "amazonbasics-amazonbasics-emaljerad-gjutj-rn-holl-ndsk-ugn-6-kvarts-ljusrosa-b07y6trh27",
+        "name": "AmazonBasics emaljerad gjutjärn holländsk ugn - 6-kvarts, ljusrosa",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 147.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "AmazonBasics emaljerad gjutjärn holländsk ugn – 6-kvarts, ljusrosa",
+        "description": "",
+        "specs": [
+          "AmazonBasics emaljerad gjutjärn holländsk ugn – 6-kvarts, ljusrosa",
+          "Innehåll kommer snart",
+          "Ett Amazon-märke"
+        ],
+        "sourceUrl": "https://www.amazon.se/dp/B07Y6TRH27",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07Y6TRH27"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07y6trh27-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 147.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "SE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07Y6TRH27"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Kategorier/Kök/Grytor, kastruller & stekpannor/Kastruller & stekpannor/Gjutjärnsgrytor"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "7.08 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "11.02 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "13.54 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "13.05 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9ac2f5bc.jpg",
+          "alt": "AmazonBasics emaljerad gjutjärn holländsk ugn - 6-kvarts, ljusrosa",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9ac2f5bc.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b62ac001.jpg",
+          "alt": "AmazonBasics emaljerad gjutjärn holländsk ugn - 6-kvarts, ljusrosa",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b62ac001.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f739f41e.jpg",
+          "alt": "AmazonBasics emaljerad gjutjärn holländsk ugn - 6-kvarts, ljusrosa",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f739f41e.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07Y6TRH27"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P6R6K1N",
+      "fetchedAt": "2026-07-11T17:05:35.275Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p6r6k1n",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-non-stick-appachetty-wok-with-lid-22cm-2-layer-coating-b07p6r6k1n",
+        "name": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 176.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "100% వర్జిన్ అల్యూమినియం సమర్థవంతమైన ఉష్ణ పంపిణీని అందిస్తుంది",
+        "description": "",
+        "specs": [
+          "100% వర్జిన్ అల్యూమినియం సమర్థవంతమైన ఉష్ణ పంపిణీని అందిస్తుంది",
+          "ప్యాకేజీ విషయాలు- 1 నాన్ స్టిక్ అప్పచీ / వోక్ మూతతో; సామర్థ్యం: 1 L",
+          "పెర్ఫ్లూరోక్యూటోనిక్ యాసిడ్ (PFOA) మరియు లెడ్ లేని ఫుడ్ గ్రేడ్ ఉపరితలం ఉపయోగించడానికి సురక్షితం",
+          "నూనె లేని మరియు ఆరోగ్యకరమైన వంట కోసం 2 పొరల నాన్-స్టిక్ పూత",
+          "అదనపు మందపాటి బేస్ సమతుల్యతను అందిస్తుంది మరియు వార్పింగ్ను నిరోధిస్తుంది",
+          "అధిక ఉష్ణోగ్రత నిరోధకత (HTR) బయటి ఉపరితల పూత దీర్ఘకాలం ఉంటుంది",
+          "7 cm పొడవైన కూల్-టచ్ బేక్లైట్ సైడ్ హ్యాండిల్స్ గట్టి పట్టును అందిస్తాయి",
+          "సాంప్రదాయ అప్పం, స్టిర్-ఫ్రైస్, వంటకాలు మరియు కూరలు, మరియు చేపలు, కూరగాయలు మొదలైనవి ఉడికించడానికి అనువైనది..."
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P6R6K1N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6K1N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p6r6k1n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 176.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P6R6K1N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa5b655d.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa5b655d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a2c61a8.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a2c61a8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6ff37ce.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6ff37ce.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8158557.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8158557.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a593a1f2.jpg",
+          "alt": "Amazon Brand - Solimo Non Stick Appachetty/Wok with Lid (22cm, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a593a1f2.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6K1N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com/dp/B07BLCDMJJ",
+      "fetchedAt": "2026-07-11T17:05:35.926Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07blcdmjj",
+        "handle": "stone-and-beam-amazon-brand-stone-and-beam-tri-ply-stainless-steel-stockpot-12-quart-b07blcdmjj",
+        "name": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+        "brand": "Stone & Beam",
+        "vendor": "Stone & Beam",
+        "category": "Camp Kitchen",
+        "price": 103.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "이 3중 조리기구로 두 세계의 장점을 누릴 수 있습니다. 스테인리스 스틸의 내구성과 쉬운 세척과 알루미늄의 균일한 열 분포. 가스나 전기 스토브와 오븐에서 사용할 수 있습니다. 편안한 그립감의 손잡이는 추가 보너스입니다.",
+        "description": "",
+        "specs": [
+          "이 3중 조리기구로 두 세계의 장점을 누릴 수 있습니다. 스테인리스 스틸의 내구성과 쉬운 세척과 알루미늄의 균일한 열 분포. 가스나 전기 스토브와 오븐에서 사용할 수 있습니다. 편안한 그립감의 손잡이는 추가 보너스입니다.",
+          "80% 스테인리스 스틸/20% 알루미늄, 두 층 사이의 알루미늄 레이어",
+          "내구성이 뛰어나고 청소가 쉬우며 스토브탑이나 오븐에서 사용할 수 있습니다.",
+          "식기 세척기 사용 가능; 먼지제거 패드나 독한 세제를 사용하지 마십시오.",
+          "27.94cm 너비 x 7.75cm 높이 2.25cm 손잡이",
+          "통기성 뚜껑이 있는 12-쿼트 육수 냄비 1개.",
+          "这款三层厨具让您尽享两全其美：不锈钢的耐用性和易于清洁，铝的均匀热分布。 可用于燃气灶、电炉和烤箱。 舒适的握把是额外赠品。",
+          "80% 不锈钢/20% 铝；两层不锈钢之间有一层铝层"
+        ],
+        "sourceUrl": "https://www.amazon.com/dp/B07BLCDMJJ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07BLCDMJJ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07blcdmjj-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 103.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "US"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07BLCDMJJ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Steamers, Stock & Pasta Pots/Stockpots"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Stainless Steel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "11.22 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "10.24 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.75 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "7.392 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7c/7cf1aaa8.jpg",
+          "alt": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7c/7cf1aaa8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d36df17d.jpg",
+          "alt": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d36df17d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ebfa7a.jpg",
+          "alt": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ebfa7a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/6821e6dd.jpg",
+          "alt": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/6821e6dd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/581c2dcb.jpg",
+          "alt": "Amazon Brand – Stone & Beam Tri-Ply Stainless Steel Stockpot, 12-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/581c2dcb.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07BLCDMJJ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P6R6MQ5",
+      "fetchedAt": "2026-07-11T17:05:36.276Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p6r6mq5",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-hard-anodized-deep-kadhai-2-5-litres-b07p6r6mq5",
+        "name": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 154.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Hindalco నుండి సేకరించిన అత్యత్తమ నాణ్యత గల 100% ఫుడ్ గ్రేడ్ వర్జిన్ అల్యూమినియం నుండి తయారైనది",
+        "description": "",
+        "specs": [
+          "Hindalco నుండి సేకరించిన అత్యత్తమ నాణ్యత గల 100% ఫుడ్ గ్రేడ్ వర్జిన్ అల్యూమినియం నుండి తయారైనది",
+          "30 cm (వ్యాసం) కడాయ్ అనేది కూరగాయలు, మాంసం, గ్రేవీలు, సాటరింగ్, డీప్ ఫ్రైయింగ్ మొదలైన వాటికోసం అనువుగా ఉంటుంది.",
+          "అధిక నాణ్యత గల 4 పొరల హార్డ్ ఆనోడైజ్ చెసిన పూత (46 మైక్రాన్లు) ఉండడం వల్ల ఈ ఉత్పత్తి మీద గీతలు పడకుండా నిరోధిస్తుంది, మన్నికైనది, విషపూరితం కానిది, రియాక్టివ్ కానిది మరియు గొప్ప ఉష్ణ పంపిణీ గుణం కలిగినది",
+          "694 g బరువుతో హెవీ గేజ్ మెటీరియల్ కలిగినది",
+          "శుభ్రపరచడం మరియు స్టోర్ చేయడం సులభం",
+          "కొలతలు - 24 cm డయామీటర్, మొత్తం పొడవు 32 cm, 7.9 cm లోతు మరియు 3 mm మందం",
+          "అధిక నాణ్యత గల బేకెలైట్ హ్యాండిల్ అనేది చేతులకు వేడి తగలకుండా నిరోధిస్తుంది మరియు సౌకర్యవంతంగా పట్టుకునే అవకాశం కల్పిస్తుంది",
+          "ഉയർന്ന നിലവാരമുള്ള 100% പാചകം ചെയ്യാവുന്ന വിഭാഗത്തിലും സ്വാഭാവികാവസ്ഥയിലുമുള്ള അലുമിനിയം Hindalco- യിൽ നിന്ന് നിർമ്മിച്ചതാണ്"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P6R6MQ5",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6MQ5"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p6r6mq5-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 154.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P6R6MQ5"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f4746dd0.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f4746dd0.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58c43035.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58c43035.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36a6818b.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36a6818b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f37aaacf.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f37aaacf.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/efe19e75.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Deep Kadhai (2.5 litres)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/efe19e75.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B07P6R6MQ5"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ae/dp/B073Q8LMLT",
+      "fetchedAt": "2026-07-11T17:05:36.605Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b073q8lmlt",
+        "handle": "amazonbasics-amazonbasics-pre-seasoned-cast-iron-pizza-pan-b073q8lmlt",
+        "name": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 122.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "13.5-inch pre-seasoned cast-iron pizza pan for baking pizza to delicious perfection",
+        "description": "An Amazon Brand.",
+        "specs": [
+          "13.5-inch pre-seasoned cast-iron pizza pan for baking pizza to delicious perfection",
+          "Heavy-duty cast-iron construction provides optimal heat retention and thorough, even heating",
+          "2 loop side handles for a steady, secure hold when lifting or carrying",
+          "Oven-safe to 500 degrees F; suitable for all cooking surfaces; hand wash only (NOT dishwasher safe)",
+          "Backed by an AmazonBasics limited 1-year warranty",
+          "صينية بيتزا من الحديد المسبوك مسبقًا، 13.97 سم، من أجل خبز البيتزا إلى الكمال اللذيذ.",
+          "هيكل من الحديد الزهر عالي التحمل يوفر احتكاكًا مثاليًا للحرارة، بالإضافة إلى تسخين متساوي.",
+          "مقبضان جانبيان من أجل تثبيت ثابت وآمن عند الرفع أو الحمل."
+        ],
+        "sourceUrl": "https://www.amazon.ae/dp/B073Q8LMLT",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B073Q8LMLT"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b073q8lmlt-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 122.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AE"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B073Q8LMLT"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "BAKING_PAN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Bakeware/Sheets & Grates/Pizza Pans"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "cast iron"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "1.14 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "16.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "6.72 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3ace1a12.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3ace1a12.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bfde745a.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bfde745a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95b69bc8.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95b69bc8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2a7ab74.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2a7ab74.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/993d28a4.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Pizza Pan",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/993d28a4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B073Q8LMLT"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B08352HDK1",
+      "fetchedAt": "2026-07-11T17:05:36.838Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b08352hdk1",
+        "handle": "amazoncommercial-amazoncommercial-14-non-stick-stainless-steel-aluminum-clad-fry-pan-with-with-non-stick-coating-and-helper-handle-b08352hdk1",
+        "name": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+        "brand": "AmazonCommercial",
+        "vendor": "AmazonCommercial",
+        "category": "Camp Kitchen",
+        "price": 142.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "",
+        "description": "",
+        "specs": [],
+        "sourceUrl": "https://www.amazon.in/dp/B08352HDK1",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B08352HDK1"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08352hdk1-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 142.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08352HDK1"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SAUTE_FRY_PAN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Frying Pans"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "with helper handle"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "3.74015748 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "14.96062992 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "27.36220472 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "4.63724 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7e/7ecde3e1.jpg",
+          "alt": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7e/7ecde3e1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a7ad23b.jpg",
+          "alt": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a7ad23b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e3429b49.jpg",
+          "alt": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e3429b49.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/74013343.jpg",
+          "alt": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/74013343.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a618459.jpg",
+          "alt": "AmazonCommercial 14\" Non-Stick Stainless Steel Aluminum-Clad Fry Pan with with Non-stick Coating and Helper Handle",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a618459.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_0.json.gz#B08352HDK1"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P8ZW53N",
+      "fetchedAt": "2026-07-11T17:05:37.349Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p8zw53n",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-hard-anodized-roti-tawa-with-bakelite-wire-handle-25cm-4mm-thickness-b07p8zw53n",
+        "name": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 77.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Hindalco నుండి లభించే అధిక నాణ్యత గల 100% ఫుడ్ గ్రేడ్ వర్జిన్ అల్యూమినియం నుండి తయారు చేయబడింది",
+        "description": "",
+        "specs": [
+          "Hindalco నుండి లభించే అధిక నాణ్యత గల 100% ఫుడ్ గ్రేడ్ వర్జిన్ అల్యూమినియం నుండి తయారు చేయబడింది",
+          "25 cm (వ్యాసం) తవా చిన్న సైజు రోటీలు/చపాతీలు / ఇతర పాన్ కేక్లను తయారు చేయడానికి అనువైనది",
+          "ఉత్పత్తిపై అధిక నాణ్యత గల 3 పొరల హార్డ్ యానోడైజ్డ్ పూత (35 మైక్రాన్) గీతలు పడకుండా చేస్తుంది, మన్నికైనది, విషపూరితం కానిది, రియాక్టివ్ కానిది మరియు గొప్ప ఉష్ణ పంపిణీని అందిస్తుంది",
+          "520 g బరువుతో హెవీ గేజ్ మెటీరియల్",
+          "శుభ్రపరచడం మరియు నిల్వ చేయడం సులభం",
+          "కొలతలు - 23 cm వ్యాసం, మొత్తం పొడవు 42 cm, 1.6 cm లోతు మరియు 4 mm మందం",
+          "బేకలైట్ స్లీవ్తో అధిక నాణ్యత గల వైర్ హ్యాండిల్, ఇది చేతులకు వేడి బదిలీని నిరోధిస్తుంది మరియు సౌకర్యవంతమైన పట్టును కూడా అందిస్తుంది",
+          "Hindalco യിൽ നിന്നുള്ള ഉയർന്ന നിലവാരമുള്ള 100% ഫുഡ് ഗ്രേഡ് വിർജിൻ അലുമിനിയത്തിൽ നിന്ന് നിർമ്മിച്ചത്"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P8ZW53N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07P8ZW53N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p8zw53n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 77.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P8ZW53N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/68b6b197.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/68b6b197.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c0/c0e42b84.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c0/c0e42b84.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80007b15.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80007b15.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/9636d713.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/9636d713.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cbce9215.jpg",
+          "alt": "Amazon Brand - Solimo Hard Anodized Roti Tawa with Bakelite Wire Handle (25cm, 4mm thickness)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cbce9215.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07P8ZW53N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B073Q9VDCS",
+      "fetchedAt": "2026-07-11T17:05:37.576Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b073q9vdcs",
+        "handle": "amazonbasics-amazonbasics-enameled-cast-iron-covered-dutch-oven-4-3-quart-red-b073q9vdcs",
+        "name": "AmazonBasics Enameled Cast Iron Covered Dutch Oven, 4.3-Quart, Red",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 25.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "Red 4.5-quart enameled cast-iron Dutch oven for baking, broiling, braising, roasting, and more",
+        "description": "",
+        "specs": [
+          "Red 4.5-quart enameled cast-iron Dutch oven for baking, broiling, braising, roasting, and more",
+          "Made of heavy-duty cast iron for thorough, even heating and optimal cooking performance",
+          "Enamel finish won’t react to food,  pot can be used to marinate, cook, and store food"
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B073Q9VDCS",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B073Q9VDCS"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b073q9vdcs-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 25.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B073Q9VDCS"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Cast Iron"
+        },
+        {
+          "group": "Material",
+          "name": "Finish",
+          "value": "Enamel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6.53 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.96 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "12.44 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "11.18 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b08f8d1e.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Dutch Oven, 4.3-Quart, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b08f8d1e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1ba381d1.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Dutch Oven, 4.3-Quart, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1ba381d1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b7b84f7e.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Dutch Oven, 4.3-Quart, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b7b84f7e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1ab6fb3c.jpg",
+          "alt": "AmazonBasics Enameled Cast Iron Covered Dutch Oven, 4.3-Quart, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1ab6fb3c.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B073Q9VDCS"
+    },
+    {
+      "sourceUrl": "https://www.amazon.com.au/dp/B07VGG9WXV",
+      "fetchedAt": "2026-07-11T17:05:38.080Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07vgg9wxv",
+        "handle": "amazonbasics-amazonbasics-z4715mr-premium-enameled-cast-iron-oval-dutch-oven-6-quart-deep-cranberry-b07vgg9wxv",
+        "name": "AmazonBasics Z4715MR Premium Enameled Cast Iron Oval Dutch Oven, 6-Quart, Deep Cranberry",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 127.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "6.3-quart cast iron dutch oven pot for cooking and baking in the oven or on the stovetop; Oven safe up to 400 degrees",
+        "description": "",
+        "specs": [
+          "6.3-quart cast iron dutch oven pot for cooking and baking in the oven or on the stovetop; Oven safe up to 400 degrees",
+          "Smooth enamel finish provides long-lasting durability and non-stick convenience",
+          "Cast iron provides even heat distribution and retention; Hand wash only",
+          "Dual side handles and fitted lid with self-circulating bumps that help evenly distribute steam",
+          "Roast meat, bake bread, marinate food, sauté vegetables, prepare soups, stews, casseroles, and more",
+          "Backed by an AmazonBasics limited 1-year warranty"
+        ],
+        "sourceUrl": "https://www.amazon.com.au/dp/B07VGG9WXV",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VGG9WXV"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07vgg9wxv-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 127.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "AU"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07VGG9WXV"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Iron"
+        },
+        {
+          "group": "Material",
+          "name": "Finish",
+          "value": "Enamel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.39 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.05 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "15.03 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "14.77 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32861cee.jpg",
+          "alt": "AmazonBasics Z4715MR Premium Enameled Cast Iron Oval Dutch Oven, 6-Quart, Deep Cranberry",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32861cee.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42bfb08f.jpg",
+          "alt": "AmazonBasics Z4715MR Premium Enameled Cast Iron Oval Dutch Oven, 6-Quart, Deep Cranberry",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42bfb08f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/960cf1d7.jpg",
+          "alt": "AmazonBasics Z4715MR Premium Enameled Cast Iron Oval Dutch Oven, 6-Quart, Deep Cranberry",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/960cf1d7.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b1dfcc4.jpg",
+          "alt": "AmazonBasics Z4715MR Premium Enameled Cast Iron Oval Dutch Oven, 6-Quart, Deep Cranberry",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b1dfcc4.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VGG9WXV"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07WJB7L47",
+      "fetchedAt": "2026-07-11T17:05:38.327Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07wjb7l47",
+        "handle": "amazon-brand-solimo-renewed-amazon-brand-solimo-aluminium-outer-lid-pressure-cooker-3l-isi-certified-gas-stove-compatible-b07wjb7l47",
+        "name": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 171.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#b8b8b8"
+        ],
+        "shortDescription": "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+        "description": "",
+        "specs": [
+          "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+          "A high-quality pressure cooker built using 100% virgin food grade Aluminium from Hindalco",
+          "Contains 1 Pressure cooker base, 1 Lid, 1 Whistle valve, and 1 gasket",
+          "Adherence to high safety standards of ISI in product design",
+          "Suitable for daily use with a thickness of 3.25 mm that is higher than other popular brands",
+          "इस प्रमाणित नवीनीकृत प्रोडक्ट का परीक्षण किया गया है और न्यूनतम टूट और टूट-रहित संकेतों के साथ नया जैसा दिखता है; प्रोडक्ट प्रासंगिक सहायक वस्तु के साथ आता है और कम से कम छह महीने की सप्लायर समर्थित वारंटी द्वारा समर्थित है; बॉक्स सामान्य हो सकता है"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07WJB7L47",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07WJB7L47"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07wjb7l47-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 171.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07WJB7L47"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pressure Cookers"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/60/601527c4.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/60/601527c4.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/ded73ef0.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/ded73ef0.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6d/6de9ad5c.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6d/6de9ad5c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/ac036287.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ac/ac036287.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4fb06807.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Aluminium Outer Lid Pressure Cooker (3L, ISI Certified, Gas Stove compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4fb06807.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07WJB7L47"
+    },
+    {
+      "sourceUrl": "https://www.amazon.sa/dp/B073Q8RFGG",
+      "fetchedAt": "2026-07-11T17:05:38.486Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b073q8rfgg",
+        "handle": "amazonbasics-amazonbasics-pre-seasoned-cast-iron-camp-dutch-oven-with-lid-6-quart-b073q8rfgg",
+        "name": "AmazonBasics Pre-Seasoned Cast Iron Camp Dutch Oven with Lid, 6-Quart",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 93.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "Pre-seasoned products don't have non-stick function",
+        "description": "",
+        "specs": [
+          "Pre-seasoned products don't have non-stick function",
+          "Always use hot-pads, oven mitts, or potholders while moving or removing cast iron cookware on or from the stove or oven.",
+          "لا تحتوي المنتجات المخسمة على وظيفة غير لاصقة.",
+          "استخدم دائمًا الفوط الساخنة أو قفازات الفرن أو مساكات الأواني أثناء تحريك أو إزالة أواني الطبخ المصنوعة من الحديد أو من الموقد أو الفرن."
+        ],
+        "sourceUrl": "https://www.amazon.sa/dp/B073Q8RFGG",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B073Q8RFGG"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b073q8rfgg-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 93.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "SA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B073Q8RFGG"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Cast Iron"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "7.99 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "13.2 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "14 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "16.75 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/74bc467b.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Camp Dutch Oven with Lid, 6-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/74bc467b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7f2d86a.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Camp Dutch Oven with Lid, 6-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7f2d86a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/2864da4b.jpg",
+          "alt": "AmazonBasics Pre-Seasoned Cast Iron Camp Dutch Oven with Lid, 6-Quart",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/2864da4b.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B073Q8RFGG"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B08BXNDPYR",
+      "fetchedAt": "2026-07-11T17:05:38.548Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b08bxndpyr",
+        "handle": "amazon-brand-solimo-renewed-amazon-brand-solimo-non-stick-appam-patra-12-pits-2-layer-coating-b08bxndpyr",
+        "name": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 91.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+        "description": "",
+        "specs": [
+          "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+          "100% virgin aluminium provides effective heat distribution",
+          "Perfluorooctanoic Acid (PFOA) & Lead free food grade surface is safe to use",
+          "2 layer non-stick coating for oil-free and healthy cooking",
+          "Extra thick base provides balance and prevents warping",
+          "इस प्रमाणित नवीनीकृत प्रोडक्ट का परीक्षण किया गया है और न्यूनतम टूट और टूट-रहित संकेतों के साथ नया जैसा दिखता है; प्रोडक्ट प्रासंगिक सहायक वस्तु के साथ आता है और कम से कम छह महीने की सप्लायर समर्थित वारंटी द्वारा समर्थित है; बॉक्स सामान्य हो सकता है",
+          "Perfluorooctanoic एसिड (PFOA) और लेड फ़्री फ़ूड ग्रेड सतह उपयोग करने के लिए सुरक्षित है",
+          "100% वर्जिन एल्युमीनियम प्रभावी गर्मी वितरण प्रदान करता है"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B08BXNDPYR",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08BXNDPYR"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08bxndpyr-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 91.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08BXNDPYR"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/30/308e0c97.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/30/308e0c97.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/23c498d1.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/23c498d1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/806f3af1.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/806f3af1.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0e/0ea6841c.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0e/0ea6841c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d252694a.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Appam Patra (12 pits, 2 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d252694a.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08BXNDPYR"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07PXN93J3",
+      "fetchedAt": "2026-07-11T17:05:38.558Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07pxn93j3",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-premium-non-stick-frypan-24cm-red-b07pxn93j3",
+        "name": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 197.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "समान / त्वरित गर्मी वितरण के लिए स्टील परतों के बीच एल्यूमीनियम डिस्क तल के साथ 304 स्टेनलेस स्टील से बना",
+        "description": "",
+        "specs": [
+          "समान / त्वरित गर्मी वितरण के लिए स्टील परतों के बीच एल्यूमीनियम डिस्क तल के साथ 304 स्टेनलेस स्टील से बना",
+          "आरामदायक होल्ड कास्ट स्टेनलेस स्टील रिवेट हैंडल",
+          "रंग: तांबा, मटीरियल: स्टेनलेस स्टील",
+          "पैकेज में शामिल: 1 पीस फ्राईपैन",
+          "Premium quality non-stick cookware",
+          "Induction cooktop and gas stove friendly",
+          "Tested to withstand high temperature of upto 180degree Celsius",
+          "BPA-free and safe to use on a daily basis"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07PXN93J3",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PXN93J3"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07pxn93j3-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 197.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07PXN93J3"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Frying Pans"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Stainless Steel"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fea5635e.jpg",
+          "alt": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fea5635e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd056049.jpg",
+          "alt": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd056049.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b2623a0d.jpg",
+          "alt": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b2623a0d.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e07e71a9.jpg",
+          "alt": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e07e71a9.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e4646c1.jpg",
+          "alt": "Amazon Brand - Solimo Premium Non-stick Frypan (24cm, Red)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e4646c1.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07PXN93J3"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07WCHQKS1",
+      "fetchedAt": "2026-07-11T17:05:38.581Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07wchqks1",
+        "handle": "amazon-brand-solimo-renewed-amazon-brand-solimo-stainless-steel-outer-lid-pressure-cooker-5l-induction-and-gas-stove-compatible-b07wchqks1",
+        "name": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 99.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#b8b8b8"
+        ],
+        "shortDescription": "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+        "description": "",
+        "specs": [
+          "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+          "Made from high quality, 100% food grade Stainless Steel",
+          "Package contents - 1 Pressure cooker base, 1 Lid, 1 Whistle valve, 1 gasket",
+          "The stainless steel used is heavy guage with thickness of 3.25mm (higher than popular brands), weight of 1.96Kg (higher than popular brands) ensuring rapid yet even heating and pressure build up",
+          "The pressure cooker has a diameter of 20.3cm and height of 15.2cm",
+          "इस प्रमाणित नवीनीकृत प्रोडक्ट का परीक्षण किया गया है और न्यूनतम टूट और टूट-रहित संकेतों के साथ नया जैसा दिखता है; प्रोडक्ट प्रासंगिक सहायक वस्तु के साथ आता है और कम से कम छह महीने की सप्लायर समर्थित वारंटी द्वारा समर्थित है; बॉक्स सामान्य हो सकता है"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07WCHQKS1",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07WCHQKS1"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07wchqks1-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 99.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07WCHQKS1"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pressure Cookers"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58efd6df.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58efd6df.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7f7d006.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7f7d006.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/926e089c.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/926e089c.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/194ebc8f.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/194ebc8f.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d85fed8.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Stainless Steel Outer Lid Pressure Cooker (5L, Induction and Gas Stove Compatible)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d85fed8.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07WCHQKS1"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07F1RGTRF",
+      "fetchedAt": "2026-07-11T17:05:38.586Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07f1rgtrf",
+        "handle": "amazonbasics-amazonbasics-vinyl-kettlebell-10-pounds-light-orange-b07f1rgtrf",
+        "name": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+        "brand": "Amazon Basics",
+        "vendor": "Amazon Basics",
+        "category": "Camp Kitchen",
+        "price": 203.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "ఫిట్నెస్ శిక్షణ కోసం వినైల్-కోటెడ్ ఐరన్ కెటిల్ బెల్",
+        "description": "",
+        "specs": [
+          "ఫిట్నెస్ శిక్షణ కోసం వినైల్-కోటెడ్ ఐరన్ కెటిల్ బెల్",
+          "10 నుండి 60 పౌండ్ల వరకు వివిధ రకాల బరువులతో లభిస్తుంది (4.5 kg నుండి 27.2 kg)",
+          "బరువుకు ప్రత్యేకించిన వివిధ రకాల కంటిచూపుని రంగులలో వస్తుంది",
+          "చురుకుతనం శిక్షణ, కార్డియో, ఓర్పు, స్క్వాట్లు, ఊపిరితిత్తులు మరియు మరెన్నో వాటికి చాలా బాగుంటుంది",
+          "వినైల్ పూత నేలను రక్షిస్తుంది, శబ్దాన్ని తగ్గిస్తుంది మరియు తుప్పును నివారిస్తుంది",
+          "సురక్షితమైన పట్టు కోసం టెక్స్చర్డ్ హ్యాండిల్",
+          "కస్టమర్ సేవ మరియు వారంటీ సంబంధిత ప్రశ్నల కోసం దయచేసి సంప్రదించండి: (జాతీయ సెలవులు మినహా సోమవారం నుండి శనివారం ఉదయం 9:30 నుండి సాయంత్రం 6:00 వరకు అందుబాటులో ఉంటుంది)",
+          "ഫിറ്റ്നസ് പരിശീലനത്തിനായി വിനൈൽ-കോട്ടഡ് ഇരുമ്പ് കെറ്റിൽബെൽ"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07F1RGTRF",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07F1RGTRF"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07f1rgtrf-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 203.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07F1RGTRF"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SPORTING_GOODS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Exercise & Fitness/Strength Training Equipment/Kettlebells"
+        },
+        {
+          "group": "Style",
+          "name": "Style",
+          "value": "10 Pounds (4.54 KGS)"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "6.9 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "3.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "6.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "10 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c41e16ac.jpg",
+          "alt": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c41e16ac.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5b27126.jpg",
+          "alt": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5b27126.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2b71615.jpg",
+          "alt": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2b71615.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2bb7b88.jpg",
+          "alt": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2bb7b88.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25a37992.jpg",
+          "alt": "AmazonBasics Vinyl Kettlebell - 10 Pounds, Light Orange",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25a37992.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07F1RGTRF"
+    },
+    {
+      "sourceUrl": "https://www.amazon.ca/dp/B07SPHRCLZ",
+      "fetchedAt": "2026-07-11T17:05:38.731Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07sphrclz",
+        "handle": "amazoncommerical-b2c-licensing-amazoncommercial-3-4-hp-submersible-sump-pump-with-stainless-steel-motor-shell-and-cast-iron-base-mechanical-float-switch-b07sphrclz",
+        "name": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+        "brand": "AmazonCommerical B2C Licensing",
+        "vendor": "AmazonCommerical B2C Licensing",
+        "category": "Camp Kitchen",
+        "price": 131.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "Heavy Duty 3/4 HP split capacitor motor with a stainless steel and iron construction",
+        "description": "",
+        "specs": [
+          "Heavy Duty 3/4 HP split capacitor motor with a stainless steel and iron construction",
+          "10 foot grounded waterproof cord",
+          "Pumps 88 gallons per minute, 5,280 gallons per hour at zero feet",
+          "Sturdy pump base, Integral snap-action float switch for automatic operation",
+          "33 foot vertical water lift",
+          "Built-in automatic thermal overload protector",
+          "Moteur à condensateur fendu robuste 3/4 HP avec une construction en acier inoxydable et en fer.",
+          "Pompe 88 gallons par minute, 5 280 gallons par heure à zéro pied."
+        ],
+        "sourceUrl": "https://www.amazon.ca/dp/B07SPHRCLZ",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07SPHRCLZ"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07sphrclz-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 131.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "CA"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07SPHRCLZ"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "WATER_PUMP"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Rough Plumbing/Water Pumps & Accessories/Sump Pumps"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "13 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.3 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "10.7 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "21.9 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/ed670547.jpg",
+          "alt": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/ed670547.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28e6b1d0.jpg",
+          "alt": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28e6b1d0.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8d/8d9a871a.jpg",
+          "alt": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8d/8d9a871a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/534a38bd.jpg",
+          "alt": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/534a38bd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7e546ab.jpg",
+          "alt": "AmazonCommercial 3/4 HP Submersible Sump Pump with Stainless Steel Motor Shell and Cast Iron Base, Mechanical Float Switch",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7e546ab.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07SPHRCLZ"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07P8VWJ6N",
+      "fetchedAt": "2026-07-11T17:05:38.735Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07p8vwj6n",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-cast-iron-dutch-oven-with-lid-26cm-red-b07p8vwj6n",
+        "name": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 114.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#a7342f"
+        ],
+        "shortDescription": "100% ఫుడ్ గ్రేడ్ అయిన సూపర్ ప్రీమియం కాస్ట్ ఐరన్‌తో తయారు చేయబడింది.",
+        "description": "",
+        "specs": [
+          "100% ఫుడ్ గ్రేడ్ అయిన సూపర్ ప్రీమియం కాస్ట్ ఐరన్‌తో తయారు చేయబడింది.",
+          "5.7 కిలోల బరువుతో పూర్తిగా ఫుడ్ గ్రేడ్ మరియు అధిక గేజ్, ఇది ఉత్తమమైన హీటింగ్ మరియు నిలుపుదలని అనుమతిస్తుంది.",
+          "ఉత్పత్తికి నిగనిగలాడే రంగురంగుల లుక్‌ని జోడించే విట్రస్, ఎనామెల్ ఫినిష్‌తో కోటింగ్. మాంసం మరియు కూరగాయల ఆధారిత కూరలు, పులావ్, బిర్యానీ మొదలైన వన్ పాట్ రైస్ ఆధారిత భోజనం, సాంబార్, కడి వంటి గ్రేవీలు తయారు చేయడానికి అనువైనది.",
+          "ఎనామెల్ కాస్ట్ ఐరన్ వంట సామాను స్టవ్‌టాప్‌లో, ఓవెన్‌లో, బ్రాయిలర్ కింద మరియు బార్బెక్యూతో సహా అన్ని వంట సర్ఫేస్ లపై ఉపయోగించవచ్చు.",
+          "ఓవెన్ 400 డిగ్రీల ఫారెన్‌హీట్ వరకు సురక్షితం.",
+          "మొత్తం కొలతలు 330.25 x 261.76 x 184.01 mm దిగువ మందం 4.5 mm, 120 mm లోతు మరియు 5500 ml సామర్థ్యం",
+          "ప్యాకేజీలో ఉన్నవి: 1-పీస్ డచ్ ఓవెన్ మూతతో (26 cm)",
+          "100% ഫുഡ്‌ ഗ്രേഡ് ആയിട്ടുള്ള സൂപ്പര്‍ പ്രീമിയം കാസ്റ്റ് ഇരുമ്പില്‍ നിര്‍മിച്ചത്"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07P8VWJ6N",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07P8VWJ6N"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07p8vwj6n-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 114.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07P8VWJ6N"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "DUTCH_OVENS"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Dutch Ovens"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Cast Iron"
+        },
+        {
+          "group": "Material",
+          "name": "Finish",
+          "value": "Enamel"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/344bc7fc.jpg",
+          "alt": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/344bc7fc.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/40e4a6c8.jpg",
+          "alt": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/40e4a6c8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/53ec1abc.jpg",
+          "alt": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/53ec1abc.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9ef7032b.jpg",
+          "alt": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9ef7032b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7b8d2588.jpg",
+          "alt": "Amazon Brand - Solimo Cast Iron Dutch Oven with Lid, 26cm, Red",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7b8d2588.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07P8VWJ6N"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B08CGSSCB8",
+      "fetchedAt": "2026-07-11T17:05:38.739Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b08cgsscb8",
+        "handle": "amazon-brand-solimo-renewed-amazon-brand-solimo-non-stick-kadhai-24cm-wooden-finish-4-layer-coating-b08cgsscb8",
+        "name": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 160.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [
+          "#1f1f1f"
+        ],
+        "shortDescription": "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+        "description": "",
+        "specs": [
+          "This Certified Refurbished product is tested to work and look like new with minimal to no signs of wear & tear; the product comes with relevant accessories and is backed by a minimum six month supplier backed warranty; box may be generic",
+          "100% virgin aluminium provides effective heat distribution",
+          "Perfluorooctanoic Acid (PFOA) & Lead-free food-grade surface is safe to use",
+          "Non-stick 4 layer wooden screen print coating for oil-free and healthy cooking",
+          "Extra thick base with high-end induction friendly plate provides balance and prevents warping",
+          "इस प्रमाणित नवीनीकृत प्रोडक्ट का परीक्षण किया गया है और न्यूनतम टूट और टूट-रहित संकेतों के साथ नया जैसा दिखता है; प्रोडक्ट प्रासंगिक सहायक वस्तु के साथ आता है और कम से कम छह महीने की सप्लायर समर्थित वारंटी द्वारा समर्थित है; बॉक्स सामान्य हो सकता है",
+          "Perfluorooctanoic एसिड (PFOA) और लीड-फ़्री फ़ूड ग्रेड सतह उपयोग करने के लिए सुरक्षित है",
+          "100% वर्जिन एल्युमीनियम प्रभावी गर्मी वितरण प्रदान करता है"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B08CGSSCB8",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08CGSSCB8"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b08cgsscb8-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 160.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B08CGSSCB8"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/2324c575.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/2324c575.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a964acd8.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a964acd8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8d86008.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8d86008.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cdf188ce.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cdf188ce.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af403083.jpg",
+          "alt": "(Renewed) Amazon Brand - Solimo Non Stick Kadhai (24cm, Wooden finish, 4 layer coating)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af403083.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B08CGSSCB8"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B07VX6BDRM",
+      "fetchedAt": "2026-07-11T17:05:38.779Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b07vx6bdrm",
+        "handle": "stone-and-beam-stone-and-beam-fry-pan-with-lid-12-inch-tri-ply-stainless-steel-renewed-b07vx6bdrm",
+        "name": "Stone & Beam Fry Pan With Lid, 12 Inch, Tri-Ply Stainless Steel (Renewed)",
+        "brand": "Stone & Beam",
+        "vendor": "Stone & Beam",
+        "category": "Camp Kitchen",
+        "price": 200.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "You get the best of both worlds with this tri-ply cookware: stainless steel's durability and easy cleaning plus aluminum's even heat distribution. It can be used on gas or electric stoves and in the oven. Comfortable grip handles are an added bonus.",
+        "description": "",
+        "specs": [
+          "You get the best of both worlds with this tri-ply cookware: stainless steel's durability and easy cleaning plus aluminum's even heat distribution. It can be used on gas or electric stoves and in the oven. Comfortable grip handles are an added bonus.",
+          "80% Stainless Steel/20% Aluminum; an aluminum layer between two layers of stainless",
+          "Durable, easy to clean, can be used on stovetops or in oven",
+          "Dishwasher safe; do not use scouring pads or harsh detergents",
+          "12\"W x 2.125\"H 8.5\"Handle",
+          "One 12-inch fry pan with vented lid"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B07VX6BDRM",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VX6BDRM"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b07vx6bdrm-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 200.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B07VX6BDRM"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "SAUTE_FRY_PAN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Frying Pans"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Stainless Steel"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "2.125 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "12 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "20.5 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "4.18 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/191f0523.jpg",
+          "alt": "Stone & Beam Fry Pan With Lid, 12 Inch, Tri-Ply Stainless Steel (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/191f0523.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/24e0478a.jpg",
+          "alt": "Stone & Beam Fry Pan With Lid, 12 Inch, Tri-Ply Stainless Steel (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/24e0478a.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/54/542797b8.jpg",
+          "alt": "Stone & Beam Fry Pan With Lid, 12 Inch, Tri-Ply Stainless Steel (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/54/542797b8.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12ba8add.jpg",
+          "alt": "Stone & Beam Fry Pan With Lid, 12 Inch, Tri-Ply Stainless Steel (Renewed)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12ba8add.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B07VX6BDRM"
+    },
+    {
+      "sourceUrl": "https://www.amazon.in/dp/B0863B23NC",
+      "fetchedAt": "2026-07-11T17:05:38.792Z",
+      "category": "Camp Kitchen",
+      "rawProduct": {
+        "id": "abo-b0863b23nc",
+        "handle": "amazon-brand-solimo-amazon-brand-solimo-3-piece-non-stick-cookware-set-without-induction-base-b0863b23nc",
+        "name": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+        "brand": "Solimo",
+        "vendor": "Solimo",
+        "category": "Camp Kitchen",
+        "price": 172.95,
+        "priceSource": "wildpath-category-price-policy",
+        "compareAtPrice": null,
+        "rating": null,
+        "reviews": null,
+        "ratingSourceUrl": "",
+        "colors": [],
+        "shortDescription": "3 piece non-stick cookware set; frypan, kadhai with glass lid and tawa for convenient everyday cooking",
+        "description": "",
+        "specs": [
+          "3 piece non-stick cookware set; frypan, kadhai with glass lid and tawa for convenient everyday cooking",
+          "Made using virgin aluminium for even heat distribution",
+          "Durable and long lasting 2 layers of food grade non-stick coating facilitating minimal oil use while preventing stickiness and mess",
+          "Premium metallic finish with High Temperature Resistance (HTR) and a sleek shiny appeal",
+          "Bakelite handles provide a safe and firm ergonomic grip",
+          "Prepare rotis, chapatis, dosa, stir-fries, pulao, korma, sauteed vegetables as well as sear meats and fish, and fry eggs with this 3 piece cookware set",
+          "Designed to be used on gas stoves only",
+          "Easy to clean and maintain with minimum fuss"
+        ],
+        "sourceUrl": "https://www.amazon.in/dp/B0863B23NC",
+        "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B0863B23NC"
+      },
+      "rawVariants": [
+        {
+          "id": "abo-b0863b23nc-default",
+          "sku": "",
+          "title": "Default",
+          "optionValues": {},
+          "price": 172.95,
+          "priceSource": "wildpath-category-price-policy",
+          "compareAtPrice": null,
+          "available": null
+        }
+      ],
+      "rawSpecifications": [
+        {
+          "group": "Dataset",
+          "name": "Marketplace",
+          "value": "Amazon"
+        },
+        {
+          "group": "Dataset",
+          "name": "Country",
+          "value": "IN"
+        },
+        {
+          "group": "Dataset",
+          "name": "Source item id",
+          "value": "B0863B23NC"
+        },
+        {
+          "group": "Dataset",
+          "name": "Product type",
+          "value": "KITCHEN"
+        },
+        {
+          "group": "Category",
+          "name": "Node",
+          "value": "/Categories/Kitchen & Dining/Cookware/Pots & Pans/Pot & Pan Sets"
+        },
+        {
+          "group": "Material",
+          "name": "Material",
+          "value": "Aluminium"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Height",
+          "value": "5.9055 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Width",
+          "value": "9.8425 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Length",
+          "value": "11.4173 inches"
+        },
+        {
+          "group": "Dimensions",
+          "name": "Weight",
+          "value": "1.212542441 pounds"
+        }
+      ],
+      "rawImages": [
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5c7de7dd.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5c7de7dd.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/217a7de3.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/217a7de3.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a493260e.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a493260e.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/793f1a0b.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/793f1a0b.jpg"
+        },
+        {
+          "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/17fdf150.jpg",
+          "alt": "Amazon Brand - Solimo 3-Piece Non-Stick Cookware Set (without Induction Base)",
+          "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/17fdf150.jpg"
+        }
+      ],
+      "provenanceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/listings/metadata/listings_1.json.gz#B0863B23NC"
+    }
+  ]
+}

@@ -30,10 +30,31 @@ export type RegistrationErrors = Partial<Record<keyof RegistrationFields, string
 
 export const normalizeEmail = (value: string) => value.trim().toLowerCase();
 
+export function hasRegisteredEmail(accounts: readonly StoredAccount[], email: string) {
+  const normalizedEmail = normalizeEmail(email);
+  return accounts.some((account) => normalizeEmail(account.email) === normalizedEmail);
+}
+
 export function safeReturnPath(value: string | null | undefined) {
-  return value && value.startsWith("/") && !value.startsWith("//")
-    ? value
-    : "/account/";
+  if (
+    !value ||
+    !value.startsWith("/") ||
+    value.startsWith("//") ||
+    /[\\\u0000-\u001f\u007f]/.test(value) ||
+    /%5c/i.test(value)
+  ) {
+    return "/account/";
+  }
+
+  try {
+    const base = new URL("https://orsenva.invalid");
+    const resolved = new URL(value, base);
+    return resolved.origin === base.origin && !resolved.pathname.startsWith("//")
+      ? `${resolved.pathname}${resolved.search}${resolved.hash}`
+      : "/account/";
+  } catch {
+    return "/account/";
+  }
 }
 
 export function validateNewPassword(password: string, confirmation: string) {

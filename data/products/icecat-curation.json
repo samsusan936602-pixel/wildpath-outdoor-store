@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-07-10T09:20:00.000Z",
+  "products": {
+    "icecat-30795476": {
+      "name": "Duracell Tough MLT-2C LED Flashlight, Black"
+    },
+    "icecat-32312244": {
+      "name": "Duracell Tough MLT-20C LED Flashlight, Black"
+    },
+    "icecat-122334355": {
+      "name": "Sandberg Survivor AAA-Battery Flashlight",
+      "sourceUrl": "https://sandberg.world/en-us/product/survivor-torch-for-aaa-battery"
+    },
+    "icecat-122334356": {
+      "name": "Sandberg Survivor 7-in-1 Flashlight Powerbank 5000",
+      "sourceUrl": "https://sandberg.world/en-us/product/survivor-7in1-torch-pb-5000"
+    },
+    "icecat-122334357": {
+      "name": "Sandberg Survivor 7-in-1 Flashlight Powerbank 10000",
+      "sourceUrl": "https://sandberg.world/en-us/product/survivor-7in1-torch-pb-10000"
+    },
+    "icecat-89714825": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Toy compass is not an outdoor equipment product."
+    },
+    "icecat-67806962": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Toy compass is not an outdoor equipment product."
+    },
+    "icecat-33164571": {
+      "qualityStatus": "exclude",
+      "qualityNote": "Small general-use lantern was discovered under New Arrivals; Lighting is already covered by the approved lighting import."
+    },
+    "icecat-120862695": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a replacement battery pack."
+    },
+    "icecat-120862868": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a replacement battery pack."
+    },
+    "icecat-119917724": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a replacement battery pack."
+    },
+    "icecat-119917723": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a replacement battery pack."
+    },
+    "icecat-94575168": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a battery lead and connector."
+    },
+    "icecat-94575167": {
+      "qualityStatus": "exclude",
+      "qualityNote": "The title identifies a flashlight, but the localized image shows only a battery lead and connector."
+    }
+  }
+}

@@ -1,5 +1,7 @@
 export type ProductImageRole = "main" | "gallery" | "variant" | "detail";
 
+export type ProductPriceSource = "wildpath-category-price-policy";
+
 export type ProductImage = {
   src: string;
   alt: string;
@@ -16,6 +18,7 @@ export type ProductVariant = {
   title: string;
   optionValues: Record<string, string>;
   price: number;
+  priceSource: ProductPriceSource;
   compareAtPrice: number | null;
   available: boolean | null;
   imageSrc: string | null;
@@ -42,6 +45,7 @@ export type Product = {
   category: string;
   currency: "USD";
   price: number;
+  priceSource: ProductPriceSource;
   compareAtPrice: number | null;
   rating: number | null;
   reviews: number | null;
@@ -55,6 +59,7 @@ export type Product = {
   images: ProductImage[];
   variants: ProductVariant[];
   sourceUrl: string;
+  provenanceUrl: string;
   scrapedAt: string;
 };
 
@@ -62,9 +67,4 @@ export type Trip = {
   title: string;
   description: string;
   imageSrc: string;
-};
-
-export type CartLine = {
-  productId: string;
-  quantity: number;
 };
