@@ -1610,125 +1610,12 @@ img {
   justify-content: space-between;
 }
 
-.cart-shipping-note {
+.cart-checkout-note {
   color: rgba(23, 26, 23, 0.66);
   font-size: 13px;
   line-height: 1.45;
 }
 
-.checkout-page {
-  min-height: 100dvh;
-  padding-top: 138px;
-  padding-bottom: 84px;
-}
-
-.checkout-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.62fr);
-  gap: clamp(28px, 5vw, 64px);
-  align-items: start;
-}
-
-.checkout-summary {
-  position: sticky;
-  top: 108px;
-  display: grid;
-  gap: 22px;
-  min-width: 0;
-  padding: 28px 0;
-  border-block: 1px solid var(--line);
-}
-
-.checkout-summary .section-heading {
-  font-size: clamp(36px, 4vw, 56px);
-}
-
-.checkout-summary ul {
-  display: grid;
-  gap: 1px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-block: 1px solid var(--line);
-}
-
-.checkout-summary li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 5px 14px;
-  padding: 14px 0;
-}
-
-.checkout-summary li + li {
-  border-top: 1px solid var(--line);
-}
-
-.checkout-summary span {
-  min-width: 0;
-  font-weight: 800;
-  overflow-wrap: anywhere;
-}
-
-.checkout-summary small {
-  grid-column: 1 / -1;
-  color: rgba(23, 26, 23, 0.62);
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.checkout-summary dl {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-}
-
-.checkout-summary dl > div {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.checkout-summary dd {
-  margin: 0;
-  text-align: right;
-}
-
-.checkout-summary [role="alert"] {
-  margin: 0;
-  color: #8b241c;
-  font-weight: 800;
-  line-height: 1.45;
-}
-
-.checkout-embed {
-  min-width: 0;
-  min-height: 620px;
-  padding: 0 0 36px;
-}
-
-.checkout-empty,
-.checkout-complete {
-  display: grid;
-  gap: 18px;
-  max-width: 720px;
-  min-height: 420px;
-  align-content: center;
-}
-
-.checkout-complete > span {
-  color: #8b5c12;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.checkout-empty p,
-.checkout-complete p {
-  max-width: 60ch;
-  margin: 0;
-  line-height: 1.65;
-}
 
 .button:disabled {
   cursor: not-allowed;
@@ -2863,8 +2750,7 @@ img {
   .account-shell-inner,
   .account-dashboard,
   .page-shell > .container.collection-page,
-  .support-layout,
-  .checkout-layout {
+  .support-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -2899,9 +2785,7 @@ img {
   .page-shell > .container.collection-page > section:has(#delivery-heading),
   .support-layout > header,
   .support-form,
-  .support-history,
-  .checkout-summary,
-  .checkout-embed {
+  .support-history {
     grid-column: 1;
     grid-row: auto;
   }

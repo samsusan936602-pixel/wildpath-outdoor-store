@@ -39,7 +39,6 @@ type CartContextValue = {
   decreaseLine: (lineId: string) => void;
   setLineQuantity: (lineId: string, quantity: number) => void;
   removeLine: (lineId: string) => void;
-  clearCart: () => void;
 };
 
 const CartContext = createContext<CartContextValue | null>(null);
@@ -132,11 +131,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
     setAnnouncement("Kit item removed.");
   }, []);
 
-  const clearCart = useCallback(() => {
-    setLines([]);
-    setAnnouncement("Kit cleared.");
-  }, []);
-
   const value = useMemo<CartContextValue>(
     () => ({
       lines,
@@ -151,8 +145,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
       increaseLine,
       decreaseLine,
       setLineQuantity,
-      removeLine,
-      clearCart
+      removeLine
     }),
     [
       addItem,
@@ -164,7 +157,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
       lines,
       openCart,
       removeLine,
-      clearCart,
       setLineQuantity
     ]
   );

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
 import {
   addCartLine,
@@ -162,7 +162,7 @@ test("storefront add paths pass real variant merchandise into the cart", () => {
   assert.match(detail, /ProductPurchasePanel product=\{product\}/);
 });
 
-test("cart drawer preserves gear-list behavior and routes checkout", () => {
+test("cart drawer preserves gear-list behavior without a payment route", () => {
   const drawer = readFileSync(
     new URL("../components/cart-drawer.tsx", import.meta.url),
     "utf8"
@@ -194,21 +194,20 @@ test("cart drawer preserves gear-list behavior and routes checkout", () => {
 
   for (const contract of [
     'id="cart-drawer-title">Your Kit',
-    'className="cart-checkout" href="/checkout/"',
+    'className="cart-checkout" disabled type="button"',
     "Checkout",
     "Your selected gear in one place.",
     "Your kit is empty.",
     "Add gear whenever you are ready.",
-    "Standard shipping is free at $75. Tax is calculated at checkout."
+    "Checkout is currently unavailable."
   ]) {
     assert.ok(drawer.includes(contract), `missing drawer contract: ${contract}`);
   }
 
   for (const forbidden of [
-    "Online checkout is not available",
-    "does not process payments",
-    "create orders",
-    "cart-demo-note"
+    'href="/checkout/"',
+    "Standard shipping is free at $75. Tax is calculated at checkout.",
+    "cart-shipping-note"
   ]) {
     assert.ok(!drawer.includes(forbidden), `obsolete cart copy remains: ${forbidden}`);
   }
@@ -220,4 +219,31 @@ test("cart drawer preserves gear-list behavior and routes checkout", () => {
 
   assert.match(header, /openCart\(event\.currentTarget\)/);
   assert.match(header, /Open cart, \$\{totalQuantity\} items/);
+});
+
+test("application source contains no Stripe checkout implementation", () => {
+  const root = new URL("../", import.meta.url);
+  const packageManifest = readFileSync(new URL("../package.json", import.meta.url), "utf8");
+  const environmentTemplate = readFileSync(new URL("../.env.example", import.meta.url), "utf8");
+  const cartDrawer = readFileSync(new URL("../components/cart-drawer.tsx", import.meta.url), "utf8");
+
+  for (const relativePath of [
+    "app/checkout/page.tsx",
+    "app/checkout/complete/page.tsx",
+    "components/embedded-checkout.tsx",
+    "components/checkout-complete.tsx",
+    "app/api/checkout/session/route.ts",
+    "app/api/checkout/status/route.ts",
+    "app/api/stripe/webhook/route.ts",
+    "lib/checkout.ts",
+    "lib/stripe-server.ts",
+    "lib/order-notifications.ts"
+  ]) {
+    assert.ok(!existsSync(new URL(relativePath, root)), `Stripe file remains: ${relativePath}`);
+  }
+
+  assert.doesNotMatch(packageManifest, /"(?:stripe|@stripe\/stripe-js|@stripe\/react-stripe-js)"/);
+  assert.doesNotMatch(environmentTemplate, /STRIPE_/);
+  assert.doesNotMatch(cartDrawer, /\/checkout\//);
+  assert.doesNotMatch(cartDrawer, /Tax is calculated at checkout/);
 });

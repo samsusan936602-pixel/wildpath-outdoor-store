@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { Minus, Plus, X } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { useCart } from "@/components/cart-provider";
@@ -198,12 +197,10 @@ export function CartDrawer() {
             <strong>Subtotal</strong>
             <strong>{formatPrice(subtotal)}</strong>
           </div>
-          <div className="cart-shipping-note">
-            Standard shipping is free at $75. Tax is calculated at checkout.
-          </div>
-          <Link className="cart-checkout" href="/checkout/" onClick={closeCart}>
+          <p className="cart-checkout-note">Checkout is currently unavailable.</p>
+          <button className="cart-checkout" disabled type="button">
             Checkout
-          </Link>
+          </button>
         </div>
       </aside>
     </div>
